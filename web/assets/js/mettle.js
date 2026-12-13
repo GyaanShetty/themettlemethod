@@ -4,11 +4,15 @@ const URL='https://zcdszmvktizxydwgehsr.supabase.co',KEY='sb_publishable_JehALhv
 const RANKS=['Unranked','Tiro','Neophytos','Discipulus','Hoplites','Centurio','Praefectus','Strategos','Archon','Sophos'];
 const ROMAN=['','I','II','III','IV','V','VI','VII','VIII','IX'];
 const page=(location.pathname.split('/').pop()||'index.html').replace('.html','')||'index';
+// OPEN=true lets anyone walk in without signing in; pages show 'No data yet' where a member's record would be.
+// Set it back to false to turn the sign-in gate on again.
+const OPEN=true;
 const PUBLIC=['index','about',''];
 const sb=window.supabase.createClient(URL,KEY,{auth:{persistSession:true,detectSessionInUrl:true,flowType:'pkce'}});
 const today=()=>new Date().toLocaleDateString('en-CA');
 const MM=window.MM={sb,user:null,profile:null,standing:null,ready:null};
 MM.signIn=async()=>{
+  if(OPEN){location.href='home.html';return}
   let on=true;try{const r=await fetch(URL+'/auth/v1/settings',{headers:{apikey:KEY}});on=!!((await r.json()).external||{}).google}catch(e){}
   if(!on){document.querySelectorAll('#signup,#login').forEach(b=>{b.disabled=true;b.setAttribute('aria-disabled','true')});
     let n=document.getElementById('mm-gate');if(!n){n=document.createElement('p');n.id='mm-gate';n.setAttribute('role','status');n.style.cssText='margin:14px 0 0;font:400 14px/1.4 "Marcellus SC",Georgia,serif;letter-spacing:.14em;color:#A9A7A0';const at=document.getElementById('login')||document.getElementById('signup');if(at)at.after(n)}
@@ -40,7 +44,7 @@ function swapText(map){const w=document.createTreeWalker(document.body,NodeFilte
   document.querySelectorAll('[aria-label*="Gyaan"]').forEach(e=>e.setAttribute('aria-label',e.getAttribute('aria-label').replace('Gyaan',map[0][1])))}
 async function load(){
   const {data:{session}}=await sb.auth.getSession();
-  if(!session){if(!PUBLIC.includes(page))location.replace('index.html');else if(page==='index'||page==='')mailForm();return}
+  if(!session){if(OPEN)return;if(!PUBLIC.includes(page))location.replace('index.html');else if(page==='index'||page==='')mailForm();return}
   MM.user=session.user;
   const [p,s,d]=await Promise.all([
     sb.from('profiles').select('*').eq('id',MM.user.id).single(),
