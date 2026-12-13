@@ -46,10 +46,9 @@ async function home(){
   if(cards.length===4){
     const sealed=days.filter(d=>d.sealed).slice(-30);
     cards.forEach((card,i)=>{const key=PILLARS[i],n=sealed.filter(d=>d.ticks&&d.ticks[key]===true).length;
-      const bar=$('.bar span',card),lab=$$('.lab',card).pop();card.setAttribute('href','build.html');
-      if(bar)bar.style.setProperty('--w',sealed.length?Math.round(100*n/sealed.length)+'%':'0%');
-      if(lab)lab.textContent=sealed.length?n+' of '+sealed.length+(sealed.length===1?' sealed day':' sealed days'):'No data yet'});
-    const head=$('#pillars .head .lab');if(head)head.textContent='Your last thirty sealed days';
+      const pct=sealed.length?Math.round(100*n/sealed.length):0,svg=$('.pc',card),lab=$('.pv',card);card.setAttribute('href','build.html');
+      if(svg&&window.drawPillar)drawPillar(svg,pct);
+      if(lab)lab.textContent=sealed.length?pct+'% · '+n+' of '+sealed.length+(sealed.length===1?' sealed day':' sealed days'):'No data yet'});
     // mark today's pillars
     const row=el('div');row.style.cssText='display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:24px';
     row.appendChild(el('span','lab','Kept today'));
