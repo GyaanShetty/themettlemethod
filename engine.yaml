@@ -28,3 +28,4 @@ tracks:
   models:   {label: Mental models, blurb: Thinking tools for better decisions.}
   concepts: {label: Concepts, blurb: Big ideas from science, economics and tech, explained in five minutes.}
   skills:   {label: Skills, blurb: Practical skills with a step-by-step plan to learn them.}
+  laws:     {label: Precepts, blurb: One line from the Stoics, and how to live it this week.}
