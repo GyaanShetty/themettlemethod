@@ -156,7 +156,8 @@ def build(spec: dict, dry: bool = False) -> dict:
     token = os.environ.get("NOTION_TOKEN") or "dry"
     parent = os.environ.get("NOTION_PARENT_PAGE_ID") or "dry"
     if not dry and "dry" in (token, parent):
-        raise SystemExit("Notion secrets not set yet (NOTION_TOKEN, NOTION_PARENT_PAGE_ID). Add them, then re-run this workflow.")
+        print("::warning::Notion not connected (NOTION_TOKEN, NOTION_PARENT_PAGE_ID); building as a dry run.")
+        dry = True
     n = Client(token, dry)
     home = n("POST", "/pages", {"parent": {"page_id": parent}, "icon": {"type": "emoji", "emoji": spec["icon"]},
                                 "properties": {"title": {"title": _rt(spec["title"])}}, "children": _home(spec)})
