@@ -6,7 +6,7 @@ const ROMAN=['','I','II','III','IV','V','VI','VII','VIII','IX'];
 const page=(location.pathname.split('/').pop()||'index.html').replace('.html','')||'index';
 // OPEN=true lets anyone walk in without signing in; pages show 'No data yet' where a member's record would be.
 // Set it back to false to turn the sign-in gate on again.
-const OPEN=true;
+const OPEN=false;
 const PUBLIC=['index','about',''];
 const sb=window.supabase.createClient(URL,KEY,{auth:{persistSession:true,detectSessionInUrl:true,flowType:'pkce'}});
 const today=()=>new Date().toLocaleDateString('en-CA');

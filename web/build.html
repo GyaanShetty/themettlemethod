@@ -74,4 +74,4 @@ document.querySelectorAll('.ch').forEach(el=>io.observe(el));
 document.querySelectorAll('.ch').forEach(ch=>{const c=ch.querySelector('.cnt'),b=[...ch.querySelectorAll('.ck')];b.forEach(x=>x.addEventListener('change',()=>c.textContent=b.filter(y=>y.checked).length+' of 4 kept today'));
  const t=ch.querySelector('.task .btn');t.addEventListener('click',()=>{t.classList.toggle('kept');t.textContent=t.classList.contains('kept')?'✠ Trial kept':'Mark the trial kept'})});
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const els=[...document.querySelectorAll('[data-speed]')];const f=()=>els.forEach(el=>{const r=el.parentElement.getBoundingClientRect();el.style.setProperty('--py',(-(r.top+r.height/2-innerHeight/2)*.12).toFixed(1)+'px')});addEventListener('scroll',f,{passive:true});f()}
-</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d20"></script></html>
+</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d20b"></script></html>
