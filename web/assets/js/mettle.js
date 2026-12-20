@@ -57,6 +57,8 @@ async function load(){
   const r=MM.standing.rank;
   swapText([['Gyaan',first],['Day 37','Day '+dayNo]]);
   document.querySelectorAll('.av,.h-av').forEach(e=>e.textContent=first[0]||'M');
+  document.querySelectorAll('[data-mm=day]').forEach(e=>e.textContent=dayNo);
+  if(MM.profile&&MM.profile.initiated_on)document.querySelectorAll('[data-mm=since]').forEach(e=>e.textContent='Since '+new Date(MM.profile.initiated_on+'T00:00:00').toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'}));
   const g=document.querySelector('.greet');
   if(g){const h=new Date().getHours();g.textContent=(h<12?'Good morning, ':h<18?'Good afternoon, ':'Good evening, ')+first+'. '+(kept?kept+(kept===1?' day':' days')+' kept. ':'Your first day. ')+(MM.standing.flame_lit||!kept?'Keep the flame lit.':'Your flame has gone out. Light it again today.')}
   document.querySelectorAll('[data-mm=rank]').forEach(e=>e.textContent=r?ROMAN[r]+' · '+RANKS[r]:'Not yet ranked');

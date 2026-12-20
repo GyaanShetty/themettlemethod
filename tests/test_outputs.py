@@ -1,3 +1,4 @@
+import html
 import os
 from pathlib import Path
 
@@ -17,7 +18,7 @@ def test_thread_is_three_to_five_lines(atom):
 def test_email_has_html_text_and_one_click_stop(atom):
     e = text.email(atom, "https://example.org")
     assert "{{unsubscribe_url}}" in e["html"] and "{{unsubscribe_url}}" in e["text"]
-    assert atom.headline.split("\n")[0] in e["html"] and "free" in e["text"]
+    assert html.escape(atom.headline.split("\n")[0]) in e["html"] and "free" in e["text"]
     assert "gradient" not in e["html"] and "monospace" not in e["html"]
 
 

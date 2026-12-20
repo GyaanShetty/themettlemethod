@@ -28,4 +28,8 @@ tracks:
   models:   {label: Mental models, blurb: Thinking tools for better decisions.}
   concepts: {label: Concepts, blurb: Big ideas from science, economics and tech, explained in five minutes.}
   skills:   {label: Skills, blurb: Practical skills with a step-by-step plan to learn them.}
+  mind:     {label: Mind, blurb: Mental models and clear thinking, each with an example and a task for the day.}
+  body:     {label: Body, blurb: Strength, sleep and movement, each with a task for the day.}
+  faith:    {label: Faith, blurb: Purpose, gratitude and reflection, each with a task for the day.}
+  relationships: {label: Relationships, blurb: Family, friends and colleagues, each with a task for the day.}
   laws:     {label: Precepts, blurb: One line from the Stoics, and how to live it this week.}

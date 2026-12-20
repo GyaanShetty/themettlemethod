@@ -54,8 +54,9 @@ def load_item(track: str, path: Path) -> dict:
         errs.append("slug must be kebab-case and match the filename")
     if not errs and not isinstance(it["publish_on"], dt.date):
         errs.append("publish_on must be a date")
-    if not errs and len(it["article"].split()) < 150:
-        errs.append("article under 150 words")
+    floor = 120 if track in ("mind", "body", "faith", "relationships") else 150  # daily lessons are one-minute reads
+    if not errs and len(it["article"].split()) < floor:
+        errs.append(f"article under {floor} words")
     if errs:
         raise ContentError("; ".join(errs))
     return it
