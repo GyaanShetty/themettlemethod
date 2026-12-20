@@ -1,0 +1,51 @@
+slug: margin-of-safety
+number: 49
+title: Margin of safety
+category: Mental model
+publish_on: 2027-02-06
+summary: Build plans with slack so errors do not break them.
+pillar: mind
+kicker: Mental model
+headline: 'Leave room
+
+  for being wrong.'
+image: art/mind
+status: approved
+channels:
+- instagram_plate
+- instagram_carousel
+- instagram_story
+- threads
+- email
+- site
+example: A train journey to an exam takes forty minutes. Leaving fifty minutes before means one delay ruins the day. Leaving ninety minutes before means you arrive early and read notes calmly, even if the train runs late.
+task: 'Look at your plan for tomorrow. Find the tightest point. Add slack there: earlier start, extra money, a backup.'
+caption: 'Build plans with slack so errors do not break them.
+
+
+  Today''s task: Look at your plan for tomorrow. Find the tightest point. Add slack there: earlier start, extra money, a backup.'
+tags:
+- themettlemethod
+- mind
+- stoicism
+article: 'Engineers build a bridge to carry far more than its expected load, because estimates are sometimes wrong. A margin of safety means planning for the bad case, not just the expected one.
+
+
+  ## Example
+
+
+  A train journey to an exam takes forty minutes. Leaving fifty minutes before means one delay ruins the day. Leaving ninety minutes before means you arrive early and read notes calmly, even if the train runs late.
+
+
+  ## Today''s task
+
+
+  Look at your plan for tomorrow. Find the tightest point. Add slack there: earlier start, extra money, a backup.
+
+
+  ## Why it works
+
+
+  Plans fail at their tightest point. Slack turns surprises into small delays instead of disasters. Bring it to your evening review: note one moment you used this today and one you forgot. Clear thinking is a skill, and skills grow with honest repetition.
+
+  '

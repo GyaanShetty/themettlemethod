@@ -15,7 +15,8 @@ from pydantic import BaseModel, Field, field_validator, model_validator
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
-FOLDER_TYPE = {"models": "model", "concepts": "concept", "skills": "skill", "quotes": "quote", "laws": "law"}
+FOLDER_TYPE = {"models": "model", "concepts": "concept", "skills": "skill", "quotes": "quote", "laws": "law",
+               "mind": "concept", "body": "concept", "faith": "concept", "relationships": "concept"}
 Channel = Literal["instagram_plate", "instagram_carousel", "instagram_story", "instagram_reel",
                   "youtube_short", "threads", "email", "site"]
 BANNED = re.compile(r"[!\U0001F300-\U0001FAFF☀-➿]")  # no exclamation marks, no emoji; U+2720 is allowed in templates only

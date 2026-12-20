@@ -36,6 +36,7 @@ def build(today: dt.date | None = None) -> Path:
     b = cfg["brand"]
     base = b["site_url"].rstrip("/")
     root = "/" + base.split("://", 1)[-1].split("/", 1)[1] if base.count("/") > 2 else ""  # GitHub Pages project path
+    root, base = root + "/library", base + "/library"  # the library is deployed under /library next to the order
 
     from .content import all_items, tracks
     trs = tracks()
@@ -94,5 +95,13 @@ def build(today: dt.date | None = None) -> Path:
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
+    # today's work for the home page: every published daily lesson with its example and task
+    import json
+    daily = [i for v in by_track.values() for i in v if i.get("task")]
+    (OUT / "lessons.json").write_text(json.dumps([
+        {"slug": i["slug"], "title": i["title"], "pillar": i.get("pillar"), "summary": i["summary"],
+         "example": i.get("example", ""), "task": i["task"], "date": i["publish_on"].isoformat(),
+         "url": i["url"], "number": i.get("number")} for i in sorted(daily, key=lambda i: i["publish_on"])],
+        ensure_ascii=False), encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
     return OUT

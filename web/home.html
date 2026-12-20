@@ -78,10 +78,18 @@ footer img{width:44px;height:44px;border-radius:50%}
 @media (max-width:540px){.pils,.lib{grid-template-columns:minmax(0,1fr)} .stats{grid-template-columns:minmax(0,1fr)} .stats div+div{border-left:0;padding-left:0;border-top:1px solid var(--hl)}}
 @media (prefers-reduced-motion:reduce){.js .numrow .bignum,.js .numrow .rule,.js .cal .c{clip-path:none;transform:none;opacity:1;transition:none}}
 
+/* ---- today's work ---- */
+.work{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;margin-top:28px}
+.work h3{font:400 clamp(30px,3.4vw,44px)/1.1 var(--display);margin:8px 0 14px}
+.work p{color:#D6D4CD;max-width:56ch;margin:6px 0 18px}
+.work .task{border:1px solid #3A3935;padding:28px}
+.work .task p{font:400 21px/1.45 var(--display);color:var(--fg)}
+.work .task.done{border-color:#7A2420}
+@media (max-width:760px){.work{grid-template-columns:1fr;gap:24px}}
 /* ---- flame, review, vow ---- */
 .flame{width:110px;height:150px;flex:none;align-self:center;filter:drop-shadow(0 0 calc(10px + var(--fi,.5)*40px) rgba(216,106,95,calc(var(--fi,.5)*.7)))}
-.flame .f1{transform-origin:50% 100%;animation:flick 2.2s ease-in-out infinite}
-.flame .f2{transform-origin:50% 100%;animation:flick 1.6s ease-in-out infinite reverse}
+.flame{object-fit:contain}.flame.out{filter:grayscale(1) brightness(.55)}
+
 @keyframes flick{0%,100%{transform:scale(1,1) skewX(0)}30%{transform:scale(.96,1.04) skewX(2deg)}60%{transform:scale(1.03,.97) skewX(-2deg)}}
 .flamebox{display:flex;gap:18px;align-items:center;margin-top:22px}
 .flamebox p{margin:0;color:var(--mu);max-width:28ch;font-size:15px}
@@ -112,19 +120,23 @@ footer img{width:44px;height:44px;border-radius:50%}
 .vprog i{width:12px;height:12px;border:1px solid #3A3935} .vprog i.on{background:var(--fg);border-color:var(--fg)}
 .cal .c.sealed{background:var(--ac);border-color:var(--ac)}
 @media (max-width:900px){.review{grid-template-columns:minmax(0,1fr)}.vows{grid-template-columns:minmax(0,1fr)}}
-@media (prefers-reduced-motion:reduce){.flame .f1,.flame .f2{animation:none}.wax.on .disc{animation:none;transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.flame{filter:none}.wax.on .disc{animation:none;transform:none;opacity:1}}
 </style>
 <header class="pad"><div class="wrap nav"><img src="assets/img/3d7fc8b4d9.webp" alt="The Mettle Method seal"><span class="nm">THE METTLE METHOD</span>
 <nav aria-label="Main"><a href="about.html">About</a><a href="home.html" aria-current="page">Home</a><a href="build.html">Build</a><a href="community.html">Community</a><a href="order.html">The Order</a><a href="reliquary.html">Reliquary</a></nav><span class="av" aria-label="Your account, Gyaan">G</span></div></header>
 <main>
 <div class="hero pad"><div class="bg" data-speed=".25"></div><div class="wrap hgrid">
-<div><span class="lab">✠ Your practice · Since 30 Sep 2026 ✠</span>
-<div class="day"><span class="w">Day</span><span class="n">37</span></div>
-<p class="greet">Good morning, Gyaan. Twelve days unbroken. Keep the flame lit.</p>
-<div class="flamebox"><svg class="flame" viewBox="0 0 110 150" aria-hidden="true"><path class="f1" d="M55 6C70 34 92 54 90 88C88 116 72 132 55 134C38 132 22 116 20 88C18 60 40 48 55 6Z" fill="#7A2420"/><path class="f2" d="M55 44C64 62 76 74 74 96C72 112 64 120 55 121C46 120 38 112 36 96C34 78 46 68 55 44Z" fill="#D86A5F"/><path class="f1" d="M55 78C60 88 66 96 64 106C63 112 59 115 55 115C51 115 47 112 46 106C44 96 50 90 55 78Z" fill="#EDEBE5"/><path d="M28 136H82L76 146H34Z" fill="#4A4844"/></svg><div><b id="fstate">The flame burns strong</b><p id="fdesc">Twelve days unbroken. Miss three days and it goes out.</p></div></div><a class="rank" href="ranks.html"><img loading="lazy" decoding="async" src="assets/img/69741b1558.webp" alt=""><div><span class="lab">Your rank</span><b>Discipulus · III</b></div><div class="nx"><span class="lab">Next: Hoplites</span><b>at Day 40</b></div></a></div>
-<a class="arch" href="#"><img loading="lazy" decoding="async" data-speed=".06" src="assets/img/6cf03ed89e.webp" alt="Marble philosopher reading a scroll"><span class="lab">✠ Today · Mind · No. 015 · 3 min</span><span class="t">Amor Fati</span><p>Love what happens, because it already has. The obstacle is not in the way; it is the way.</p><span class="btn">Begin today's lesson</span></a>
+<div><span class="lab">✠ <span data-mm="since">Your practice</span> · <time id="now"></time> ✠</span>
+<div class="day"><span class="w">Day</span><span class="n" data-mm="day">1</span></div>
+<p class="greet">Welcome to the order.</p>
+<div class="flamebox"><img class="flame" src="assets/img/flame.webp" width="110" height="147" alt=""><div><b id="fstate">Light the flame</b><p id="fdesc">Keep today's work and seal the day. Miss three days and it goes out.</p></div></div><a class="rank" href="ranks.html"><img loading="lazy" decoding="async" src="assets/img/69741b1558.webp" alt=""><div><span class="lab">Your rank</span><b data-mm="rank">Not yet ranked</b></div><div class="nx"><span class="lab">The ranks</span><b>See the ladder</b></div></a></div>
+<a class="arch" href="#today"><img loading="lazy" decoding="async" data-speed=".06" src="assets/img/6cf03ed89e.webp" alt="Marble philosopher reading a scroll"><span class="lab" id="tlab">✠ Today's lesson</span><span class="t" id="ttitle">Today's lesson</span><p id="tsum">One lesson a day, free forever.</p><span class="btn">Begin today's work</span></a>
 </div></div>
 
+<section class="pad" id="today">
+<div class="wrap"><div class="head"><h2>Today's work</h2><span class="lab" id="wlab">One lesson, one task</span></div>
+<div class="work"><div><span class="lab">The lesson</span><h3 id="wtitle">Today's lesson</h3><p id="wsum">The lesson for today appears here.</p><span class="lab">For example</span><p id="wex"></p><a class="lab" id="wlink" href="library/">Read it in full ✠</a></div>
+<div class="task"><span class="lab">Your task for today</span><p id="wtask">Your task appears here.</p><button class="btn" type="button" id="wdone" aria-pressed="false">I did it</button><p class="lab" id="wmsg" aria-live="polite"></p></div></div></div></section>
 <section class="pad" id="ledger"><div class="wrap numrow" aria-hidden="true"><span class="bignum">I</span><span class="rule"></span><span class="orn">✠</span></div>
 <div class="wrap"><div class="head"><h2>The ledger of days</h2><span class="lab">September · October · November</span></div>
 <div class="ledger"><div class="cal" aria-label="37 days: 35 kept, 2 missed"><span class="c on" title="Day 1"></span><span class="c on" title="Day 2"></span><span class="c on" title="Day 3"></span><span class="c" title="Day 4"></span><span class="c on" title="Day 5"></span><span class="c on" title="Day 6"></span><span class="c on" title="Day 7"></span><span class="c on" title="Day 8"></span><span class="c on" title="Day 9"></span><span class="c on" title="Day 10"></span><span class="c on" title="Day 11"></span><span class="c on" title="Day 12"></span><span class="c" title="Day 13"></span><span class="c on" title="Day 14"></span><span class="c on" title="Day 15"></span><span class="c on" title="Day 16"></span><span class="c on" title="Day 17"></span><span class="c on" title="Day 18"></span><span class="c on" title="Day 19"></span><span class="c on" title="Day 20"></span><span class="c on" title="Day 21"></span><span class="c on" title="Day 22"></span><span class="c on" title="Day 23"></span><span class="c on" title="Day 24"></span><span class="c on" title="Day 25"></span><span class="c on" title="Day 26"></span><span class="c on" title="Day 27"></span><span class="c on" title="Day 28"></span><span class="c on" title="Day 29"></span><span class="c on" title="Day 30"></span><span class="c on" title="Day 31"></span><span class="c on" title="Day 32"></span><span class="c on" title="Day 33"></span><span class="c on" title="Day 34"></span><span class="c on" title="Day 35"></span><span class="c on" title="Day 36"></span><span class="c on now" title="Day 37"></span><span class="c fut"></span><span class="c fut"></span><span class="c fut"></span><span class="c fut"></span><span class="c fut"></span></div>
@@ -190,8 +202,10 @@ addEventListener('scroll',par,{passive:true});addEventListener('resize',par);par
 (()=>{const S={get(k){try{return JSON.parse(localStorage.getItem('tmm.'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('tmm.'+k,JSON.stringify(v))}catch(e){}if(window.MM)MM.sync(k,v)}};
 const today=new Date().toISOString().slice(0,10);
 /* flame */
-const streak=12,missed=0,fi=Math.max(.15,Math.min(1,streak/30))*(missed?1-missed/3:1);
-document.querySelector('.flame').style.setProperty('--fi',fi.toFixed(2));
+const fl=document.querySelector('.flame');fl.style.setProperty('--fi','.35');
+document.addEventListener('mm:ready',e=>{const st=e.detail.standing||{},k=st.days_kept||0;fl.style.setProperty('--fi',Math.max(.15,Math.min(1,k/30)).toFixed(2));fl.classList.toggle('out',k>0&&!st.flame_lit);
+  document.getElementById('fstate').textContent=k?(st.flame_lit?'The flame burns':'The flame has gone out'):'Light the flame';
+  document.getElementById('fdesc').textContent=k?(st.flame_lit?k+(k===1?' day':' days')+' kept. Miss three days and it goes out.':'Keep today\'s work to light it again.'):'Keep today\'s work and seal the day. Miss three days and it goes out.'});
 /* review */
 const wax=document.getElementById('wax'),rm=document.getElementById('rmsg');
 const prev=S.get('review');if(prev&&prev.d===today){['r1','r2','r3'].forEach((id,i)=>document.getElementById(id).value=prev.a[i]);wax.classList.add('on');rm.textContent='Sealed tonight.';mark()}
@@ -208,4 +222,22 @@ document.getElementById('vsign').onclick=()=>{const n=document.getElementById('v
  const v={d:pick,n,s:Date.now()};S.set('vow',v);showVow(v);document.getElementById('sig').innerHTML=n;document.getElementById('vsign').textContent='✠ Sworn';document.getElementById('vsign').disabled=true};
 const ov2=S.get('vow');if(ov2){pick=ov2.d;document.querySelector('.vopt[data-d="'+ov2.d+'"]').setAttribute('aria-pressed','true');showVow(ov2);document.getElementById('sig').innerHTML=ov2.n;document.getElementById('vsign').textContent='✠ Sworn';document.getElementById('vsign').disabled=true}
 })();
-</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=open1"></script></html>
+</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d20"></script><script>
+(()=>{const P={mind:'Mind',body:'Body',faith:'Faith',relationships:'Relationships'};
+const now=document.getElementById('now'),greet=document.querySelector('.greet');
+function tick(){const d=new Date();now.textContent=d.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long'})+' · '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'});now.dateTime=d.toISOString();
+  const h=d.getHours(),part=h<5?'Good night':h<12?'Good morning':h<17?'Good afternoon':'Good evening';
+  if(greet)greet.textContent=/^Good (night|morning|afternoon|evening)/.test(greet.textContent)?greet.textContent.replace(/^Good (night|morning|afternoon|evening)/,part):part+'. Welcome to the order.'}
+tick();setInterval(tick,30000);
+const today=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
+fetch('library/lessons.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(L=>{if(!L.length)return;
+  const t=L.filter(x=>x.date<=today).pop()||L[0],$=id=>document.getElementById(id),pil=P[t.pillar]||'';
+  $('tlab').textContent='✠ Today · '+pil+' · No. '+String(t.number||'').padStart(3,'0');$('ttitle').textContent=t.title;$('tsum').textContent=t.summary;
+  $('wlab').textContent=pil+' · '+new Date(t.date+'T00:00:00').toLocaleDateString(undefined,{day:'numeric',month:'long'});
+  $('wtitle').textContent=t.title;$('wsum').textContent=t.summary;$('wex').textContent=t.example;$('wtask').textContent=t.task;$('wlink').href=t.url;
+  const b=$('wdone'),box=b.parentElement,key='tmm.task';let done=false;try{const v=JSON.parse(localStorage.getItem(key));done=!!(v&&v.d===today&&v.s===t.slug)}catch(e){}
+  const paint=()=>{b.setAttribute('aria-pressed',done);b.textContent=done?'Done for today':'I did it';box.classList.toggle('done',done);$('wmsg').textContent=done?'Kept. Seal the day tonight in the evening review.':''};
+  b.onclick=()=>{done=!done;try{localStorage.setItem(key,JSON.stringify(done?{d:today,s:t.slug}:null))}catch(e){}paint()};paint()}).catch(()=>{});
+})();
+</script>
+</html>
