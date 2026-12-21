@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "python3 -m pip install -q pyyaml jinja2 markdown requests",
+  "installCommand": "python3 -m pip install -q --break-system-packages pyyaml jinja2 markdown requests",
   "buildCommand": "python3 -m engine site && rm -rf out && mkdir -p out && cp -r web/. out/ && cp -r build/site out/library",
   "outputDirectory": "out"
 }
