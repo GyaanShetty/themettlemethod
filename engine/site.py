@@ -42,7 +42,7 @@ def build(today: dt.date | None = None) -> Path:
     trs = tracks()
     by_track: dict[str, list[dict]] = {}
     for tr, meta in trs.items():
-        items = [i for i in all_items(tr) if i["publish_on"] <= today]
+        items = [i for i in all_items(tr) if i["publish_on"] <= today + dt.timedelta(days=120)]  # future ones hidden client-side
         for i in items:
             i["track"], i["track_label"] = tr, meta["label"]
             i["html"] = _md(i["article"])
