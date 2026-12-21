@@ -3,8 +3,6 @@ name: Website
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "45 0 * * *"    # 06:15 IST: today's scheduled lessons go live
   workflow_dispatch:
 
 permissions:
@@ -25,10 +23,11 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -q pyyaml jinja2 markdown requests
-      - run: python -m engine site
+      # the site now lives at themettlemethod.vercel.app; GitHub Pages only forwards old links there
       - run: |
-          mkdir -p out && cp -r web/. out/ && cp -r build/site out/library
+          mkdir -p out
+          page='<!doctype html><meta charset="utf-8"><title>The Mettle Method</title><meta name="robots" content="noindex"><link rel="canonical" href="https://themettlemethod.vercel.app/"><script>location.replace("https://themettlemethod.vercel.app"+location.pathname.replace(/^\/themettlemethod/,"")+location.search+location.hash)</script><p>The order has moved to <a href="https://themettlemethod.vercel.app/">themettlemethod.vercel.app</a>.</p>'
+          echo "$page" > out/index.html; echo "$page" > out/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
