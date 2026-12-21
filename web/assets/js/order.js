@@ -156,8 +156,10 @@ async function inner(){
   const c=Object.fromEntries((data||[]).map(r=>[r.key,r.value]));
   const money=v=>v==null?'[PRICE]':new Intl.NumberFormat(undefined,{style:'currency',currency:c.price_currency||'USD',maximumFractionDigits:2}).format(v);
   const set=(s,t)=>{const e=$(s);if(e)e.textContent=t};
-  set('[data-price=month]',money(c.price_inner_monthly));set('[data-price=year]',money(c.price_inner_yearly));
   const join=$('#join'),note=$('#join-note');
+  // payments are paused until a checkout link exists: show no prices and no join button
+  if(!c.inner_checkout_url&&MM.profile.tier!=='inner'){$$('[data-price]').forEach(e=>e.textContent='Later');if(join)join.remove();if(note)note.textContent='The Inner Order opens later. Everything else is free.';return}
+  set('[data-price=month]',money(c.price_inner_monthly));set('[data-price=year]',money(c.price_inner_yearly));
   if(MM.profile.tier==='inner'){if(join)join.remove();if(note)note.textContent='You are in the Inner Order.';return}
   if(!c.inner_checkout_url||c.price_inner_monthly==null){if(join){join.setAttribute('aria-disabled','true');join.removeAttribute('href')}if(note)note.textContent='The gates are not open yet.';return}
   if(join){const u=new URL(c.inner_checkout_url);u.searchParams.set('user_id',MM.user.id);u.searchParams.set('email',MM.user.email||'');join.href=u.toString()}
