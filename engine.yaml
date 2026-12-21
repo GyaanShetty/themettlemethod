@@ -5,7 +5,7 @@ brand:
   name: The Mettle Method
   handle: "@themettlemethod"
   tagline: One lesson a day. Mind, Body, Faith, Relationships.
-  site_url: https://gyaanshetty.github.io/themettlemethod
+  site_url: https://themettlemethod.vercel.app
   gumroad: https://themettlemethod.gumroad.com   # TODO: check your Gumroad username
 
 reels:
