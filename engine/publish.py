@@ -55,7 +55,7 @@ def caption(a: Atom) -> str:
     """Five hashtags, Instagram's cap: three fixed, two for the pillar."""
     tags = ["stoicism", "discipline", "mettlemethod", a.pillar, {"model": "mentalmodels", "concept": "ideas", "skill": "skills",
                                                                  "quote": "stoicquotes", "law": "principles"}[a.type]]
-    lines = [a.headline.replace("\n", " "), a.sub] + ([a.source] if a.source else [])
+    lines = [a.headline.replace("\n", " "), a.sub] + ([a.source] if a.source else []) + ([f"Today's task: {a.task}"] if a.task else [])
     return "\n\n".join(lines + ["One lesson a day. Link in bio.", " ".join("#" + t for t in tags)])[:2200]
 
 

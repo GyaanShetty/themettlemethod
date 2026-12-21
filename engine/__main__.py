@@ -14,6 +14,7 @@
 from __future__ import annotations
 
 import argparse
+from pathlib import Path
 import datetime as dt
 import sys
 
@@ -123,6 +124,38 @@ def cmd_status(a) -> int:
     return 0
 
 
+ROOT_KIT = Path(__file__).resolve().parent.parent / "build" / "kit"
+
+
+def cmd_kit(a) -> int:
+    """Today's post kit for posting by hand: every image plus the caption and thread text, in build/kit/<day>/."""
+    import shutil
+    from . import atoms, publish, social, text
+    day = dt.date.fromisoformat(a.date) if a.date else dt.date.today()
+    todo = [x for x in atoms.all_atoms() if x.publishable and x.publish_on == day]
+    out = ROOT_KIT / day.isoformat()
+    shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
+    if not todo:
+        (out / "README.md").write_text(f"Nothing scheduled for {day}.\n"); print("nothing due"); return 0
+    notes = [f"# Post kit · {day:%A %d %B %Y}\n"]
+    with social.browser() as b:
+        for x in todo:
+            social.render_atom(x, b)
+            for f in sorted((social.OUT / x.id).glob("*.png")):
+                shutil.copy(f, out / f"{x.id}-{f.name}")
+            try:
+                thread = text.thread(x)
+            except ValueError as e:
+                thread = f"(thread did not fit: {e})"
+            notes += [f"## {x.title} · {x.pillar.title()}\n",
+                      "Images: " + ", ".join(sorted(p.name for p in out.glob(f'{x.id}-*.png'))) + "\n",
+                      "### Instagram caption\n", publish.caption(x) + "\n",
+                      "### Threads\n", thread + "\n"]
+    (out / "README.md").write_text("\n".join(notes), encoding="utf-8")
+    print(f"kit for {day}: {', '.join(x.id for x in todo)} -> {out}")
+    return 0
+
+
 def main() -> int:
     if len(sys.argv) > 1 and sys.argv[1] == "product":
         from . import products
@@ -134,12 +167,13 @@ def main() -> int:
         sub.add_parser(name).add_argument("slug")
     sub.add_parser("render").add_argument("id")
     d = sub.add_parser("daily"); d.add_argument("--date"); d.add_argument("--atom"); d.add_argument("--no-reel", action="store_true")
+    k = sub.add_parser("kit"); k.add_argument("--date")
     sub.add_parser("connections")
     sub.add_parser("site")
     sub.add_parser("status")
     a = ap.parse_args()
     return {"validate": cmd_validate, "preview": cmd_preview, "reel": cmd_reel, "render": cmd_render,
-            "daily": cmd_daily, "connections": cmd_connections, "site": cmd_site, "status": cmd_status}[a.cmd](a)
+            "daily": cmd_daily, "kit": cmd_kit, "connections": cmd_connections, "site": cmd_site, "status": cmd_status}[a.cmd](a)
 
 
 if __name__ == "__main__":

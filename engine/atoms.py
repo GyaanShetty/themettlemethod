@@ -37,6 +37,7 @@ class Atom(BaseModel):
     publish_on: dt.date
     status: Literal["draft", "approved", "scheduled", "published", "held"] = "draft"
     channels: list[Channel] = Field(min_length=1)
+    task: Optional[str] = None
 
     @field_validator("headline")
     @classmethod
@@ -97,7 +98,7 @@ def from_file(path: Path) -> Atom:
         kicker=raw.get("kicker"), headline=raw.get("headline"),
         sub=raw.get("sub", raw.get("summary")), body=raw.get("body", raw.get("article")),
         source=raw.get("source"), image=raw.get("image"), publish_on=raw.get("publish_on"),
-        status=raw.get("status", "draft"), channels=raw.get("channels", []),
+        status=raw.get("status", "draft"), channels=raw.get("channels", []), task=raw.get("task"),
     )
 
 
