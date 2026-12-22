@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:MSC;src:url(file:///home/claude/tmm/brand/fonts/marcellus-sc-latin-400-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+.d{position:absolute;top:0;height:1920px;background:#7A2420}
+#l{left:0}#r{right:0}
+#bar{position:absolute;left:520px;width:40px;top:0;background:#7A2420}
+#seal{position:absolute;left:290px;top:710px;width:500px;height:500px;background:url(file:///home/claude/gen/canvas/up/seal.png) center/contain no-repeat;filter:grayscale(1) brightness(1.6) contrast(1.1)}
+#w{position:absolute;left:0;right:0;top:1290px;text-align:center;font-family:MSC;color:#FAFAF7;font-size:46px;letter-spacing:14px}
+#fl{position:absolute;inset:0;background:#FAFAF7}
+</style></head><body>
+<div class="d" id="l"></div><div class="d" id="r"></div><div id="bar"></div><div id="seal"></div><div id="w">THE METTLE METHOD</div><div id="fl"></div>
+<script>
+const E=x=>1-Math.pow(1-x,3), C=(a,b,x)=>Math.max(0,Math.min(1,(x-a)/(b-a)));
+window.setF=function(f){ // 30 frames
+ const bar=document.getElementById('bar'),l=document.getElementById('l'),r=document.getElementById('r'),s=document.getElementById('seal'),w=document.getElementById('w'),fl=document.getElementById('fl');
+ const drop=E(C(0,5,f)); bar.style.height=(1920*drop)+'px'; bar.style.opacity=f<12?1:0;
+ const open=E(C(5,11,f)); const half=540*open; // doors close inward
+ const part=E(C(21,29,f)); // doors part
+ l.style.width='540px';r.style.width='540px';
+ const lx=f<21?-(540-half):-540*part; l.style.transform=`translateX(${lx}px)`; r.style.transform=`translateX(${-lx}px)`;
+ const st=C(11,15,f); const sc=1.6-0.6*E(st); s.style.transform=`scale(${sc}) rotate(${(1-E(st))*-8}deg)`;
+ s.style.opacity=f<11?0:(f<21?1:1-part);
+ w.style.opacity=f<14?0:(f<21?C(14,17,f):1-part);
+ const shake=(f==15||f==16)?(f==15?8:-5):0; document.body.style.transform=`translate(${shake}px,${-shake}px)`;
+ fl.style.opacity=f==15?0.35:(f==16?0.12:0);
+};
+window.ready=document.fonts.ready.then(()=>true);
+</script></body></html>

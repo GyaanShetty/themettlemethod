@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(file:///home/claude/tmm/brand/fonts/marcellus-latin-400-normal.woff2)}
+@font-face{font-family:MSC;src:url(file:///home/claude/tmm/brand/fonts/marcellus-sc-latin-400-normal.woff2)}
+@font-face{font-family:P;src:url(file:///home/claude/tmm/brand/fonts/pinyon-script-latin-400-normal.woff2)}
+@font-face{font-family:H;src:url(file:///home/claude/tmm/brand/fonts/hanken-grotesk-latin-600-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;background:#FAFAF7;overflow:hidden}
+#paper{position:absolute;inset:0;background:#FAFAF7}
+svg{position:absolute;inset:0}
+.ink{fill:none;stroke:#111;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke-width:6}
+.ox{stroke:#7A2420}
+.fillox{fill:#7A2420;stroke:none}
+text{fill:#111}
+.h{font-family:MSC;font-size:66px;letter-spacing:6px}
+.n{font-family:MSC;font-size:40px;letter-spacing:10px;fill:#7A2420}
+.s{font-family:P;fill:#7A2420;font-size:84px}
+.c{font-family:H;font-size:50px}
+.big{font-family:M;font-size:96px}
+.cap{font-family:H;font-size:44px;fill:#3a3a37}
+</style></head><body><div id="paper"></div>
+<svg id="s" viewBox="0 0 1080 1920"></svg>
+<script>
+const S=document.getElementById('s'),NS='http://www.w3.org/2000/svg';
+let seed=11;function r(){seed=(seed*16807)%2147483647;return seed/2147483647}
+function wob(pts,j=4){let d='';for(let i=0;i<pts.length-1;i++){const[a,b]=pts[i],[c,e]=pts[i+1];const n=Math.max(2,Math.round(Math.hypot(c-a,e-b)/45));for(let k=0;k<=n;k++){if(i>0&&k==0)continue;const t=k/n;const x=a+(c-a)*t+(k&&k<n?(r()-.5)*j:0),y=b+(e-b)*t+(k&&k<n?(r()-.5)*j:0);d+=(d?' L':'M')+x.toFixed(1)+' '+y.toFixed(1)}}return d}
+const I=[];
+const P={
+ path(d,t0,dur,cls='ink'){const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('class',cls);S.appendChild(p);I.push({el:p,t0,dur,k:'p'});return p},
+ line(pts,t0,dur,cls){return P.path(wob(pts),t0,dur,cls)},
+ rect(x,y,w,h,t0,dur=.6,cls){return P.path(wob([[x,y],[x+w,y],[x+w,y+h],[x,y+h],[x,y+3]]),t0,dur,cls)},
+ circ(cx,cy,R,t0,dur=.5,cls){let p=[];for(let i=0;i<=40;i++){const a=-1.6+i/40*Math.PI*2.06;p.push([cx+R*Math.cos(a),cy+R*Math.sin(a)])}return P.path(wob(p,2.5),t0,dur,cls)},
+ text(s,x,y,t0,dur=.5,cls='c',anchor='middle',size){const e=document.createElementNS(NS,'text');e.setAttribute('x',x);e.setAttribute('y',y);e.setAttribute('class',cls);e.setAttribute('text-anchor',anchor);if(size)e.style.fontSize=size+'px';S.appendChild(e);I.push({el:e,t0,dur,k:'t',s});return e},
+ arrow(x1,y1,x2,y2,t0,cls){P.line([[x1,y1],[x2,y2]],t0,.4,cls);const a=Math.atan2(y2-y1,x2-x1),L=38;P.line([[x2-L*Math.cos(a-.5),y2-L*Math.sin(a-.5)],[x2,y2],[x2-L*Math.cos(a+.5),y2-L*Math.sin(a+.5)]],t0+.35,.2,cls)},
+ cross(x,y,w,h,t0,cls='ink ox'){P.line([[x,y],[x+w,y+h]],t0,.25,cls);P.line([[x+w,y],[x,y+h]],t0+.2,.25,cls)},
+ strike(x1,x2,y,t0,cls='ink ox'){P.line([[x1,y],[x2,y-6]],t0,.35,cls)},
+ fig(x,y,t0,s=1){P.circ(x,y,40*s,t0,.4);P.line([[x,y+40*s],[x,y+200*s]],t0+.3,.3);P.line([[x-70*s,y+110*s],[x,y+85*s],[x+70*s,y+110*s]],t0+.5,.3);P.line([[x-55*s,y+310*s],[x,y+200*s],[x+55*s,y+310*s]],t0+.7,.3)},
+ column(x,y,w,h,t0,dur=.7,cls){P.line([[x-12,y],[x+w+12,y]],t0,.2,cls);P.line([[x,y],[x,y+h]],t0+.15,dur*.5,cls);P.line([[x+w,y],[x+w,y+h]],t0+.25,dur*.5,cls);P.line([[x-12,y+h],[x+w+12,y+h]],t0+dur*.6,.2,cls);for(let i=1;i<3;i++)P.line([[x+w*i/3,y+20],[x+w*i/3,y+h-20]],t0+dur*.7,.3,'ink thin')},
+ clock(cx,cy,R,t0){P.circ(cx,cy,R,t0,.6);P.line([[cx,cy],[cx,cy-R*.65]],t0+.6,.2);P.line([[cx,cy],[cx+R*.5,cy]],t0+.75,.2);for(let i=0;i<12;i++){const a=i/12*Math.PI*2;P.line([[cx+R*.85*Math.cos(a),cy+R*.85*Math.sin(a)],[cx+R*.95*Math.cos(a),cy+R*.95*Math.sin(a)]],t0+.9+i*.02,.05,'ink thin')}},
+ paper(x,y,w,h,t0){P.rect(x,y,w,h,t0,.5);for(let i=1;i<5;i++)P.line([[x+25,y+h*i/5],[x+w-25,y+h*i/5]],t0+.4+i*.08,.15,'ink thin')},
+};
+let CAPS=[],DUR=5,HEADER='';
+window.setT=function(t){
+ for(const it of I){const k=Math.max(0,Math.min(1,(t-it.t0)/it.dur));it.el.style.opacity=k>0?1:0;
+  if(it.k==='p'){if(!it.L){it.L=it.el.getTotalLength();it.el.style.strokeDasharray=it.L+' '+it.L}it.el.style.strokeDashoffset=it.L*(1-k)}
+  else it.el.textContent=it.s.slice(0,Math.ceil(it.s.length*k));}
+ const c=CAPS.find(c=>t>=c[0]&&t<c[1]);cap.textContent=c?c[2]:'';
+ S.style.opacity=Math.min(1,(DUR-t)/0.2,t/0.12+0.0001>1?1:t/0.12);
+};
+const cap=document.createElementNS(NS,'text');cap.setAttribute('x',540);cap.setAttribute('y',1700);cap.setAttribute('text-anchor','middle');cap.setAttribute('class','cap');S.appendChild(cap);
+const mark=document.createElementNS(NS,'text');mark.setAttribute('x',540);mark.setAttribute('y',1850);mark.setAttribute('text-anchor','middle');mark.setAttribute('class','n');mark.style.fontSize='28px';mark.textContent='THE METTLE METHOD';S.appendChild(mark);
+window.load=async function(src){const m=await import(src+'?'+Math.random());const o=m.default(P);DUR=o.dur;CAPS=o.caps||[];await document.fonts.ready;return DUR};
+</script></body></html>
