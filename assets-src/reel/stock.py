@@ -38,7 +38,7 @@ for q in open("assets-src/reel/stock.txt").read().split("\n"):
         rep.append(dict(file=fn, title=p["title"], license=m.get("LicenseShortName", {}).get("value"),
                         artist=m.get("Artist", {}).get("value", "")[:200], dur=v.get("duration")))
         n += 1
-        if n >= 3:
+        if n >= 4:
             break
 json.dump(rep, open("out/credits.json", "w"), indent=1)
 print(json.dumps(rep, indent=1))

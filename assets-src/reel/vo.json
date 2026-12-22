@@ -1,0 +1,58 @@
+[
+ {
+  "id": "guy",
+  "voice": "en-US-GuyNeural",
+  "rate": "-18%",
+  "pitch": "-8Hz",
+  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+ },
+ {
+  "id": "christopher",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-18%",
+  "pitch": "-8Hz",
+  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+ },
+ {
+  "id": "davis",
+  "voice": "en-US-DavisNeural",
+  "rate": "-18%",
+  "pitch": "-8Hz",
+  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+ },
+ {
+  "id": "thomas",
+  "voice": "en-GB-ThomasNeural",
+  "rate": "-18%",
+  "pitch": "-8Hz",
+  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+ },
+ {
+  "id": "ryan",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "pitch": "-8Hz",
+  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+ },
+ {
+  "id": "andrew",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-18%",
+  "pitch": "-8Hz",
+  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+ },
+ {
+  "id": "brian",
+  "voice": "en-US-BrianNeural",
+  "rate": "-18%",
+  "pitch": "-8Hz",
+  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+ },
+ {
+  "id": "roger",
+  "voice": "en-US-RogerNeural",
+  "rate": "-18%",
+  "pitch": "-8Hz",
+  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+ }
+]

@@ -2,16 +2,13 @@ name: Reel voice
 on:
   push:
     branches: [reel-frames]
-    paths: [assets-src/reel/vo.txt, .github/workflows/reel-voice.yml]
+    paths: [assets-src/reel/vo.json, assets-src/reel/voice.py, .github/workflows/reel-voice.yml]
 jobs:
   voice:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: pip install edge-tts
-      - run: |
-          mkdir out; i=0
-          while IFS= read -r line; do i=$((i+1)); [ -z "$line" ] && continue
-            edge-tts --voice en-GB-RyanNeural --rate=-8% --text "$line" --write-media out/vo$i.mp3; done < assets-src/reel/vo.txt
+      - run: python3 assets-src/reel/voice.py
       - uses: actions/upload-artifact@v4
         with: {name: vo, path: out}
