@@ -1,58 +1,114 @@
 [
  {
-  "id": "guy",
-  "voice": "en-US-GuyNeural",
-  "rate": "-18%",
-  "pitch": "-8Hz",
-  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
- },
- {
-  "id": "christopher",
+  "id": "fp1",
+  "text": "Most men think by copying.",
   "voice": "en-US-ChristopherNeural",
-  "rate": "-18%",
-  "pitch": "-8Hz",
-  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+  "rate": "-12%",
+  "pitch": "-6Hz"
  },
  {
-  "id": "davis",
-  "voice": "en-US-DavisNeural",
-  "rate": "-18%",
-  "pitch": "-8Hz",
-  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+  "id": "fp2",
+  "text": "They do what others did, with small changes.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
  },
  {
-  "id": "thomas",
-  "voice": "en-GB-ThomasNeural",
-  "rate": "-18%",
-  "pitch": "-8Hz",
-  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+  "id": "fp3",
+  "text": "But copying never reaches a new answer.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
  },
  {
-  "id": "ryan",
-  "voice": "en-GB-RyanNeural",
-  "rate": "-18%",
-  "pitch": "-8Hz",
-  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+  "id": "fp4",
+  "text": "First principles asks one question. What is actually true?",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
  },
  {
-  "id": "andrew",
-  "voice": "en-US-AndrewNeural",
-  "rate": "-18%",
-  "pitch": "-8Hz",
-  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+  "id": "fp5",
+  "text": "Strip away every assumption, until only the facts remain.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
  },
  {
-  "id": "brian",
-  "voice": "en-US-BrianNeural",
-  "rate": "-18%",
-  "pitch": "-8Hz",
-  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+  "id": "fp6",
+  "text": "A student believes he needs expensive coaching to crack a test.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
  },
  {
-  "id": "roger",
-  "voice": "en-US-RogerNeural",
-  "rate": "-18%",
-  "pitch": "-8Hz",
-  "text": "Most people solve problems by copying what others did. Copy the past, and you get the past."
+  "id": "fp7",
+  "text": "Broken down, the test has four topics. Past papers are free. What matters is timed practice.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "fp8",
+  "text": "The real need is two hours a day, and a timer. The fee was an assumption.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "fp9",
+  "text": "Today, write every assumption you hold. Cross out what you cannot prove. Do the one step that remains.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "fp10",
+  "text": "One lesson a day. Join The Mettle Method.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "in1",
+  "text": "Every man stands on four pillars.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "in2",
+  "text": "Mind. Body. Faith. Relationships.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "in3",
+  "text": "Neglect one, and the whole temple cracks.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "in4",
+  "text": "The Mettle Method is one lesson a day, to rebuild them.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "in5",
+  "text": "Free. Daily. For men who refuse to drift.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "in6",
+  "text": "Obey the process. Join The Mettle Method.",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-12%",
+  "pitch": "-6Hz"
  }
 ]
