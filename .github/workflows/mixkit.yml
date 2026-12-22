@@ -1,0 +1,13 @@
+name: Mixkit fetch
+on:
+  push:
+    branches: [reel-frames]
+    paths: [assets-src/reel/mixkit.txt, assets-src/reel/mixkit.py, .github/workflows/mixkit.yml]
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 assets-src/reel/mixkit.py
+      - uses: actions/upload-artifact@v4
+        with: {name: mixkit, path: out}
