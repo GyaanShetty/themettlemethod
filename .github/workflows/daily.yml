@@ -25,7 +25,7 @@ concurrency:
 jobs:
   daily:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       GH_TOKEN: ${{ github.token }}
       DAY: ${{ inputs.date }}
@@ -48,14 +48,14 @@ jobs:
           [[ "$day" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "bad date"; exit 1; }
           echo "DAY=$day" >> "$GITHUB_ENV"
           python -m engine validate
-          python -m engine kit --date "$day"
+          KIT_REEL=1 python -m engine kit --date "$day"
 
       - name: Publish the kit as a release
         run: |
           set -euo pipefail
           dir="build/kit/$DAY"; tag="kit-$DAY"
           gh release delete "$tag" --yes --cleanup-tag 2>/dev/null || true
-          files=$(ls "$dir"/*.png 2>/dev/null || true)
+          files=$(ls "$dir"/*.png "$dir"/*.mp4 2>/dev/null || true)
           gh release create "$tag" --title "Post kit · $DAY" --notes-file "$dir/README.md" --latest=false $files
           # keep two weeks of kits
           old=$(date -d "-14 days" +%F)

@@ -99,10 +99,48 @@ def _hash(*parts) -> str:
     return h.hexdigest()[:16]
 
 
+def _first(text: str, n: int) -> str:
+    """The first n sentences of a paragraph."""
+    import re
+    parts = re.split(r"(?<=[.?!])\s+", text.strip())
+    return " ".join(parts[:n])
+
+
+def _lesson_model(slug: str) -> dict:
+    """A daily lesson has no scene script, so build one from its fields:
+    hook, title, the idea, the example, today's task, then the join card."""
+    import yaml
+    hits = list((ROOT / "content").glob(f"*/{slug}.yaml"))
+    if not hits:
+        raise FileNotFoundError(f"no lesson named {slug}")
+    d = yaml.safe_load(hits[0].read_text(encoding="utf-8"))
+    head = d["headline"].replace("\n", " ")
+    idea = d["article"].split("\n\n")[0]
+    return {
+        "slug": slug, "title": d["title"], "number": d.get("number", 0), "category": d.get("category", ""),
+        "image": d.get("image"), "pillar": d.get("pillar"),
+        "scenes": [
+            {"layout": "hook", "text": head, "say": head},
+            {"layout": "title", "say": f"{d['title']}."},
+            {"layout": "statement", "kicker": "The idea", "text": d["summary"], "say": _first(idea, 2)},
+            {"layout": "statement", "kicker": "For example", "text": _first(d.get("example", ""), 1), "say": _first(d.get("example", ""), 3)},
+            {"layout": "statement", "kicker": "Today's task", "text": _first(d["task"], 1), "say": d["task"]},
+            {"layout": "cta", "say": "One lesson a day. Join The Mettle Method. Link in bio."},
+        ],
+    }
+
+
+def _model(slug: str) -> dict:
+    try:
+        return load_model(slug)
+    except FileNotFoundError:
+        return _lesson_model(slug)
+
+
 def render(slug: str, preview: bool = False) -> Path:
     from playwright.sync_api import sync_playwright
 
-    m, cfg = load_model(slug), config()
+    m, cfg = _model(slug), config()
     fps = cfg["reels"].get("fps", 30)
     out = ROOT / "build" / "reels" / slug
     out.mkdir(parents=True, exist_ok=True)
