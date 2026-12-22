@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Ledger · The Mettle Method</title><meta name="description" content="The Ledger: the Notion edition of The Mettle Method. Every lesson of the four pillars at once. Free for the first hundred members."><meta name="theme-color" content="#0D0D0C"><link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="The Mettle Method"><meta property="og:title" content="The Ledger · The Mettle Method"><meta property="og:description" content="Every lesson of the four pillars at once, in Notion. Free for the first hundred members."><meta property="og:image" content="https://themettlemethod.vercel.app/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<title>The Ledger · The Mettle Method</title><meta name="description" content="The Ledger: the Notion edition of The Mettle Method. Every lesson of the four pillars at once. Free while copies last."><meta name="theme-color" content="#0D0D0C"><link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="The Mettle Method"><meta property="og:title" content="The Ledger · The Mettle Method"><meta property="og:description" content="Every lesson of the four pillars at once, in Notion. Free while copies last."><meta property="og:image" content="https://themettlemethod.vercel.app/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Marcellus+SC&family=Hanken+Grotesk:wght@400;500;600&family=Pinyon+Script&display=swap">
 <style>
@@ -37,9 +37,9 @@ footer{border-top:1px solid var(--hl);padding-block:28px;font:400 14px/1 var(--c
 <div><h1>The Ledger.</h1><span class="hand">every lesson, at once</span>
 <p>The site opens one lesson a day. The Ledger holds the whole library in your own Notion: every lesson of the four pillars, the temple you raise, the ranks, the Codex, your vows and your decisions.</p>
 <div class="offer" id="offer" aria-live="polite">
-<div class="count"><b id="left">·</b><span id="leftlab">copies free, of 100</span></div>
+<div class="count"><b id="left">·</b><span id="leftlab">free copies left</span></div>
 <div class="meter" aria-hidden="true"><span id="bar"></span></div>
-<h2 id="oh">Free for the first hundred members.</h2>
+<h2 id="oh">Free while copies last.</h2>
 <p id="op">Join the order and your copy is delivered the moment you enter, right here on this page.</p>
 <div id="act"><a class="btn" href="index.html" data-ledger="join">Join and claim your copy</a></div>
 </div></div>
@@ -61,7 +61,7 @@ footer{border-top:1px solid var(--hl);padding-block:28px;font:400 14px/1 var(--c
 </div></div></section>
 
 <section class="pad"><div class="wrap terms">
-<div><h3>Real copies</h3><p>One hundred free copies, counted live. When they are gone, the counter says so.</p></div>
+<div><h3>Real copies</h3><p>A fixed number of free copies, counted live. When they are gone, the counter says so.</p></div>
 <div><h3>Yours for good</h3><p>Duplicate it into your Notion. It stays yours whether or not you keep coming back.</p></div>
 <div><h3>The lesson stays free</h3><p>The site's daily lesson is free for good, with or without The Ledger.</p></div>
 </div></section>
@@ -72,7 +72,7 @@ const URL='https://zcdszmvktizxydwgehsr.supabase.co',KEY='sb_publishable_JehALhv
 const $=id=>document.getElementById(id);
 function paint(s,me){
   const lim=s.limit||100,left=Math.max(0,lim-(s.claimed||0));
-  $('left').textContent=left;$('leftlab').textContent=(left===1?'copy free':'copies free')+', of '+lim;
+  $('left').textContent=left;$('leftlab').textContent=left===1?'free copy left':'free copies left';
   $('bar').style.setProperty('--w',(100*(s.claimed||0)/lim).toFixed(1)+'%');
   const act=$('act'),a=document.createElement('a');a.className='btn';a.dataset.ledger='open';
   const no=me&&me.no;
@@ -84,10 +84,10 @@ function paint(s,me){
     return}
   if(me&&me.signedIn){
     if(left>0){$('op').textContent='Claiming your copy.';act.replaceChildren()}
-    else{$('oh').textContent='The hundred free copies are taken.';$('op').textContent='The Ledger opens for purchase later. The daily lesson on the site stays free.';
+    else{$('oh').textContent='The free copies are taken.';$('op').textContent='The Ledger opens for purchase later. The daily lesson on the site stays free.';
       a.textContent='Purchase opens later';a.setAttribute('aria-disabled','true');act.replaceChildren(a)}
     return}
-  if(left===0){$('oh').textContent='The hundred free copies are taken.';$('op').textContent='The Ledger opens for purchase later. Join the order for the free daily lesson.';
+  if(left===0){$('oh').textContent='The free copies are taken.';$('op').textContent='The Ledger opens for purchase later. Join the order for the free daily lesson.';
     a.href='index.html';a.textContent='Join the order';act.replaceChildren(a)}
 }
 async function status(token){const r=await fetch(URL+'/rest/v1/rpc/ledger_status',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:'{}'});return r.ok?r.json():{claimed:0,limit:100}}

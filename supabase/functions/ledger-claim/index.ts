@@ -1,4 +1,4 @@
-// The Ledger, free for the first hundred members.
+// The Ledger, free while the free copies last (the limit lives in config: ledger_free_limit).
 // A signed-in member's page calls this once after sign-in: it takes a copy while copies remain
 // and mails the link. With the cron secret it instead mails every claim not yet mailed.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
@@ -25,15 +25,15 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 function letter(name: string | null, no: number, url: string) {
   const hello = name ? `${name.split(" ")[0]},` : "Initiate,";
   const n = String(no).padStart(3, "0");
-  const text = `${hello}\n\nYou are one of the first hundred. The Ledger, the Notion edition of the order, is yours. Copy No. ${n} of 100.\n\n` +
+  const text = `${hello}\n\nThe Ledger, the Notion edition of the order, is yours. Copy No. ${n}.\n\n` +
     `Open this link, then press Duplicate at the top right to keep it in your own Notion:\n${url}\n\n` +
     `Inside: every lesson of the four pillars, the temple, the ranks, the Codex, the vows and the decision journal.\n\n` +
     `The site still gives one lesson a day: ${SITE}/library/today/\n\nThe Mettle Method. Obey the process.`;
   const html = `<div style="max-width:520px;margin:0 auto;padding:36px 20px;background:#0D0D0C;color:#EDEBE5;font:400 17px/1.6 Helvetica,Arial,sans-serif">` +
-    `<p style="margin:0 0 6px;font:400 12px/1 Georgia,serif;letter-spacing:.2em;color:#94928B">THE METTLE METHOD · COPY No. ${n} OF 100</p>` +
+    `<p style="margin:0 0 6px;font:400 12px/1 Georgia,serif;letter-spacing:.2em;color:#94928B">THE METTLE METHOD · COPY No. ${n}</p>` +
     `<h1 style="margin:0 0 22px;font:400 34px/1.1 Georgia,serif;color:#EDEBE5">The Ledger is yours.</h1>` +
     `<p style="margin:0 0 16px">${esc(hello)}</p>` +
-    `<p style="margin:0 0 16px">You are one of the first hundred. The Ledger, the Notion edition of the order, is yours to keep.</p>` +
+    `<p style="margin:0 0 16px">The Ledger, the Notion edition of the order, is yours to keep.</p>` +
     `<p style="margin:0 0 24px"><a href="${esc(url)}" style="display:inline-block;padding:13px 22px;border:1px solid #EDEBE5;color:#EDEBE5;text-decoration:none">Open The Ledger</a></p>` +
     `<p style="margin:0 0 16px;color:#94928B">Then press Duplicate at the top right to keep it in your own Notion. Inside: every lesson of the four pillars, the temple, the ranks, the Codex, the vows and the decision journal.</p>` +
     `<p style="margin:0 0 16px;color:#94928B">The site still gives one lesson a day: <a href="${SITE}/library/today/" style="color:#D86A5F">today's lesson</a>.</p>` +
