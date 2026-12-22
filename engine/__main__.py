@@ -14,6 +14,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 from pathlib import Path
 import datetime as dt
 import sys
@@ -151,6 +152,14 @@ def cmd_kit(a) -> int:
                       "Images: " + ", ".join(sorted(p.name for p in out.glob(f'{x.id}-*.png'))) + "\n",
                       "### Instagram caption\n", publish.caption(x) + "\n",
                       "### Threads\n", thread + "\n"]
+    if os.environ.get("KIT_REEL") == "1":  # the reel: voiced on GitHub, silent where the voice service is out of reach
+        from . import reel
+        for x in todo:
+            try:
+                shutil.copy(reel.render(x.id), out / f"{x.id}-reel.mp4")
+                notes.append(f"Reel: {x.id}-reel.mp4\n")
+            except Exception as e:  # noqa: BLE001
+                print(f"::warning::reel for {x.id} failed: {e}")
     (out / "README.md").write_text("\n".join(notes), encoding="utf-8")
     print(f"kit for {day}: {', '.join(x.id for x in todo)} -> {out}")
     return 0

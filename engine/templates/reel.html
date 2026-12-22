@@ -9,7 +9,7 @@
   #stage.night { background: var(--night); }
   /* the photograph: greyscale, slow push-in, under a dark veil so type stays readable */
   #photo { position: absolute; inset: 0; display: none; }
-  #photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 10%; filter: grayscale(1) contrast(1.15); transform-origin: 50% 30%; }
+  #photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; filter: grayscale(1) contrast(1.15); transform-origin: 50% 30%; }
   #photo::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.62); }
   /* static grain */
   #stage::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .09; mix-blend-mode: overlay;
@@ -57,7 +57,8 @@
 
   .end { align-items: center; text-align: center; }
   .end img { width: 420px; height: 420px; filter: invert(1) brightness(.93); }
-  .cta-n { font: 400 44px var(--font-display); letter-spacing: .14em; margin-top: 56px; }
+  .cta-k { font: 400 30px var(--font-caps); letter-spacing: .4em; color: var(--oxblood); margin-top: 56px; }
+  .cta-n { font: 400 44px var(--font-display); letter-spacing: .14em; margin-top: 18px; }
   .cta-t { font: 400 84px var(--font-script); margin: 28px 0 36px; }
   .url { font: 400 26px var(--font-caps); letter-spacing: .25em; color: var(--ink-muted); }
 </style></head>
@@ -73,7 +74,7 @@ const A = (at, html, cls='') => `<div class="a ${cls}" data-at="${at}">${html}</
 // ---- layouts ---------------------------------------------------------------
 const num = String(D.number).padStart(2, '0');
 let tag = `✠ ${esc(D.pillar)}`;
-let photo = false, night = false;
+let photo = !!D.image && S.layout !== 'cta', night = false;
 let m = '';
 switch (S.layout) {
   case 'hook':
@@ -81,7 +82,7 @@ switch (S.layout) {
     m = A(0, `<p class="serif hook fit" data-max="132" data-min="78">${esc(S.text)}</p>`);
     break;
   case 'title':
-    tag = ''; photo = !!D.image;
+    tag = '';
     m = A(0, `<div class="title-k">✠ ${esc(D.pillar)} · ${esc(D.numeral)}</div>`) +
         A(.12, `<div class="serif title-n fit" data-max="120" data-min="72">${esc(D.title)}</div>`) +
         A(.3, `<div class="rule"></div>`, 'grow') +
@@ -111,9 +112,9 @@ switch (S.layout) {
     tag = ''; night = true;
     m = `<div class="end" style="display:flex;flex-direction:column">` +
         A(0, `<img src="${D.seal}" alt="">`) +
-        A(.15, `<div class="cta-n">THE METTLE METHOD</div>`) +
+        A(.05, `<div class="cta-k">JOIN</div>`) + A(.15, `<div class="cta-n">THE METTLE METHOD</div>`) +
         A(.3, `<div class="cta-t">Obey the process</div>`) +
-        A(.45, `<div class="url">${esc(D.brand.handle.toUpperCase())}</div>`) + `</div>`;
+        A(.45, `<div class="url">LINK IN BIO · ${esc(D.brand.handle.toUpperCase())}</div>`) + `</div>`;
     break;
 }
 $('#tag').innerHTML = tag;
