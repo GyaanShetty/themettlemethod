@@ -26,9 +26,11 @@
   <h3>One lesson opens each day.</h3>
   <p>Every day the order opens a new lesson, turning through Mind, Body, Faith and Relationships. Come back tomorrow for the next one.
   The full library of every lesson lives in <a href="/ledger.html">The Ledger</a>, our Notion edition, free for the first hundred members.</p>
-  <p><a class="btn" href="/home.html">Seal the day in your ledger</a> <a class="btn" href="/ledger.html">Get The Ledger</a></p>
+  <p><a class="btn" href="/home.html">Seal the day in your ledger</a> <a class="btn" href="/ledger.html" id="getledger">Get The Ledger</a></p>
 </div>
 <script>
+document.getElementById('getledger').addEventListener('click',()=>{try{fetch('https://zcdszmvktizxydwgehsr.supabase.co/rest/v1/events',{method:'POST',keepalive:true,headers:{apikey:'sb_publishable_JehALhvfz9RkH83hvAERvQ_t79YwqbO','Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({name:'ledger_click',props:{where:'today',which:'get'}})})}catch(e){}});
+
 (() => {
   const d = new Date(), pad = n => String(n).padStart(2, "0");
   const local = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());

@@ -89,9 +89,10 @@ async function claimLedger(){
     const j=r.ok?await r.json():{};MM.ledger=j;if(j.claimed)localStorage.setItem(k,JSON.stringify(j));
     document.dispatchEvent(new CustomEvent('mm:ledger',{detail:j}));return j}catch(e){return null}}
 MM.claimLedger=claimLedger;
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-ledger]');if(a)MM.track('ledger_click',{where:page,which:a.dataset.ledger})},true);
 document.addEventListener('mm:ready',()=>{claimLedger()});
 // ---- events: what the dashboard counts. No personal data beyond the member's own id.
-const CLIENT_EVENTS=['visit','signup','oath','seal','vow','post','upgrade_view','invite_sent'];
+const CLIENT_EVENTS=['visit','signup','oath','seal','vow','post','upgrade_view','invite_sent','ledger_click'];
 MM.track=(name,props)=>{if(!CLIENT_EVENTS.includes(name))return Promise.resolve();
   return sb.from('events').insert({name,props:props||{},user_id:MM.user?MM.user.id:null}).then(()=>{},()=>{})};
 const _sync=MM.sync;

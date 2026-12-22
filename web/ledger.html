@@ -41,7 +41,7 @@ footer{border-top:1px solid var(--hl);padding-block:28px;font:400 14px/1 var(--c
 <div class="meter" aria-hidden="true"><span id="bar"></span></div>
 <h2 id="oh">Free for the first hundred members.</h2>
 <p id="op">Join the order and your copy is delivered the moment you enter, right here on this page.</p>
-<div id="act"><a class="btn" href="index.html">Join and claim your copy</a></div>
+<div id="act"><a class="btn" href="index.html" data-ledger="join">Join and claim your copy</a></div>
 </div></div>
 <figure class="art" style="margin:0"><img src="assets/art2/codex.webp" alt="An open ledger lit by a single flame"><figcaption class="tag">✠ The Ledger · Notion</figcaption></figure>
 </div></section>
@@ -74,7 +74,7 @@ function paint(s,me){
   const lim=s.limit||100,left=Math.max(0,lim-(s.claimed||0));
   $('left').textContent=left;$('leftlab').textContent=(left===1?'copy free':'copies free')+', of '+lim;
   $('bar').style.setProperty('--w',(100*(s.claimed||0)/lim).toFixed(1)+'%');
-  const act=$('act'),a=document.createElement('a');a.className='btn';
+  const act=$('act'),a=document.createElement('a');a.className='btn';a.dataset.ledger='open';
   const no=me&&me.no;
   if(no){
     $('oh').textContent='Copy No. '+String(no).padStart(3,'0')+' is yours.';
@@ -95,7 +95,7 @@ let token=null;
 status().then(s=>paint(s,null)).catch(()=>{});
 document.addEventListener('mm:ledger',async e=>{const me=e.detail||{};try{const {data}=await window.MM.sb.auth.getSession();token=data.session&&data.session.access_token;
   const s=await status(token);
-  if(!me.no&&!s.mine&&s.url){paint(s,null);const a=document.createElement('a');a.className='btn';a.href=s.url;a.target='_blank';a.rel='noopener';a.textContent='Open The Ledger';$('op').textContent='You keep the order, so you do not take one of the hundred.';$('act').replaceChildren(a);return}
+  if(!me.no&&!s.mine&&s.url){paint(s,null);const a=document.createElement('a');a.className='btn';a.dataset.ledger='open';a.href=s.url;a.target='_blank';a.rel='noopener';a.textContent='Open The Ledger';$('op').textContent='You keep the order, so you do not take one of the hundred.';$('act').replaceChildren(a);return}
   paint(s,{signedIn:true,no:me.no||s.mine,url:me.url||s.url,emailed:me.emailed})}catch(_){}});
 })();
-</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d23"></script></body></html>
+</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d24"></script></body></html>
