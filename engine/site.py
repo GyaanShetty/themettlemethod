@@ -24,6 +24,8 @@ from .content import ROOT, all_models, config
 TPL = Environment(loader=FileSystemLoader(Path(__file__).parent / "templates" / "site"),
                   autoescape=select_autoescape(["html", "xml"]))
 OUT = ROOT / "build" / "site"
+API_DATA = ROOT / "api" / "_lessons.json"
+GATED = {"mind", "body", "faith", "relationships"}
 
 
 def _md(text: str) -> str:
@@ -41,7 +43,16 @@ def build(today: dt.date | None = None) -> Path:
     from .content import all_items, tracks
     trs = tracks()
     by_track: dict[str, list[dict]] = {}
-    for tr, meta in trs.items():
+    gated: list[dict] = []
+    for tr, meta in list(trs.items()):
+        if tr in GATED:
+            # the daily pillar lessons are never published as static pages: the site serves one a day
+            # through /api/today; the full library lives in the Notion edition
+            for i in all_items(tr):
+                i["track"] = tr
+                gated.append(i)
+            del trs[tr]
+            continue
         items = [i for i in all_items(tr) if i["publish_on"] <= today + dt.timedelta(days=120)]  # future ones hidden client-side
         for i in items:
             i["track"], i["track_label"] = tr, meta["label"]
@@ -65,7 +76,7 @@ def build(today: dt.date | None = None) -> Path:
     for f in (ROOT / "brand" / "fonts").glob("*.woff2"):
         shutil.copy(f, OUT / "fonts" / f.name)
 
-    nav = [(m["label"], f"{root}/{t}/") for t, m in trs.items()] + [("Products", f"{root}/products/")]
+    nav = [("Today", f"{root}/today/")] + [(m["label"], f"{root}/{t}/") for t, m in trs.items()]
     ctx = dict(b=b, root=root, base=base, year=today.year, models=models, products=products,
                tracks=trs, by_track=by_track, latest=latest, nav=nav)
 
@@ -86,22 +97,26 @@ def build(today: dt.date | None = None) -> Path:
     page("products/index.html", "products.html", title=f"Products · {b['name']}",
          description="Templates and tools for clearer thinking.")
     page("404.html", "404.html", title="Not found", description=b["tagline"])
+    page("today/index.html", "today.html", title=f"Today's lesson · {b['name']}",
+         description="One lesson a day, across four pillars. Free, and open to all.")
 
     def rfc822(d):
         return format_datetime(dt.datetime.combine(d, dt.time(13, 30), tzinfo=dt.timezone.utc))
     (OUT / "feed.xml").write_text(TPL.get_template("feed.xml").render(**ctx, rfc822=rfc822), encoding="utf-8")
-    urls = [f"{base}/", f"{base}/products/"] + [f"{base}/{t}/" for t in trs] + [base + i["url"][len(root):] for i in latest]
+    urls = [f"{base}/", f"{base}/today/"] + [f"{base}/{t}/" for t in trs] + [base + i["url"][len(root):] for i in latest]
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
-    # today's work for the home page: every published daily lesson with its example and task
+    # the gated daily lessons go to the serverless function only, never to the public output
     import json
-    daily = [i for v in by_track.values() for i in v if i.get("task")]
-    (OUT / "lessons.json").write_text(json.dumps([
-        {"slug": i["slug"], "title": i["title"], "pillar": i.get("pillar"), "summary": i["summary"],
-         "example": i.get("example", ""), "task": i["task"], "date": i["publish_on"].isoformat(),
-         "url": i["url"], "number": i.get("number")} for i in sorted(daily, key=lambda i: i["publish_on"])],
+    gated.sort(key=lambda i: (i["publish_on"], i.get("number", 0)))
+    API_DATA.parent.mkdir(parents=True, exist_ok=True)
+    API_DATA.write_text(json.dumps([
+        {"slug": i["slug"], "title": i["title"], "pillar": i.get("pillar") or i["track"], "summary": i["summary"],
+         "headline": i.get("headline", ""), "example": i.get("example", ""), "task": i.get("task", ""),
+         "date": i["publish_on"].isoformat(), "number": k + 1, "html": _md(i["article"]),
+         "image": (i["image"].split("/")[-1] if i.get("image") else "")} for k, i in enumerate(gated)],
         ensure_ascii=False), encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
     return OUT

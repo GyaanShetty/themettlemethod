@@ -49,7 +49,7 @@ async function load(){
   const [p,s,d]=await Promise.all([
     sb.from('profiles').select('*').eq('id',MM.user.id).single(),
     sb.from('standings').select('*').eq('user_id',MM.user.id).single(),
-    sb.from('days').select('day,oath_at,sealed_at,review').eq('user_id',MM.user.id).order('day',{ascending:false}).limit(60)]);
+    sb.from('days').select('day,oath_at,sealed_at,review,ticks').eq('user_id',MM.user.id).order('day',{ascending:false}).limit(60)]);
   MM.profile=p.data;MM.standing=s.data||{days_kept:0,rank:0,flame_lit:false};MM.days=d.data||[];
   if(page==='index'){location.replace('home.html');return}
   const first=(MM.profile&&MM.profile.display_name||'Initiate').split(' ')[0];
@@ -103,5 +103,5 @@ try{if(!sessionStorage.getItem('mm.v.'+page)){sessionStorage.setItem('mm.v.'+pag
   let from='';try{from=document.referrer?new URL(document.referrer).hostname:''}catch(e){}
   MM.ready=load().then(()=>MM.track('visit',{page,from}))}else MM.ready=load()}catch(e){MM.ready=load()}
 // the pages' live wiring lives in order.js
-const o=document.createElement('script');o.src='assets/js/order.js';document.head.appendChild(o);
+const o=document.createElement('script');o.src='assets/js/order.js?v=d22';document.head.appendChild(o);
 })();

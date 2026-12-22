@@ -154,7 +154,7 @@ async function inner(){
   MM.track('upgrade_view');
   const {data}=await sb.from('config').select('key,value').in('key',['price_inner_monthly','price_inner_yearly','price_currency','inner_checkout_url']);
   const c=Object.fromEntries((data||[]).map(r=>[r.key,r.value]));
-  const money=v=>v==null?'[PRICE]':new Intl.NumberFormat(undefined,{style:'currency',currency:c.price_currency||'USD',maximumFractionDigits:2}).format(v);
+  const money=v=>v==null?'Later':new Intl.NumberFormat(undefined,{style:'currency',currency:c.price_currency||'USD',maximumFractionDigits:2}).format(v);
   const set=(s,t)=>{const e=$(s);if(e)e.textContent=t};
   const join=$('#join'),note=$('#join-note');
   // payments are paused until a checkout link exists: show no prices and no join button
