@@ -95,4 +95,4 @@ function reveal(){const k=Object.entries(tally).sort((a,b)=>b[1]-a[1])[0][0],h=H
  r.append(img,l,t,m,d,again);r.hidden=false;document.querySelectorAll('.house').forEach(x=>x.classList.toggle('mine',x.id==='h-'+k))}
 document.addEventListener('mm:ready',e=>{const k=(e.detail.standing||{}).days_kept||0,d=document.getElementById('door');if(d)d.textContent=k>=500?'The door is open to you':'You are '+(500-k)+(500-k===1?' day':' days')+' from the door'});
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const els=[...document.querySelectorAll('[data-speed]')];const f=()=>els.forEach(el=>{const r=el.parentElement.getBoundingClientRect();el.style.setProperty('--py',(-(r.top+r.height/2-innerHeight/2)*.2).toFixed(1)+'px')});addEventListener('scroll',f,{passive:true});f()}
-</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d23"></script></html>
+</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d24"></script></html>
