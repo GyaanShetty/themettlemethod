@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block head %}<style>
+  h1 { font-size: clamp(44px, 8vw, 72px); margin: 14px 0 18px; }
+  .lead { font-size: 22px; line-height: 1.45; color: var(--muted); margin-bottom: 32px; max-width: 34ch; }
+  .art { width: 100%; aspect-ratio: 3 / 2; background: #000 center / cover no-repeat; filter: grayscale(1) contrast(1.1);
+         border: 1px solid var(--line); margin: 0 0 36px; }
+  .prose h2 { font-size: 30px; margin: 44px 0 14px; }
+  .prose p, .prose ul, .prose ol { margin-bottom: 18px; }
+  .prose ul, .prose ol { padding-left: 24px; }
+  .prose blockquote { border-left: 2px solid var(--line); padding-left: 18px; color: var(--muted); margin: 0 0 18px; }
+  .task { margin-top: 40px; padding: 28px; background: var(--surface); border: 1px solid var(--line); }
+  .task b { display: block; font: 600 13px/1 'Hanken Grotesk', sans-serif; letter-spacing: .14em; text-transform: uppercase;
+            color: var(--muted); margin-bottom: 12px; }
+  .gate { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
+  .gate h3 { color: var(--ink); font-size: 24px; margin-bottom: 8px; }
+  .wait { color: var(--muted); }
+</style>{% endblock %}
+{% block main %}
+<div class="kicker" id="kick">Today's lesson</div>
+<h1 id="title">One lesson a day.</h1>
+<p class="lead" id="sum"><span class="wait">Opening today's lesson…</span></p>
+<div class="art" id="art" hidden></div>
+<article class="prose" id="body"></article>
+<div class="task" id="taskbox" hidden><b>Today's task</b><span id="task"></span></div>
+<div class="gate">
+  <h3>One lesson opens each day.</h3>
+  <p>Every day the order opens a new lesson, turning through Mind, Body, Faith and Relationships. Come back tomorrow for the next one.
+  The full library of every lesson lives in The Ledger, our Notion edition.</p>
+  <p><a class="btn" href="/home.html">Seal the day in your ledger</a></p>
+</div>
+<script>
+(() => {
+  const d = new Date(), pad = n => String(n).padStart(2, "0");
+  const local = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  const P = { mind: "Mind", body: "Body", faith: "Faith", relationships: "Relationships" };
+  const ART = { mind: "mind", body: "body", faith: "faith", relationships: "bond" };
+  const $ = id => document.getElementById(id);
+  fetch("/api/today?d=" + local).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(t => {
+    $("kick").textContent = "Today · " + (P[t.pillar] || "") + " · No. " + pad(t.number);
+    $("title").textContent = t.title;
+    $("sum").textContent = t.summary;
+    document.title = t.title + " · The Mettle Method";
+    $("body").innerHTML = t.html;
+    if (t.task) { $("task").textContent = t.task; $("taskbox").hidden = false; }
+    const a = $("art"), img = new Image(), main = "/assets/art/lessons/" + t.slug + ".webp";
+    img.onload = () => { a.style.backgroundImage = "url(" + main + ")"; a.hidden = false; };
+    img.onerror = () => { a.style.backgroundImage = "url(/assets/art/" + (ART[t.pillar] || "temple") + ".webp)"; a.hidden = false; };
+    img.src = main;
+  }).catch(() => { $("sum").textContent = "The lesson could not be opened. Please refresh in a moment."; });
+})();
+</script>
+{% endblock %}

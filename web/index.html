@@ -107,72 +107,7 @@ footer{border-top:1px solid var(--hair);padding-block:28px;font:400 14px/1 var(-
 <footer class="pad" id="efoot">@themettlemethod · Learn something useful every day</footer>
 
 
-<div id="home" hidden>
-<style>
-#home{--bg:#0D0D0C;--fg:#EDEBE5;--mu:#94928B;--hl:#262523;--ac:#D86A5F;background:var(--bg);color:var(--fg);min-height:100vh}
-#home .wrap{max-width:1180px;margin:0 auto}
-.h-nav{display:flex;align-items:center;gap:18px;padding-block:18px;border-bottom:1px solid var(--hl);flex-wrap:wrap}
-.h-nav img{width:46px;height:46px}
-.h-nav .nm{font:400 17px/1 var(--display);letter-spacing:.18em}
-.h-nav nav{margin-left:auto;display:flex;gap:26px;flex-wrap:wrap;font:400 15px/1 var(--caps);letter-spacing:.1em}
-.h-nav nav a{color:var(--mu);text-decoration:none} .h-nav nav a.cur{color:var(--fg)}
-.h-av{width:36px;height:36px;border-radius:50%;border:1px solid var(--mu);display:grid;place-items:center;font:400 15px/1 var(--display);background:none;color:var(--fg);cursor:pointer}
-.h-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:end;padding-block:72px 56px}
-.h-lab{font:400 14px/1.3 var(--caps);letter-spacing:.14em;color:var(--mu)}
-.h-hero h1{margin:10px 0 0;font:400 clamp(64px,11vw,148px)/.9 var(--display);letter-spacing:-.01em}
-.h-hero .greet{margin:18px 0 0;font:400 22px/1.4 var(--display);color:var(--mu)}
-.h-week{display:flex;gap:8px;margin-top:28px}
-.h-week .d{width:40px;height:52px;border:1px solid var(--hl);display:grid;place-items:end center;padding-bottom:6px;font:400 13px/1 var(--caps);color:var(--mu)}
-.h-week .d.on{background:#1A1918;border-color:#3A3935;color:var(--fg)} .h-week .d.now{border-color:var(--ac)}
-.h-arch{position:relative;aspect-ratio:3/4;max-width:100%;border-radius:999px 999px 0 0;border:1px solid #3A3935;overflow:hidden;background:radial-gradient(70% 55% at 50% 38%,#2A2926,#0D0D0C 75%);display:flex;flex-direction:column;justify-content:flex-end;padding:32px}
-.h-arch img{position:absolute;left:50%;top:14%;width:62%;transform:translateX(-50%);opacity:.9}
-.h-arch .tl{position:relative;font:400 clamp(34px,4vw,52px)/1 var(--display)}
-.h-arch p{position:relative;margin:12px 0 18px;color:#C9C7C0;max-width:36ch}
-.h-btn{display:inline-block;align-self:flex-start;font:500 15px/1 var(--sans);padding:14px 20px;border-radius:2px;background:var(--fg);color:var(--bg);text-decoration:none}
-.h-quote{border-top:1px solid var(--hl);border-bottom:1px solid var(--hl);padding-block:64px;text-align:center}
-.h-quote q{display:block;font:400 clamp(44px,7vw,92px)/1.05 var(--hand);quotes:none}
-.h-quote .h-lab{display:block;margin-top:18px}
-.h-sec{padding-block:72px}
-.h-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:32px}
-.h-head h2{margin:0;font:400 clamp(32px,4vw,48px)/1 var(--display);letter-spacing:.02em}
-.h-pils{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--hl)}
-.h-pil{padding:28px 24px 28px 0;display:flex;flex-direction:column;gap:8px;border-right:1px solid var(--hl)}
-.h-pil+.h-pil{padding-left:24px} .h-pil:last-child{border-right:0}
-.h-num{font:400 44px/1 var(--display);color:#4A4844}
-.h-pil h3{margin:6px 0 0;font:400 30px/1 var(--display)} .h-pil p{margin:0;color:var(--mu)}
-.h-bar{height:2px;background:var(--hl);margin-top:14px} .h-bar span{display:block;height:100%;background:var(--fg)}
-.h-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--hl);border-left:1px solid var(--hl)}
-.h-card{display:flex;flex-direction:column;gap:10px;padding:28px;border-right:1px solid var(--hl);border-bottom:1px solid var(--hl);color:var(--fg);text-decoration:none;min-height:190px}
-.h-card:hover{background:#151514}
-.h-t{font:400 30px/1.05 var(--display)} .h-d{color:var(--mu)}
-.h-prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.h-prod{border:1px solid var(--hl);padding:32px;display:flex;flex-direction:column;gap:10px}
-.h-prod h3{margin:0;font:400 34px/1 var(--display)} .h-prod p{margin:0;color:var(--mu)}
-.h-prod .row{display:flex;gap:14px;align-items:center;margin-top:10px} .h-prod .pr{font:400 17px/1 var(--caps);letter-spacing:.08em}
-.h-ghost{display:inline-block;font:500 15px/1 var(--sans);padding:13px 18px;border:1px solid var(--fg);border-radius:2px;color:var(--fg);text-decoration:none}
-.h-foot{border-top:1px solid var(--hl);padding-block:36px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;color:var(--mu);font:400 14px/1 var(--caps);letter-spacing:.12em}
-.h-foot img{width:56px;height:56px} .h-foot button{margin-left:auto;background:none;border:1px solid var(--hl);color:var(--mu);font:inherit;padding:10px 14px;cursor:pointer}
-#home a:focus-visible,#home button:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
-@media (max-width:820px){.h-hero{grid-template-columns:minmax(0,1fr);padding-block:40px} .h-pils{grid-template-columns:repeat(2,minmax(0,1fr))} .h-pil,.h-pil+.h-pil{padding:22px 16px;border-bottom:1px solid var(--hl)} .h-grid,.h-prods{grid-template-columns:minmax(0,1fr)} .h-nav nav{margin-left:0;order:3;width:100%} .h-week .d{width:34px}}
-</style>
-<header class="pad"><div class="wrap h-nav"><img loading="lazy" decoding="async" src="assets/img/b4ef37ce15.webp" alt="The Mettle Method seal"><span class="nm">THE METTLE METHOD</span>
-<nav><a class="cur" href="#home">Today</a><a href="#home">Library</a><a href="#home">Pillars</a><a href="#home">Journal</a><a href="#home">Shop</a></nav><button class="h-av" type="button" aria-label="Your account">G</button></div></header>
-<main class="pad">
-<div class="wrap h-hero">
-<div><span class="h-lab">Your practice · Since 15 Oct 2026</span><h1>Day 37</h1><p class="greet">Good morning, Gyaan. Five days unbroken this week.</p>
-<div class="h-week"><span class="d on"><b>M</b></span><span class="d on"><b>T</b></span><span class="d on"><b>W</b></span><span class="d on"><b>T</b></span><span class="d on now"><b>F</b></span><span class="d"><b>S</b></span><span class="d"><b>S</b></span></div></div>
-<div class="h-arch"><img loading="lazy" decoding="async" src="assets/img/b4ef37ce15.webp" alt=""><span class="h-lab">Today · Mind · No. 015 · 3 min</span><span class="tl">Amor Fati</span><p>Love what happens, because it already has. The obstacle is not in the way; it is the way.</p><a class="h-btn" href="#home">Begin today's lesson</a></div>
-</div>
-</main>
-<section class="h-quote pad"><q>“The impediment to action advances action.”</q><span class="h-lab">Marcus Aurelius · Meditations, V.20</span></section>
-<section class="pad h-sec"><div class="wrap"><div class="h-head"><h2>The four pillars</h2><span class="h-lab">Your balance this month</span></div><div class="h-pils"><div class="h-pil"><span class="h-num">I</span><h3>Mind</h3><p>Think clearly. Decide well.</p><div class="h-bar"><span style="width:42%"></span></div><span class="h-lab">42% of the path</span></div><div class="h-pil"><span class="h-num">II</span><h3>Body</h3><p>Train the vessel.</p><div class="h-bar"><span style="width:28%"></span></div><span class="h-lab">28% of the path</span></div><div class="h-pil"><span class="h-num">III</span><h3>Faith</h3><p>Hold to what matters.</p><div class="h-bar"><span style="width:15%"></span></div><span class="h-lab">15% of the path</span></div><div class="h-pil"><span class="h-num">IV</span><h3>Relationships</h3><p>Keep your word.</p><div class="h-bar"><span style="width:35%"></span></div><span class="h-lab">35% of the path</span></div></div></div></section>
-<section class="pad h-sec" style="padding-top:0"><div class="wrap"><div class="h-head"><h2>The library</h2><span class="h-lab">15 lessons · newest first</span></div><div class="h-grid"><a class="h-card" href="#home"><span class="h-lab">Mind · No. 015</span><span class="h-t">Amor Fati</span><span class="h-d">Love what happens, because it already has.</span></a><a class="h-card" href="#home"><span class="h-lab">Body · No. 014</span><span class="h-t">The Cold Morning</span><span class="h-d">Discomfort chosen at dawn makes the day easy.</span></a><a class="h-card" href="#home"><span class="h-lab">Faith · No. 013</span><span class="h-t">Memento Mori</span><span class="h-d">Remember you will die. Spend today like it counts.</span></a><a class="h-card" href="#home"><span class="h-lab">Relationships · No. 012</span><span class="h-t">The Dichotomy of Control</span><span class="h-d">Your effort is yours. Their response is not.</span></a><a class="h-card" href="#home"><span class="h-lab">Mind · No. 011</span><span class="h-t">Second-Order Thinking</span><span class="h-d">Ask what happens next, then after that.</span></a><a class="h-card" href="#home"><span class="h-lab">Mind · No. 010</span><span class="h-t">Inversion</span><span class="h-d">List what guarantees failure. Avoid it.</span></a></div></div></section>
-<section class="pad h-sec" style="padding-top:0"><div class="wrap"><div class="h-head"><h2>Tools for the practice</h2><span class="h-lab">Members' shop</span></div><div class="h-prods">
-<div class="h-prod"><span class="h-lab">Mind · Notion template</span><h3>Decision Journal</h3><p>Log choices, predict outcomes, review them in 90 days.</p><div class="row"><a class="h-btn" href="#home">Get it</a><span class="pr">$19</span></div></div>
-<div class="h-prod"><span class="h-lab">Mind · Card deck</span><h3>The Mental Models Deck</h3><p>Thirty models on printable cards, one for each day of a month.</p><div class="row"><a class="h-ghost" href="#home">Coming soon</a><span class="pr">$9</span></div></div>
-</div></div></section>
-<footer class="pad"><div class="wrap h-foot"><img loading="lazy" decoding="async" src="assets/img/b4ef37ce15.webp" alt=""><span>Obey the process · @themettlemethod</span><button type="button" id="out" onclick="MM.signOut()">Sign out</button></div></footer>
-</div>
+
 <script>
 document.documentElement.classList.add('js');
 const seal=document.getElementById('seal'),root=document.documentElement;
@@ -190,9 +125,9 @@ function layout(){
 addEventListener('scroll',()=>{if(!seal.hidden)layout()},{passive:true});addEventListener('resize',layout);layout();
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.remove('wait');io.unobserve(en.target)}}),{threshold:.3});
 document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i*.25)+'s';io.observe(el)});
-function enter(){location.href='home.html';return;document.getElementById('enterview').hidden=true;document.getElementById('efoot').hidden=true;document.getElementById('home').hidden=false;seal.hidden=true;document.querySelector('.top').hidden=true;scrollTo(0,0);location.hash='home'}
+function enter(){location.href='home.html'}
 document.getElementById('signup').onclick=()=>MM.signIn();document.getElementById('login').onclick=()=>MM.signIn();
-if(location.hash==='#home')enter();
+if(location.hash==='#home')location.href='home.html';
 document.getElementById('out').onclick=()=>{location.hash='';location.reload()};
 </script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d21"></script></html>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d22"></script></html>
