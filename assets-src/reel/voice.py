@@ -10,7 +10,7 @@ import urllib.request
 os.makedirs("out", exist_ok=True)
 LINES = json.load(open("assets-src/reel/vo.json"))
 FISH_KEY = os.environ.get("FISH_API_KEY", "")
-FISH_VOICE = os.environ.get("FISH_VOICE_ID", "")
+FISH_VOICE = os.environ.get("FISH_VOICE_ID") or "709aedcd107048718576f209d6f4ac8a"
 FISH_MODEL = os.environ.get("FISH_MODEL", "s2.1-pro-free")
 
 
