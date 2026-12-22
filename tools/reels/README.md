@@ -9,8 +9,13 @@ The house style for every reel: real stock footage for the hook, hand-drawn diag
 - Transition: oxblood bar drops, doors close, the seal stamps in with "THE METTLE METHOD", doors part. 1 s, centred on the cut, with a low thud. Use it once after the hook and once before the end card.
 - End card: seal over dark footage, "JOIN · The Mettle Method · One lesson a day. Link in bio."
 
+## Rules (22 Dec update)
+- Everything black and white. The only colours are the brand tokens: ink #111, paper #FAFAF7, black #0D0D0C, and oxblood #7A2420, used only for accents inside the drawn explanations. No tinted footage.
+- The transition is black (bar, doors) with the silver seal and paper-white wordmark.
+- Explanations are never just line drawings. Mix in torn-paper cutouts (newspaper halftone or inked engravings, `mkcut.py`), ransom-note word labels, and small looping B&W video windows in a torn frame (`P.vid`). Drawings get detail: hatching (`P.hatch`), steps, entablatures, fluting.
+
 ## Voice
-edge-tts en-US-ChristopherNeural, rate -12%, pitch -6Hz, then `vfx.sh` (pitch down ~1.4 semitones, warm EQ, soft room) and silence trim. Lines are rendered on GitHub Actions (`assets-src/reel/voice.py`).
+Fish Audio when the `FISH_API_KEY` secret and `FISH_VOICE_ID` variable are set (free model s2.1-pro-free); otherwise edge-tts en-US-ChristopherNeural, rate -12%, pitch -6Hz, then `vfx.sh` (pitch down ~1.4 semitones, warm EQ, soft room) and silence trim. Lines are rendered on GitHub Actions (`assets-src/reel/voice.py`).
 
 ## Music
 `music.py` makes a faint D-minor ambient pad, mixed at 13% under the voice.

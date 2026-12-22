@@ -8,7 +8,7 @@ def overlay(lines,out,y=1380,size=76,kicker=None):
     sh=sh.filter(ImageFilter.GaussianBlur(14))
     o=Image.alpha_composite(o,sh);d=ImageDraw.Draw(o)
     for i,l in enumerate(lines): d.text((540,y+i*int(size*1.25)),l,font=F,fill=(250,250,247,255),anchor='mm')
-    if kicker: d.text((540,y-110),kicker,font=K,fill=(216,106,95,255),anchor='mm')
+    if kicker: d.text((540,y-110),kicker,font=K,fill=(169,167,160,255),anchor='mm')
     d.text((540,1850),'THE METTLE METHOD',font=K,fill=(250,250,247,190),anchor='mm')
     o.save(out)
 def seg(src,ss,dur,lines,out,tint=False,kicker=None,speed=1.0):
@@ -28,5 +28,5 @@ if __name__=='__main__':
     seg(M+'gym_3.mp4',1,1.3,['to rebuild'],'seg_inC2.mp4')
     seg(M+'mountain_0.mp4',1,1.3,['all four.'],'seg_inC3.mp4')
     seg(M+'running_0.mp4',0.5,2.0,['Free.'],'seg_inD1.mp4')
-    seg(M+'fire_1.mp4',0.5,1.8,['Daily.'],'seg_inD2.mp4',tint=True)
+    seg(M+'fire_1.mp4',0.5,1.8,['Daily.'],'seg_inD2.mp4')
     seg(M+'ocean_0.mp4',0.5,2.2,['For men who','refuse to drift.'],'seg_inD3.mp4')

@@ -1,13 +1,20 @@
 export default P=>{
- P.text('THE FOUR PILLARS',540,300,0,.4,'n');
- P.line([[110,700],[540,470],[970,700],[110,700]],.2,.9);
- P.line([[90,725],[990,725]],.9,.3);
- const xs=[150,370,590,810],L=['MIND','BODY','FAITH','BONDS'];
- const nm=['Mind','Body','Faith','Relationships'];
- xs.forEach((x,i)=>{P.column(x,740,120,560,1.1+i*.35,.8);P.text(nm[i],x+60,1400,2.6+i*1.0,.5,'c',undefined,i==3?36:44)});
- P.line([[70,1320],[1010,1320]],2.4,.3);P.line([[50,1350],[1030,1350]],2.5,.3);
- // crack in one column at in3 (starts ~7.1)
- P.line([[835,760],[870,900],[845,1000],[890,1120],[860,1300]],7.3,.9,'ink ox');
- P.line([[870,900],[905,950]],7.9,.3,'ink ox thin');P.line([[845,1000],[815,1050]],8.1,.3,'ink ox thin');
- P.text('neglect one',540,1530,8.3,.5,'s');
- return {dur:10.4,caps:[[0,7.0,'Mind. Body. Faith. Relationships.'],[7.0,10.4,'Neglect one, and the whole temple cracks.']]}}
+ const C='cut/';
+ P.text('THE FOUR PILLARS',540,230,0,.4,'n');
+ P.img(C+'mind.png',20,290,440,1.2,-6);
+ P.vid(C+'gym.webm',560,300,330,400,2.2,5);
+ P.img(C+'faith.png',90,660,460,3.2,4);
+ P.img(C+'rel.png',560,700,460,4.4,-4);
+ const Y=1040;
+ P.line([[150,Y+170],[540,Y+30],[930,Y+170],[150,Y+170]],.2,.8);
+ P.circ(540,Y+110,34,.7,.35);P.circ(540,Y+110,20,.9,.3,'ink thin');
+ P.line([[130,Y+185],[950,Y+185]],.9,.25);P.line([[130,Y+225],[950,Y+225]],1.0,.25);
+ for(let i=0;i<21;i++)P.line([[145+i*38,Y+185],[145+i*38,Y+203]],1.05+i*.015,.05,'ink thin');
+ const xs=[185,385,585,785],nm=['MIND','BODY','FAITH','BONDS'];
+ xs.forEach((x,i)=>{P.column(x,Y+235,100,400,1.1+i*.3,.8);P.hatch(x+70,Y+255,22,360,1.8+i*.3,.4,12,'ink thin')});
+ P.line([[110,Y+640],[970,Y+640]],2.2,.3);P.line([[90,Y+672],[990,Y+672]],2.3,.3);P.line([[70,Y+704],[1010,Y+704]],2.4,.3);
+ nm.forEach((n,i)=>P.img(C+'r_'+n+'.png',xs[i]-45,Y+500,190,1.3+i*1.0,(i%2?3:-3)));
+ P.line([[810,Y+245],[850,Y+360],[822,Y+450],[862,Y+560],[835,Y+635]],7.3,.9,'ink ox');
+ P.line([[850,Y+360],[885,Y+400]],7.9,.3,'ink ox thin');P.line([[822,Y+450],[795,Y+490]],8.1,.3,'ink ox thin');
+ P.img(C+'r_NEGLECT.png',290,Y+725,500,8.2,-2);
+ return {dur:10.4,caps:[]}}

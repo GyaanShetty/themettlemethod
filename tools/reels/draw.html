@@ -36,17 +36,26 @@ const P={
  fig(x,y,t0,s=1){P.circ(x,y,40*s,t0,.4);P.line([[x,y+40*s],[x,y+200*s]],t0+.3,.3);P.line([[x-70*s,y+110*s],[x,y+85*s],[x+70*s,y+110*s]],t0+.5,.3);P.line([[x-55*s,y+310*s],[x,y+200*s],[x+55*s,y+310*s]],t0+.7,.3)},
  column(x,y,w,h,t0,dur=.7,cls){P.line([[x-12,y],[x+w+12,y]],t0,.2,cls);P.line([[x,y],[x,y+h]],t0+.15,dur*.5,cls);P.line([[x+w,y],[x+w,y+h]],t0+.25,dur*.5,cls);P.line([[x-12,y+h],[x+w+12,y+h]],t0+dur*.6,.2,cls);for(let i=1;i<3;i++)P.line([[x+w*i/3,y+20],[x+w*i/3,y+h-20]],t0+dur*.7,.3,'ink thin')},
  clock(cx,cy,R,t0){P.circ(cx,cy,R,t0,.6);P.line([[cx,cy],[cx,cy-R*.65]],t0+.6,.2);P.line([[cx,cy],[cx+R*.5,cy]],t0+.75,.2);for(let i=0;i<12;i++){const a=i/12*Math.PI*2;P.line([[cx+R*.85*Math.cos(a),cy+R*.85*Math.sin(a)],[cx+R*.95*Math.cos(a),cy+R*.95*Math.sin(a)]],t0+.9+i*.02,.05,'ink thin')}},
+
+ img(src,x,y,w,t0,rot=0){const e=document.createElementNS(NS,'image');e.setAttribute('href',src);e.setAttribute('x',x);e.setAttribute('y',y);e.setAttribute('width',w);S.appendChild(e);I.push({el:e,t0,dur:.35,k:'i',x,y,w,rot});return e},
+ vid(src,x,y,w,h,t0,rot=0){const box=document.createElement('div');box.style.cssText=`position:absolute;left:${x}px;top:${y}px;width:${w+36}px;height:${h+36}px;opacity:0;transform:rotate(${rot}deg)`;const v=document.createElement('video');v.src=src;v.muted=true;v.preload='auto';v.style.cssText=`position:absolute;left:18px;top:18px;width:${w}px;height:${h}px;object-fit:cover`;const f=document.createElement('img');f.src='cut/vframe.png';f.style.cssText=`position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(6px 10px 10px rgba(0,0,0,.35))`;box.append(v,f);document.body.append(box);I.push({el:box,v,t0,dur:.35,k:'v',rot});return box},
+ hatch(x,y,w,h,t0,dur=.6,gap=16,cls='ink thin'){for(let i=-h;i<w;i+=gap){const x1=Math.max(x,x+i),y1=y+Math.max(0,-i),x2=Math.min(x+w,x+i+h),y2=y+Math.min(h,w-i);P.line([[x1,y1],[x2,y2]],t0+dur*(i+h)/(w+h),.12,cls)}},
  paper(x,y,w,h,t0){P.rect(x,y,w,h,t0,.5);for(let i=1;i<5;i++)P.line([[x+25,y+h*i/5],[x+w-25,y+h*i/5]],t0+.4+i*.08,.15,'ink thin')},
 };
 let CAPS=[],DUR=5,HEADER='';
-window.setT=function(t){
+window.setT=async function(t){
+ const seeks=[];
  for(const it of I){const k=Math.max(0,Math.min(1,(t-it.t0)/it.dur));it.el.style.opacity=k>0?1:0;
+  if(it.k==='i'||it.k==='v'){const e=1-Math.pow(1-k,3),sc=1.25-0.25*e;
+   if(it.k==='i'){const cx=it.x+it.w/2,cy=it.y+it.w/2;it.el.setAttribute('transform',`rotate(${it.rot*e} ${cx} ${cy}) translate(${cx} ${cy}) scale(${sc}) translate(${-cx} ${-cy})`);}
+   else{it.el.style.transform=`rotate(${it.rot}deg) scale(${sc})`;const vt=Math.max(0,t-it.t0)%Math.max(.5,(it.v.duration||4)-.1);if(Math.abs(it.v.currentTime-vt)>0.01){seeks.push(new Promise(r=>{it.v.addEventListener('seeked',r,{once:true});setTimeout(r,800)}));it.v.currentTime=vt}}
+   continue}
   if(it.k==='p'){if(!it.L){it.L=it.el.getTotalLength();it.el.style.strokeDasharray=it.L+' '+it.L}it.el.style.strokeDashoffset=it.L*(1-k)}
   else it.el.textContent=it.s.slice(0,Math.ceil(it.s.length*k));}
  const c=CAPS.find(c=>t>=c[0]&&t<c[1]);cap.textContent=c?c[2]:'';
- S.style.opacity=Math.min(1,(DUR-t)/0.2,t/0.12+0.0001>1?1:t/0.12);
+ const op=Math.min(1,(DUR-t)/0.2);S.style.opacity=op;document.querySelectorAll('body>div:not(#paper)').forEach(b=>b.style.opacity=Math.min(+b.style.opacity||0,op));await Promise.all(seeks);
 };
 const cap=document.createElementNS(NS,'text');cap.setAttribute('x',540);cap.setAttribute('y',1700);cap.setAttribute('text-anchor','middle');cap.setAttribute('class','cap');S.appendChild(cap);
-const mark=document.createElementNS(NS,'text');mark.setAttribute('x',540);mark.setAttribute('y',1850);mark.setAttribute('text-anchor','middle');mark.setAttribute('class','n');mark.style.fontSize='28px';mark.textContent='THE METTLE METHOD';S.appendChild(mark);
-window.load=async function(src){const m=await import(src+'?'+Math.random());const o=m.default(P);DUR=o.dur;CAPS=o.caps||[];await document.fonts.ready;return DUR};
+const mark=document.createElementNS(NS,'text');mark.setAttribute('x',540);mark.setAttribute('y',1888);mark.setAttribute('text-anchor','middle');mark.setAttribute('class','n');mark.style.fontSize='28px';mark.textContent='THE METTLE METHOD';S.appendChild(mark);
+window.load=async function(src){const m=await import(src+'?'+Math.random());const o=m.default(P);await Promise.all([...document.querySelectorAll('video')].map(v=>v.readyState>1?1:new Promise(r=>{v.addEventListener('loadeddata',r,{once:true});setTimeout(r,5000)})));DUR=o.dur;CAPS=o.caps||[];await document.fonts.ready;return DUR};
 </script></body></html>
