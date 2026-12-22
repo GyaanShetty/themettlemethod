@@ -7,7 +7,7 @@ const page=(location.pathname.split('/').pop()||'index.html').replace('.html',''
 // OPEN=true lets anyone walk in without signing in; pages show 'No data yet' where a member's record would be.
 // Set it back to false to turn the sign-in gate on again.
 const OPEN=false;
-const PUBLIC=['index','about',''];
+const PUBLIC=['index','about','ledger',''];
 const sb=window.supabase.createClient(URL,KEY,{auth:{persistSession:true,detectSessionInUrl:true,flowType:'pkce'}});
 const today=()=>new Date().toLocaleDateString('en-CA');
 const MM=window.MM={sb,user:null,profile:null,standing:null,ready:null};
@@ -51,7 +51,7 @@ async function load(){
     sb.from('standings').select('*').eq('user_id',MM.user.id).single(),
     sb.from('days').select('day,oath_at,sealed_at,review,ticks').eq('user_id',MM.user.id).order('day',{ascending:false}).limit(60)]);
   MM.profile=p.data;MM.standing=s.data||{days_kept:0,rank:0,flame_lit:false};MM.days=d.data||[];
-  if(page==='index'){location.replace('home.html');return}
+  if(page==='index'){claimLedger().finally(()=>location.replace('home.html'));return}
   const first=(MM.profile&&MM.profile.display_name||'Initiate').split(' ')[0];
   const kept=MM.standing.days_kept,dayNo=kept+(MM.days[0]&&MM.days[0].day===today()&&MM.days[0].sealed_at?0:1);
   const r=MM.standing.rank;
@@ -80,6 +80,16 @@ MM.sync=async(k,v)=>{if(!MM.user)return;const u=MM.user.id,d=today();
   if(k==='ticks')await sb.from('days').upsert({user_id:u,day:d,ticks:v},{onConflict:'user_id,day'});};
 MM.post=(body,council)=>sb.from('posts').insert({user_id:MM.user.id,body,council});
 MM.feed=()=>sb.from('posts').select('id,body,council,created_at,profiles(display_name,member_no)').order('created_at',{ascending:false}).limit(30);
+// The Ledger: the first hundred members get it free, delivered the moment they enter
+async function claimLedger(){
+  try{const k='tmm.ledger.'+MM.user.id,c=JSON.parse(localStorage.getItem(k)||'null');
+    if(c&&c.no&&c.url&&c.emailed){MM.ledger=c;document.dispatchEvent(new CustomEvent('mm:ledger',{detail:c}));return c}
+    const {data:{session}}=await sb.auth.getSession();if(!session)return null;
+    const r=await fetch(URL+'/functions/v1/ledger-claim',{method:'POST',headers:{Authorization:'Bearer '+session.access_token,apikey:KEY,'Content-Type':'application/json'},body:'{}'});
+    const j=r.ok?await r.json():{};MM.ledger=j;if(j.claimed)localStorage.setItem(k,JSON.stringify(j));
+    document.dispatchEvent(new CustomEvent('mm:ledger',{detail:j}));return j}catch(e){return null}}
+MM.claimLedger=claimLedger;
+document.addEventListener('mm:ready',()=>{claimLedger()});
 // ---- events: what the dashboard counts. No personal data beyond the member's own id.
 const CLIENT_EVENTS=['visit','signup','oath','seal','vow','post','upgrade_view','invite_sent'];
 MM.track=(name,props)=>{if(!CLIENT_EVENTS.includes(name))return Promise.resolve();
