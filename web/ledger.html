@@ -40,7 +40,7 @@ footer{border-top:1px solid var(--hl);padding-block:28px;font:400 14px/1 var(--c
 <div class="count"><b id="left">·</b><span id="leftlab">copies free, of 100</span></div>
 <div class="meter" aria-hidden="true"><span id="bar"></span></div>
 <h2 id="oh">Free for the first hundred members.</h2>
-<p id="op">Join the order and your copy is delivered the moment you enter: here on the page, and by email.</p>
+<p id="op">Join the order and your copy is delivered the moment you enter, right here on this page.</p>
 <div id="act"><a class="btn" href="index.html">Join and claim your copy</a></div>
 </div></div>
 <figure class="art" style="margin:0"><img src="assets/art2/codex.webp" alt="An open ledger lit by a single flame"><figcaption class="tag">✠ The Ledger · Notion</figcaption></figure>
@@ -78,9 +78,9 @@ function paint(s,me){
   const no=me&&me.no;
   if(no){
     $('oh').textContent='Copy No. '+String(no).padStart(3,'0')+' is yours.';
-    if(me.url){$('op').textContent=me.emailed?'It is in your inbox too. Open it, then press Duplicate at the top right of Notion to keep it.':'Open it, then press Duplicate at the top right of Notion to keep it. A copy of the link is on its way to your inbox.';
+    if(me.url){$('op').textContent=me.emailed?'It is in your inbox too. Open it, then press Duplicate at the top right of Notion to keep it.':'Open it, then press Duplicate at the top right of Notion to keep it in your own workspace.';
       a.href=me.url;a.target='_blank';a.rel='noopener';a.textContent='Open The Ledger';act.replaceChildren(a)}
-    else{$('op').textContent='Your copy is reserved. The link arrives by email the moment The Ledger opens, and shows here.';act.replaceChildren()}
+    else{$('op').textContent='Your copy is reserved. The link shows here the moment The Ledger opens.';act.replaceChildren()}
     return}
   if(me&&me.signedIn){
     if(left>0){$('op').textContent='Claiming your copy.';act.replaceChildren()}

@@ -223,7 +223,7 @@ document.getElementById('vsign').onclick=()=>{const n=document.getElementById('v
 const ov2=S.get('vow');if(ov2){pick=ov2.d;document.querySelector('.vopt[data-d="'+ov2.d+'"]').setAttribute('aria-pressed','true');showVow(ov2);document.getElementById('sig').innerHTML=ov2.n;document.getElementById('vsign').textContent='✠ Sworn';document.getElementById('vsign').disabled=true}
 })();
 </script><script>document.addEventListener('mm:ledger',e=>{const j=e.detail||{},st=document.getElementById('ledgerst'),d=document.getElementById('ledgerd'),c=document.getElementById('ledgercard');if(!st)return;
- if(j.no){const n='Copy No. '+String(j.no).padStart(3,'0')+' of 100 is yours.';if(j.url){c.href=j.url;c.target='_blank';c.rel='noopener';st.textContent='Open The Ledger';d.textContent=n+(j.emailed?' The link is in your inbox too.':' Press Duplicate in Notion to keep it.')}else{st.textContent='Reserved';d.textContent=n+' The link arrives by email the moment it opens.'}}
+ if(j.no){const n='Copy No. '+String(j.no).padStart(3,'0')+' of 100 is yours.';if(j.url){c.href=j.url;c.target='_blank';c.rel='noopener';st.textContent='Open The Ledger';d.textContent=n+(j.emailed?' The link is in your inbox too.':' Press Duplicate in Notion to keep it.')}else{st.textContent='Reserved';d.textContent=n+' The link shows here the moment it opens.'}}
  else if(j.claimed===false){st.textContent='See The Ledger'}});</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="assets/js/mettle.js?v=d23"></script><script>
 (()=>{const P={mind:'Mind',body:'Body',faith:'Faith',relationships:'Relationships'};
 const now=document.getElementById('now'),greet=document.querySelector('.greet');
