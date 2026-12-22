@@ -11,7 +11,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance} 
 .nav{display:flex;align-items:center;gap:16px;padding-block:14px;border-bottom:1px solid var(--hl);flex-wrap:wrap} .nav img{width:44px;height:44px;filter:invert(1) brightness(.93)} .nav .nm{font:400 17px/1 var(--display);letter-spacing:.18em;text-decoration:none}
 .nav nav{margin-left:auto;display:flex;gap:26px;flex-wrap:wrap;font:400 15px/1 var(--caps);letter-spacing:.1em} .nav nav a{color:var(--mu);text-decoration:none} .nav nav a[aria-current]{color:var(--fg)}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding-block:64px 56px}
-.hero h1{font-size:clamp(48px,7.4vw,96px);line-height:.98;margin-top:14px} .hero .hand{font:400 clamp(30px,3.6vw,44px)/1 var(--hand);color:var(--ac);display:block;margin-top:10px}
+.hero h1{font-size:clamp(48px,7.4vw,96px);line-height:.98} .hero .hand{font:400 clamp(30px,3.6vw,44px)/1 var(--hand);color:var(--ac);display:block;margin-top:10px}
 .hero p{max-width:540px;color:var(--mu);font-size:19px;margin:22px 0 0}
 .art{position:relative;aspect-ratio:4/5;border:1px solid var(--hl);overflow:hidden;background:#000} .art img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12);display:block}
 .art .tag{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:rgba(0,0,0,.78);border-top:1px solid var(--hl);font:400 13px/1 var(--caps);letter-spacing:.18em;color:var(--fg)}
@@ -34,7 +34,7 @@ footer{border-top:1px solid var(--hl);padding-block:28px;font:400 14px/1 var(--c
 <header class="pad"><div class="wrap nav"><img src="assets/seal.png" alt="The Mettle Method seal"><a class="nm" href="index.html">THE METTLE METHOD</a><nav aria-label="Main"><a href="about.html">About</a><a href="library/today/">Today</a><a href="ledger.html" aria-current="page">The Ledger</a><a href="home.html">Home</a></nav></div></header>
 <main>
 <section class="pad"><div class="wrap hero">
-<div><span class="lab">✠ The Notion edition</span><h1>The Ledger.</h1><span class="hand">every lesson, at once</span>
+<div><h1>The Ledger.</h1><span class="hand">every lesson, at once</span>
 <p>The site opens one lesson a day. The Ledger holds the whole library in your own Notion: every lesson of the four pillars, the temple you raise, the ranks, the Codex, your vows and your decisions.</p>
 <div class="offer" id="offer" aria-live="polite">
 <div class="count"><b id="left">·</b><span id="leftlab">copies free, of 100</span></div>
@@ -46,7 +46,7 @@ footer{border-top:1px solid var(--hl);padding-block:28px;font:400 14px/1 var(--c
 <figure class="art" style="margin:0"><img src="assets/art2/codex.webp" alt="An open ledger lit by a single flame"><figcaption class="tag">✠ The Ledger · Notion</figcaption></figure>
 </div></section>
 
-<section class="pad inside"><div class="wrap"><span class="lab">✠ What is inside</span><h2 style="font-size:clamp(32px,4vw,46px);margin-top:10px">One workspace for the whole practice.</h2>
+<section class="pad inside"><div class="wrap"><h2 style="font-size:clamp(32px,4vw,46px)">One workspace for the whole practice.</h2>
 <div class="grid">
 <div><b>I</b><h3>The full library</h3><p>All one hundred lessons across Mind, Body, Faith and Relationships, each with its engraving, an example and a task.</p></div>
 <div><b>II</b><h3>Today</h3><p>A daily page that walks you through the lessons in order, with the law of the week.</p></div>
