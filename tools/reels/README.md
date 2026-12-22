@@ -28,3 +28,11 @@ Mixkit (free licence) via `assets-src/reel/mixkit.py`, credits in `stock-credits
 2. Write one scene module per diagram in `scenes/` (see `fpG.js`), render with `capd.py full <scene>`.
 3. Cut stock segments in `stockseg.py`.
 4. List the segments, voice offsets and `tr` cuts in a JSON (see `fp.json`), run `assemble.py spec.json out.mp4`.
+
+## Every reel ships with three files
+1. The video (`<slug>.mp4`).
+2. A cover, `<slug>-cover.jpg`, at 1080x1920 on black, with all text and the seal inside the middle 1080x1440 so the 3:4 grid crop works. The kicker is Marcellus SC, the title Marcellus, the motto Pinyon.
+3. A caption, `<slug>-caption.txt`: calm and classical, one idea, ending "Obey the process. Link in bio.", then 6–8 hashtags. No emoji, no hype.
+
+## The intro (`intro/`)
+Struggle montage → a hand reaches back → black title → seal reveal with a light sweep → camera pans over the parts (key, flame, pillars, laurel, four marks) → the four pillars collage → "It is open to all. / But can you keep it?" → seal transition → outro.

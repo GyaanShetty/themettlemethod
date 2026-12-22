@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(file:///home/claude/tmm/brand/fonts/marcellus-latin-400-normal.woff2)}
+@font-face{font-family:MSC;src:url(file:///home/claude/tmm/brand/fonts/marcellus-sc-latin-400-normal.woff2)}
+@font-face{font-family:H;src:url(file:///home/claude/tmm/brand/fonts/hanken-grotesk-latin-400-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;background:#0D0D0C;overflow:hidden}
+#win{position:absolute;left:0;top:0;width:1080px;height:1500px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 88%,transparent)}
+#cam{position:absolute;left:0;top:0;width:982px;height:982px;transform-origin:0 0}
+#seal{width:982px;height:982px;display:block}
+#sweep{position:absolute;inset:0;border-radius:50%;mix-blend-mode:screen;opacity:0}
+.ring{position:absolute;border:3px solid #D86A5F;border-radius:50%;opacity:0}
+#title{position:absolute;left:0;right:0;top:880px;text-align:center;font-family:M;font-size:104px;color:#EDEBE5;opacity:0;letter-spacing:2px}
+#k{position:absolute;left:0;right:0;top:1560px;text-align:center;font-family:MSC;font-size:40px;letter-spacing:12px;color:#A9A7A0;opacity:0}
+#l{position:absolute;left:80px;right:80px;top:1625px;text-align:center;font-family:M;font-size:58px;color:#EDEBE5;opacity:0;line-height:1.25}
+#rule{position:absolute;left:470px;width:140px;top:1608px;height:2px;background:#7A2420;opacity:0}
+#mark{position:absolute;left:0;right:0;top:1860px;text-align:center;font-family:MSC;font-size:28px;letter-spacing:10px;color:#6B6B66}
+</style></head><body>
+<div id="win"><div id="cam"><img id="seal" src="file:///home/claude/tmm/web/assets/seal.png"><div id="sweep"></div></div></div>
+<div id="title">The Mettle Method</div>
+<div id="k"></div><div id="rule"></div><div id="l"></div><div id="mark">THE METTLE METHOD</div>
+<script>
+// timeline (s)
+const SEG=[['title',2.2],['seal',4.2],['ring',4.4],['flame',4.5],['pillars',6.9],['laurel',4.0],['marks',6.9]];
+let acc=0;const T={};for(const[n,d]of SEG){T[n]=[acc,acc+d];acc+=d}window.DUR=acc;
+const LBL={seal:['THE SEAL','A symbol of determination.'],ring:['THE ENDLESS KEY','The path has no finish line.'],flame:['THE FLAME','Your daily practice. Keep it lit.'],pillars:['THE TWO PILLARS','What you build. What you neglect.'],laurel:['THE LAUREL','Victory, earned slowly.'],marks:['THE FOUR MARKS','Mind · Body · Faith · Relationships']};
+// camera keys: [t, cx, cy, scale] in seal px; scale = display px per seal px
+const FIT=1000/982, CY=760;
+const K=[
+ [T.seal[0],491,491,FIT*0.85],[T.seal[0]+1.0,491,491,FIT],[T.seal[1]-0.2,491,491,FIT*1.06],
+ [T.ring[0]+0.5,150,330,2.5],[T.ring[1]-0.3,330,115,2.5],
+ [T.flame[0]+0.6,491,520,2.3],[T.flame[1]-0.3,491,470,2.5],
+ [T.pillars[0]+0.6,305,560,2.2],[T.pillars[0]+3.0,305,600,2.2],[T.pillars[1]-0.6,690,560,2.3],
+ [T.laurel[0]+0.6,215,560,2.4],[T.laurel[1]-0.4,491,300,1.8],
+ [T.marks[0]+0.9,491,491,FIT],[T.marks[1],491,491,FIT*0.96]];
+const ez=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function cam(t){if(t<=K[0][0])return K[0].slice(1);for(let i=0;i<K.length-1;i++){const a=K[i],b=K[i+1];if(t<=b[0]){const k=ez((t-a[0])/(b[0]-a[0]));return[a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k,a[3]*Math.pow(b[3]/a[3],k)]}}return K[K.length-1].slice(1)}
+const MED=[[491,72],[65,490],[915,490],[491,912]],rings=MED.map(()=>{const d=document.createElement('div');d.className='ring';document.getElementById('cam').appendChild(d);return d});
+const C=(a,b,x)=>Math.max(0,Math.min(1,(x-a)/(b-a)));
+window.setT=function(t){
+ const ti=document.getElementById('title');ti.style.opacity=t<T.title[1]?Math.min(C(0.1,0.9,t),C(T.title[1],T.title[1]-0.35,t)):0;
+ ti.style.transform=`scale(${1+0.04*C(0,T.title[1],t)})`;
+ const s=document.getElementById('cam');const vis=t>=T.seal[0];s.style.opacity=vis?C(T.seal[0],T.seal[0]+0.8,t)*C(window.DUR,window.DUR-0.3,t):0;
+ const[cx,cy,sc]=cam(t);s.style.transform=`translate(${540-cx*sc}px,${CY-cy*sc}px) scale(${sc})`;
+ // light sweep on reveal
+ const sw=document.getElementById('sweep');const sp=C(T.seal[0]+0.4,T.seal[0]+2.0,t);sw.style.opacity=sp>0&&sp<1?0.55:0;
+ sw.style.background=`linear-gradient(115deg,transparent ${sp*140-40}%,rgba(255,255,255,.55) ${sp*140-25}%,transparent ${sp*140-10}%)`;
+ // medallion rings
+ MED.forEach(([x,y],i)=>{const r=rings[i];const a=T.marks[0]+1.6+i*1.05;const k=C(a,a+0.4,t);r.style.width=r.style.height=(120+20*(1-k))+'px';r.style.left=(x-(60+10*(1-k)))+'px';r.style.top=(y-(60+10*(1-k)))+'px';r.style.opacity=t>=a&&t<window.DUR?k:0;r.style.borderWidth=(3/ sc)+'px'});
+ // labels
+ const cur=Object.keys(LBL).find(n=>t>=T[n][0]&&t<T[n][1]);
+ const k=document.getElementById('k'),l=document.getElementById('l'),ru=document.getElementById('rule');
+ if(cur){k.textContent=LBL[cur][0];l.textContent=LBL[cur][1];const o=Math.min(C(T[cur][0]+0.3,T[cur][0]+0.8,t),C(T[cur][1],T[cur][1]-0.3,t));k.style.opacity=l.style.opacity=ru.style.opacity=o}else{k.style.opacity=l.style.opacity=ru.style.opacity=0}
+};
+window.ready=Promise.all([document.fonts.ready,new Promise(r=>{const i=document.getElementById('seal');i.complete?r():i.onload=r})]).then(()=>window.DUR);
+</script></body></html>
