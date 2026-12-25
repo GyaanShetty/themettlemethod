@@ -15,7 +15,7 @@ function bake(){const R=rng(7);
  paper=mk(W,HH,(x)=>{x.fillStyle=PA;x.fillRect(0,0,W,HH);for(let i=0;i<2600;i++){x.strokeStyle=`rgba(40,36,28,${R()*.07})`;x.lineWidth=.6+R();const a=R()*W,b=R()*HH,t=R()*6.3,l=6+R()*26;x.beginPath();x.moveTo(a,b);x.quadraticCurveTo(a+Math.cos(t)*l,b+Math.sin(t)*l,a+Math.cos(t+.6)*l*1.6,b+Math.sin(t+.6)*l*1.6);x.stroke()}
   for(let i=0;i<9;i++){const y=R()*HH;x.fillStyle=`rgba(0,0,0,.025)`;x.fillRect(0,y,W,1+R()*2)}
   const q=x.createRadialGradient(540,900,500,540,960,1250);q.addColorStop(0,'rgba(0,0,0,0)');q.addColorStop(1,'rgba(50,44,34,.28)');x.fillStyle=q;x.fillRect(0,0,W,HH)})}
-const bgP=()=>g.drawImage(paper,0,0),bgF=c=>{g.fillStyle=c;g.fillRect(0,0,W,HH)};
+const bgP=()=>{if(!window.NBP)g.drawImage(paper,0,0)},bgF=c=>{g.fillStyle=c;g.fillRect(0,0,W,HH)};
 // one word: pops on its own beat
 function T(s,x,y,sz,t0,t,o={}){if(t<t0)return;const k=eo(pr(t,t0,.26)),f=o.f||'M';g.save();g.globalAlpha=pr(t,t0-.001,.07)*(o.a??1);g.font=`${sz}px ${f}`;g.letterSpacing=((o.ls||0)+(o.sp||0)*(t-t0))+'px';g.textAlign=o.al||'left';g.textBaseline='alphabetic';g.fillStyle=o.c||INK;
  const sc=1+(o.z??.22)*(1-k);g.translate(x,y+(o.dy??26)*(1-k));g.scale(sc,sc);if(k<.8&&!o.nb)g.filter=`blur(${(1-k)*9}px)`;if(o.sh){g.shadowColor='rgba(0,0,0,.75)';g.shadowBlur=34}g.fillText(s,0,0);if(o.bold){g.lineWidth=o.bold;g.strokeStyle=o.c||INK;g.strokeText(s,0,0)}g.restore()}
@@ -89,7 +89,7 @@ const H_=1920;
 function endc(t){const q=TR0/30+.5;bgF(BK);const i=I.flame,z=1.14-.08*pr(t,q,5);g.save();g.translate(540,960);g.scale(z,z);g.globalAlpha=.30;g.drawImage(i,-768,-960,1536,1920);g.restore();const e=eo(pr(t,q+.3,.5));g.save();g.globalAlpha=e;g.filter='grayscale(1) brightness(1.5) contrast(1.1)';g.drawImage(I.seal,320,470,440,440);g.restore();
  T('The Mettle Method',540,1090,fit('The Mettle Method',860),OUT,t,{al:'center',c:WH,z:.06,dy:14});T('Obey the process',540,1235,120,OUT+1.4,t,{al:'center',c:WH,f:'P',z:.05,dy:10});T('ONE LESSON A DAY · LINK IN BIO',540,1420,38,OUT+2.4,t,{al:'center',f:'SC',ls:7,c:'#A9A7A0',z:0,dy:10})}
 </script><script src="reels.js"></script><script src="draw.js"></script><script>
-const cover=()=>{g.setTransform(1,0,0,1,0,0);g.filter='none';g.globalAlpha=1;const c=RL.cover;bgF('#000');g.save();if(c.y)g.translate(0,c.y);const p={n:c.n,t:0,e:2,o:c.o||{}};window.CV=1;if(c.n[0]=='#')FN[c.n.slice(1)](c.t||9,0,p);else shot(p,c.t||.3);g.restore();if(RL.coverPost)RL.coverPost();if(!c.pa){shade(620,.97);shade(1000,.7)}
+const cover=()=>{g.setTransform(1,0,0,1,0,0);g.filter='none';g.globalAlpha=1;const c=RL.cover;bgF('#000');if(c.pa)bgP();g.save();if(c.pa&&c.y){g.beginPath();g.rect(0,0,W,1010);g.clip()}if(c.y)g.translate(0,c.y);window.NBP=c.pa&&c.y;const p={n:c.n,t:0,e:2,o:c.o||{}};window.CV=1;if(c.n[0]=='#')FN[c.n.slice(1)](c.t||9,0,p);else shot(p,c.t||.3);g.restore();if(RL.coverPost)RL.coverPost();if(!c.pa){shade(620,.97);shade(1000,.7)}
  const it=layout(c.s,{yb:1440,w:880,bm:360});for(const e of it)T(e.s,540,e.b,e.z,0,9,{al:'center',c:c.pa?INK:WH,f:e.f,sh:c.pa?0:1,ls:e.y=='s'?5:0});
  const l=it[it.length-1];wob([[150,1496],[930,1484]],1,14,OX,5);T(c.l,540,1580,46,0,9,{al:'center',f:'SC',ls:9,c:c.pa?INK:'#D9D6CC'});if(c.chip)T(c.chip,540,330,40,0,9,{al:'center',f:'SC',ls:5,c:'#D9D6CC',sh:1});
  g.save();g.globalCompositeOperation='overlay';g.globalAlpha=.13;g.imageSmoothingEnabled=false;g.drawImage(grain[0],0,0,1200,2040);g.restore();return cv.toDataURL('image/jpeg',.94).slice(23)};window.cover=cover;
