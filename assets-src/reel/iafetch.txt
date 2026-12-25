@@ -1,10 +1,4 @@
-michelle|File:Michelle Obama- Last Official Speech as First Lady.webm
-oprah|File:Presidential Medal of Freedom Recipient - Oprah Winfrey.webm
-churchill|File:Winston Churchill - Be Ye Men of Valour.ogg
-gandhi|File:Gandhi - His Spiritual Message to the World, 17 October 1931.mp3
-edison|File:EDIS-SRP-0190-06.ogg
-booker|File:Booker T. Washington, Speech, 1895 - edit.ogg
-nehru|HindSwaraj-Speech-03-1
-chawla|HSF-mov-chawla
-chawla2|HSF-mov-sts107fd03a
-stockdale|330-dimoc-dnbaf870206-r40
+pichai|File:Sundar Pichai on being CEO of Google.ogg
+wilma|UniversalNewsreelVolume35Release6007-23-1962
+apollo13|Apollo13Audio
+apollo8|File:Apollo 8's Christmas Eve 1968 Message.webm
