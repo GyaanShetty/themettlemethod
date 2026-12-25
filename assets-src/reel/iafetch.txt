@@ -1,4 +1,3 @@
-pichai|File:Sundar Pichai on being CEO of Google.ogg
-wilma|UniversalNewsreelVolume35Release6007-23-1962
-apollo13|Apollo13Audio
-apollo8|File:Apollo 8's Christmas Eve 1968 Message.webm
+ap13film|gov.archives.arc.1155023
+sts107a|HSF-mov-sts107fd01a
+sts107b|HSF-mov-sts107fd01b

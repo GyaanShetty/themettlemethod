@@ -17,30 +17,14 @@ music|tag/dark
 music|tag/hip-hop
 music|tag/uplifting
 img|Edison West Orange fire 1914
-img|Edison Phonograph Works fire
-img|Thomas Edison 1914 portrait
-img|Thomas Edison laboratory West Orange
+img|Thomas Edison after the fire 1914
 img|Thomas Edison 1915
 img|Kalpana Chawla
-img|STS-87 launch Columbia
-img|STS-107 crew
-img|Apollo 13 lithium hydroxide canister
+img|Kalpana Chawla Columbia middeck
+img|STS-87 launch
+img|STS-107 launch
+img|Apollo 13 lithium hydroxide
 img|Apollo 13 Mission Control
+img|Apollo 13 damaged service module
 img|Apollo 13 crew
-img|Apollo 13 splashdown
 img|Wilma Rudolph
-img|1960 Summer Olympics Rome stadium
-img|Jawaharlal Nehru 1947
-img|Nehru Constituent Assembly midnight 1947
-img|Indian independence 1947 crowd Delhi
-img|polio leg brace child
-film|apollo 13 houston we've got a problem
-film|apollo 13 NASA
-film|STS-87 launch
-film|STS-107 launch
-film|india independence 1947
-film|nehru newsreel
-film|olympics 1960 rome newsreel
-film|edison newsreel
-film|edison laboratory west orange
-film|earth from space station NASA
