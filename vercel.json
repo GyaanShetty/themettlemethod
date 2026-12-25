@@ -2,6 +2,42 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "python3 -m pip install -q --break-system-packages pyyaml jinja2 markdown requests",
-  "buildCommand": "python3 -m engine site && rm -rf out && mkdir -p out && cp -r web/. out/ && cp -r build/site out/library",
-  "outputDirectory": "out"
+  "buildCommand": "python3 -m engine site && rm -rf out && mkdir -p out && cp -r web/. out/ && cp -r build/site out/library && mkdir -p out/warroom && cp warroom/index.html out/warroom/index.html",
+  "outputDirectory": "out",
+  "headers": [
+    {
+      "source": "/warroom/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/warroom",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
 }
