@@ -1,0 +1,26 @@
+[
+ {
+  "q": "jfkmoon",
+  "title": "File:President Kennedy's Speech at Rice University.ogv",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/President_Kennedy%27s_Speech_at_Rice_University.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "mime": "application/ogg",
+  "size": 239126149,
+  "dur": 1095.2620408163266,
+  "lic": "Public domain",
+  "usage": "YouTube: President Kennedy's Speech at Rice University \u2013 View/save archived versions on archive.org",
+  "file": "out/jfkmoon_0",
+  "video": "640,480"
+ },
+ {
+  "q": "jfkmoon",
+  "title": "File:President Kennedy speech on the space effort at Rice University, September 12, 1962.ogv",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/President_Kennedy_speech_on_the_space_effort_at_Rice_University%2C_September_12%2C_1962.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "mime": "application/ogg",
+  "size": 70147752,
+  "dur": 1067.1994666666667,
+  "lic": "Public domain",
+  "usage": "http://er.jsc.nasa.gov/seh/ricetalk.htm (direct link, 189 MB MPEG[1])",
+  "file": "out/jfkmoon_1",
+  "video": "352,240"
+ }
+]
