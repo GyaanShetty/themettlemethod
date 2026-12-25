@@ -1,97 +1,1393 @@
 [
  {
-  "id": "ka1_r0",
-  "text": "[low, intense] Nineteen seventy-nine. India launches its first satellite rocket. [angry][shouting] And it falls into the sea!",
+  "id": "mo1_0",
+  "text": "[low, intense] Nineteen fifty-nine. A village in Bihar. His wife falls on the mountain. [sad, soft] And the doctor is too far away.",
   "opts": {
    "temperature": 0.9,
    "top_p": 0.9
   }
  },
  {
-  "id": "ka1_r1",
-  "text": "[low, intense] Nineteen seventy-nine. India launches its first satellite rocket. [angry][shouting] And it falls into the sea!",
+  "id": "mo1_1",
+  "text": "[low, intense] Nineteen fifty-nine. A village in Bihar. His wife falls on the mountain. [sad, soft] And the doctor is too far away.",
   "opts": {
    "temperature": 1.0,
    "top_p": 0.9
   }
  },
  {
-  "id": "ka1_r2",
-  "text": "[low, intense] Nineteen seventy-nine. India launches its first satellite rocket. [angry][shouting] And it falls into the sea!",
+  "id": "mo1_2",
+  "text": "[low, intense] Nineteen fifty-nine. A village in Bihar. His wife falls on the mountain. [sad, soft] And the doctor is too far away.",
   "opts": {
    "temperature": 0.95,
    "top_p": 0.9
   }
  },
  {
-  "id": "ka1_r3",
-  "text": "[low, intense] Nineteen seventy-nine. India launches its first satellite rocket. [angry][shouting] And it falls into the sea!",
-  "opts": {
-   "temperature": 1.05,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "vo4_r0",
-  "text": "[excited] Ten pages. Ten push-ups. Bed by eleven. [excited][shouting] Kept it! Kept it! Kept it!",
+  "id": "mo2_0",
+  "text": "[low, intense] So he sells his goats. He buys a hammer, and a chisel. [excited][shouting] And he starts to hit the mountain!",
   "opts": {
    "temperature": 0.9,
    "top_p": 0.9
   }
  },
  {
-  "id": "vo4_r1",
-  "text": "[excited] Ten pages. Ten push-ups. Bed by eleven. [excited][shouting] Kept it! Kept it! Kept it!",
+  "id": "mo2_1",
+  "text": "[low, intense] So he sells his goats. He buys a hammer, and a chisel. [excited][shouting] And he starts to hit the mountain!",
   "opts": {
    "temperature": 1.0,
    "top_p": 0.9
   }
  },
  {
-  "id": "vo4_r2",
-  "text": "[excited] Ten pages. Ten push-ups. Bed by eleven. [excited][shouting] Kept it! Kept it! Kept it!",
+  "id": "mo2_2",
+  "text": "[low, intense] So he sells his goats. He buys a hammer, and a chisel. [excited][shouting] And he starts to hit the mountain!",
   "opts": {
    "temperature": 0.95,
    "top_p": 0.9
   }
  },
  {
-  "id": "vo4_r3",
-  "text": "[excited] Ten pages. Ten push-ups. Bed by eleven. [excited][shouting] Kept it! Kept it! Kept it!",
-  "opts": {
-   "temperature": 1.05,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "sh6_r0",
-  "text": "[low, intense] The plan failed. [angry][shouting] The team did not! Never leave your people behind!",
+  "id": "mo3_0",
+  "text": "[excited] They laugh! They call him mad! [angry][shouting] He keeps hitting!",
   "opts": {
    "temperature": 0.9,
    "top_p": 0.9
   }
  },
  {
-  "id": "sh6_r1",
-  "text": "[low, intense] The plan failed. [angry][shouting] The team did not! Never leave your people behind!",
+  "id": "mo3_1",
+  "text": "[excited] They laugh! They call him mad! [angry][shouting] He keeps hitting!",
   "opts": {
    "temperature": 1.0,
    "top_p": 0.9
   }
  },
  {
-  "id": "sh6_r2",
-  "text": "[low, intense] The plan failed. [angry][shouting] The team did not! Never leave your people behind!",
+  "id": "mo3_2",
+  "text": "[excited] They laugh! They call him mad! [angry][shouting] He keeps hitting!",
   "opts": {
    "temperature": 0.95,
    "top_p": 0.9
   }
  },
  {
-  "id": "sh6_r3",
-  "text": "[low, intense] The plan failed. [angry][shouting] The team did not! Never leave your people behind!",
+  "id": "mo4_0",
+  "text": "[excited][shouting] One year! Five years! Ten years! Twenty-TWO years!",
   "opts": {
-   "temperature": 1.05,
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "mo4_1",
+  "text": "[excited][shouting] One year! Five years! Ten years! Twenty-TWO years!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "mo4_2",
+  "text": "[excited][shouting] One year! Five years! Ten years! Twenty-TWO years!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "mo5_0",
+  "text": "[low, intense] Fifty-five kilometres became fifteen. [excited][shouting] One man! One hammer! One ROAD!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "mo5_1",
+  "text": "[low, intense] Fifty-five kilometres became fifteen. [excited][shouting] One man! One hammer! One ROAD!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "mo5_2",
+  "text": "[low, intense] Fifty-five kilometres became fifteen. [excited][shouting] One man! One hammer! One ROAD!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "mo6_0",
+  "text": "[low, intense] His name was Dashrath Manjhi. [angry][shouting] So what is YOUR mountain?",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "mo6_1",
+  "text": "[low, intense] His name was Dashrath Manjhi. [angry][shouting] So what is YOUR mountain?",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "mo6_2",
+  "text": "[low, intense] His name was Dashrath Manjhi. [angry][shouting] So what is YOUR mountain?",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf1_0",
+  "text": "[low, intense] Rome, nineteen sixty. The Olympic marathon. One runner has no shoes. [whisper] Almost nobody knows his name.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf1_1",
+  "text": "[low, intense] Rome, nineteen sixty. The Olympic marathon. One runner has no shoes. [whisper] Almost nobody knows his name.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf1_2",
+  "text": "[low, intense] Rome, nineteen sixty. The Olympic marathon. One runner has no shoes. [whisper] Almost nobody knows his name.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf2_0",
+  "text": "[excited][shouting] Twenty-six miles! Barefoot! On stone! In the DARK!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf2_1",
+  "text": "[excited][shouting] Twenty-six miles! Barefoot! On stone! In the DARK!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf2_2",
+  "text": "[excited][shouting] Twenty-six miles! Barefoot! On stone! In the DARK!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf3_0",
+  "text": "[excited][shouting] And he wins GOLD!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf3_1",
+  "text": "[excited][shouting] And he wins GOLD!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf3_2",
+  "text": "[excited][shouting] And he wins GOLD!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf4_0",
+  "text": "[low, intense] Four years later, Tokyo. Six weeks before the race, he has surgery. [angry][shouting] He runs ANYWAY!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf4_1",
+  "text": "[low, intense] Four years later, Tokyo. Six weeks before the race, he has surgery. [angry][shouting] He runs ANYWAY!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf4_2",
+  "text": "[low, intense] Four years later, Tokyo. Six weeks before the race, he has surgery. [angry][shouting] He runs ANYWAY!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf5_0",
+  "text": "[excited][shouting] Gold! Again! The first man EVER to win it twice!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf5_1",
+  "text": "[excited][shouting] Gold! Again! The first man EVER to win it twice!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf5_2",
+  "text": "[excited][shouting] Gold! Again! The first man EVER to win it twice!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf6_0",
+  "text": "[low, intense] You are still waiting for the right shoes. [angry][shouting] Just RUN!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf6_1",
+  "text": "[low, intense] You are still waiting for the right shoes. [angry][shouting] Just RUN!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "bf6_2",
+  "text": "[low, intense] You are still waiting for the right shoes. [angry][shouting] Just RUN!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he1_0",
+  "text": "[low, intense] She is six years old. She cannot see. She cannot hear. [sad, soft] She cannot speak.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he1_1",
+  "text": "[low, intense] She is six years old. She cannot see. She cannot hear. [sad, soft] She cannot speak.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he1_2",
+  "text": "[low, intense] She is six years old. She cannot see. She cannot hear. [sad, soft] She cannot speak.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he2_0",
+  "text": "[soft, warm] Then a teacher takes her small hand, and puts it on her own face.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he2_1",
+  "text": "[soft, warm] Then a teacher takes her small hand, and puts it on her own face.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he2_2",
+  "text": "[soft, warm] Then a teacher takes her small hand, and puts it on her own face.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he3_0",
+  "text": "[excited][shouting] She learned to speak! She went to college! She wrote BOOKS!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he3_1",
+  "text": "[excited][shouting] She learned to speak! She went to college! She wrote BOOKS!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he3_2",
+  "text": "[excited][shouting] She learned to speak! She went to college! She wrote BOOKS!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he4_0",
+  "text": "[low, intense] Because one person did not give up on her.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he4_1",
+  "text": "[low, intense] Because one person did not give up on her.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he4_2",
+  "text": "[low, intense] Because one person did not give up on her.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he5_0",
+  "text": "[soft, warm] Somebody once took your hand. [excited][shouting] Now go and take somebody ELSE'S!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he5_1",
+  "text": "[soft, warm] Somebody once took your hand. [excited][shouting] Now go and take somebody ELSE'S!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "he5_2",
+  "text": "[soft, warm] Somebody once took your hand. [excited][shouting] Now go and take somebody ELSE'S!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj1_0",
+  "text": "[low, intense] Nineteen sixty-two. John Glenn is about to orbit the Earth. [whisper] And he does not trust the computer.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj1_1",
+  "text": "[low, intense] Nineteen sixty-two. John Glenn is about to orbit the Earth. [whisper] And he does not trust the computer.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj1_2",
+  "text": "[low, intense] Nineteen sixty-two. John Glenn is about to orbit the Earth. [whisper] And he does not trust the computer.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj2_0",
+  "text": "[excited] He says, get the girl to check the numbers. [low, intense] The girl is Katherine Johnson. She is forty-three years old.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj2_1",
+  "text": "[excited] He says, get the girl to check the numbers. [low, intense] The girl is Katherine Johnson. She is forty-three years old.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj2_2",
+  "text": "[excited] He says, get the girl to check the numbers. [low, intense] The girl is Katherine Johnson. She is forty-three years old.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj3_0",
+  "text": "[low, intense] As a child, her county had no high school for Black students. So her father moved the family, a hundred and twenty miles.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj3_1",
+  "text": "[low, intense] As a child, her county had no high school for Black students. So her father moved the family, a hundred and twenty miles.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj3_2",
+  "text": "[low, intense] As a child, her county had no high school for Black students. So her father moved the family, a hundred and twenty miles.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj4_0",
+  "text": "[excited][shouting] So she checks the numbers! Every one of them! By HAND!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj4_1",
+  "text": "[excited][shouting] So she checks the numbers! Every one of them! By HAND!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj4_2",
+  "text": "[excited][shouting] So she checks the numbers! Every one of them! By HAND!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj5_0",
+  "text": "[excited][shouting] Three times around the world! And he comes HOME!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj5_1",
+  "text": "[excited][shouting] Three times around the world! And he comes HOME!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj5_2",
+  "text": "[excited][shouting] Three times around the world! And he comes HOME!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj6_0",
+  "text": "[low, intense] They called her, the girl. [angry][shouting] Be so good, that they learn your NAME!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj6_1",
+  "text": "[low, intense] They called her, the girl. [angry][shouting] Be so good, that they learn your NAME!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "kj6_2",
+  "text": "[low, intense] They called her, the girl. [angry][shouting] Be so good, that they learn your NAME!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra1_0",
+  "text": "[low, intense] Madras, nineteen thirteen. A poor clerk writes a letter to a famous mathematician in England.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra1_1",
+  "text": "[low, intense] Madras, nineteen thirteen. A poor clerk writes a letter to a famous mathematician in England.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra1_2",
+  "text": "[low, intense] Madras, nineteen thirteen. A poor clerk writes a letter to a famous mathematician in England.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra2_0",
+  "text": "[low, intense] No degree. He failed his college exams. Twice. [whisper] Just pages, and pages, of numbers.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra2_1",
+  "text": "[low, intense] No degree. He failed his college exams. Twice. [whisper] Just pages, and pages, of numbers.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra2_2",
+  "text": "[low, intense] No degree. He failed his college exams. Twice. [whisper] Just pages, and pages, of numbers.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra3_0",
+  "text": "[excited] The first thought? It must be a joke! [low, intense] Then Hardy looks again.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra3_1",
+  "text": "[excited] The first thought? It must be a joke! [low, intense] Then Hardy looks again.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra3_2",
+  "text": "[excited] The first thought? It must be a joke! [low, intense] Then Hardy looks again.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra4_0",
+  "text": "[excited][shouting] Nobody could make this UP!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra4_1",
+  "text": "[excited][shouting] Nobody could make this UP!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra4_2",
+  "text": "[excited][shouting] Nobody could make this UP!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra5_0",
+  "text": "[excited][shouting] Five years later, Srinivasa Ramanujan is a Fellow of the Royal Society!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra5_1",
+  "text": "[excited][shouting] Five years later, Srinivasa Ramanujan is a Fellow of the Royal Society!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra5_2",
+  "text": "[excited][shouting] Five years later, Srinivasa Ramanujan is a Fellow of the Royal Society!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra6_0",
+  "text": "[low, intense] You are one letter away. [angry][shouting] So WRITE it!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra6_1",
+  "text": "[low, intense] You are one letter away. [angry][shouting] So WRITE it!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ra6_2",
+  "text": "[low, intense] You are one letter away. [angry][shouting] So WRITE it!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi1_0",
+  "text": "[soft, warm] Your mother is sixty. You see her twice a year.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi1_1",
+  "text": "[soft, warm] Your mother is sixty. You see her twice a year.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi1_2",
+  "text": "[soft, warm] Your mother is sixty. You see her twice a year.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi2_0",
+  "text": "[low, intense] If she lives to eighty, you do not have twenty years. [whisper] You have forty visits.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi2_1",
+  "text": "[low, intense] If she lives to eighty, you do not have twenty years. [whisper] You have forty visits.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi2_2",
+  "text": "[low, intense] If she lives to eighty, you do not have twenty years. [whisper] You have forty visits.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi3_0",
+  "text": "[sad, soft] Forty times, she opens the door. Forty times, she asks if you have eaten.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi3_1",
+  "text": "[sad, soft] Forty times, she opens the door. Forty times, she asks if you have eaten.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi3_2",
+  "text": "[sad, soft] Forty times, she opens the door. Forty times, she asks if you have eaten.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi4_0",
+  "text": "[low, intense] And one of them is the last one. [whisper] Nobody will tell you which.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi4_1",
+  "text": "[low, intense] And one of them is the last one. [whisper] Nobody will tell you which.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi4_2",
+  "text": "[low, intense] And one of them is the last one. [whisper] Nobody will tell you which.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi5_0",
+  "text": "[soft, warm] So don't text. Call her. Go home. Sit down, and eat.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi5_1",
+  "text": "[soft, warm] So don't text. Call her. Go home. Sit down, and eat.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi5_2",
+  "text": "[soft, warm] So don't text. Call her. Go home. Sit down, and eat.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi6_0",
+  "text": "[soft, warm] It was never about the food.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi6_1",
+  "text": "[soft, warm] It was never about the food.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "vi6_2",
+  "text": "[soft, warm] It was never about the food.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si1_0",
+  "text": "[angry][shouting] You are about to lose sixty DAYS!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si1_1",
+  "text": "[angry][shouting] You are about to lose sixty DAYS!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si1_2",
+  "text": "[angry][shouting] You are about to lose sixty DAYS!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si2_0",
+  "text": "[low, intense] Four hours a day on your phone. For one year. That is sixty full days. Day, and night.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si2_1",
+  "text": "[low, intense] Four hours a day on your phone. For one year. That is sixty full days. Day, and night.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si2_2",
+  "text": "[low, intense] Four hours a day on your phone. For one year. That is sixty full days. Day, and night.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si3_0",
+  "text": "[angry][shouting] Not working! Not sleeping! SCROLLING!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si3_1",
+  "text": "[angry][shouting] Not working! Not sleeping! SCROLLING!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si3_2",
+  "text": "[angry][shouting] Not working! Not sleeping! SCROLLING!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si4_0",
+  "text": "[excited] In sixty days, you could learn to swim! Learn to cook! Get STRONG!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si4_1",
+  "text": "[excited] In sixty days, you could learn to swim! Learn to cook! Get STRONG!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si4_2",
+  "text": "[excited] In sixty days, you could learn to swim! Learn to cook! Get STRONG!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si5_0",
+  "text": "[low, intense] Nobody is stealing your time. [angry][shouting] You are handing it over!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si5_1",
+  "text": "[low, intense] Nobody is stealing your time. [angry][shouting] You are handing it over!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si5_2",
+  "text": "[low, intense] Nobody is stealing your time. [angry][shouting] You are handing it over!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si6_0",
+  "text": "[excited][shouting] So put it down! Take ONE hour back! Start tonight!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si6_1",
+  "text": "[excited][shouting] So put it down! Take ONE hour back! Start tonight!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "si6_2",
+  "text": "[excited][shouting] So put it down! Take ONE hour back! Start tonight!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do1_0",
+  "text": "[low, intense] One domino can knock down a bigger one. [excited] Then a bigger one! [excited][shouting] Then a BIGGER one!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do1_1",
+  "text": "[low, intense] One domino can knock down a bigger one. [excited] Then a bigger one! [excited][shouting] Then a BIGGER one!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do1_2",
+  "text": "[low, intense] One domino can knock down a bigger one. [excited] Then a bigger one! [excited][shouting] Then a BIGGER one!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do2_0",
+  "text": "[low, intense] One late night. So you miss the workout. So you eat badly. So you feel terrible. [whisper] So you stay up late, again.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do2_1",
+  "text": "[low, intense] One late night. So you miss the workout. So you eat badly. So you feel terrible. [whisper] So you stay up late, again.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do2_2",
+  "text": "[low, intense] One late night. So you miss the workout. So you eat badly. So you feel terrible. [whisper] So you stay up late, again.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do3_0",
+  "text": "[angry][shouting] It was never about ONE night! It was about what came NEXT!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do3_1",
+  "text": "[angry][shouting] It was never about ONE night! It was about what came NEXT!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do3_2",
+  "text": "[angry][shouting] It was never about ONE night! It was about what came NEXT!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do4_0",
+  "text": "[excited][shouting] Now turn it around! Bed on time! Up early! Strong body! Clear HEAD!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do4_1",
+  "text": "[excited][shouting] Now turn it around! Bed on time! Up early! Strong body! Clear HEAD!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do4_2",
+  "text": "[excited][shouting] Now turn it around! Bed on time! Up early! Strong body! Clear HEAD!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do5_0",
+  "text": "[low, intense] So before you do it, ask one question. [whisper] And then what?",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do5_1",
+  "text": "[low, intense] So before you do it, ask one question. [whisper] And then what?",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do5_2",
+  "text": "[low, intense] So before you do it, ask one question. [whisper] And then what?",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do6_0",
+  "text": "[excited][shouting] Find the FIRST domino! And push it the right WAY!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do6_1",
+  "text": "[excited][shouting] Find the FIRST domino! And push it the right WAY!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "do6_2",
+  "text": "[excited][shouting] Find the FIRST domino! And push it the right WAY!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar1_0",
+  "text": "[low, intense] Paris, nineteen ten. Theodore Roosevelt stands up, and says this.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar1_1",
+  "text": "[low, intense] Paris, nineteen ten. Theodore Roosevelt stands up, and says this.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar1_2",
+  "text": "[low, intense] Paris, nineteen ten. Theodore Roosevelt stands up, and says this.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar2_0",
+  "text": "[angry][shouting] It is not the critic who COUNTS! [low, intense] Not the man who points out how the strong man stumbles.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar2_1",
+  "text": "[angry][shouting] It is not the critic who COUNTS! [low, intense] Not the man who points out how the strong man stumbles.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar2_2",
+  "text": "[angry][shouting] It is not the critic who COUNTS! [low, intense] Not the man who points out how the strong man stumbles.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar3_0",
+  "text": "[excited][shouting] The credit belongs to the man who is actually in the ARENA! [low, intense] Whose face is marred by dust, and sweat, and blood.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar3_1",
+  "text": "[excited][shouting] The credit belongs to the man who is actually in the ARENA! [low, intense] Whose face is marred by dust, and sweat, and blood.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar3_2",
+  "text": "[excited][shouting] The credit belongs to the man who is actually in the ARENA! [low, intense] Whose face is marred by dust, and sweat, and blood.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar4_0",
+  "text": "[low, intense] Who errs. Who comes short, again, and again. [excited][shouting] Who at the worst, if he fails, at least fails while daring GREATLY!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar4_1",
+  "text": "[low, intense] Who errs. Who comes short, again, and again. [excited][shouting] Who at the worst, if he fails, at least fails while daring GREATLY!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar4_2",
+  "text": "[low, intense] Who errs. Who comes short, again, and again. [excited][shouting] Who at the worst, if he fails, at least fails while daring GREATLY!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar5_0",
+  "text": "[low, intense] They are in the seats. [angry][shouting] You are in the ARENA! Get back UP!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar5_1",
+  "text": "[low, intense] They are in the seats. [angry][shouting] You are in the ARENA! Get back UP!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "ar5_2",
+  "text": "[low, intense] They are in the seats. [angry][shouting] You are in the ARENA! Get back UP!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db1_0",
+  "text": "[whisper] Everybody else looks so sure. [low, intense] And you feel like a fake.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db1_1",
+  "text": "[whisper] Everybody else looks so sure. [low, intense] And you feel like a fake.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db1_2",
+  "text": "[whisper] Everybody else looks so sure. [low, intense] And you feel like a fake.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db2_0",
+  "text": "[low, intense] This man flew fighter jets. NASA chose him to be an astronaut. [whisper] And this is what he felt.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db2_1",
+  "text": "[low, intense] This man flew fighter jets. NASA chose him to be an astronaut. [whisper] And this is what he felt.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db2_2",
+  "text": "[low, intense] This man flew fighter jets. NASA chose him to be an astronaut. [whisper] And this is what he felt.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db3_0",
+  "text": "[excited][shouting] An ASTRONAUT! Not good enough?",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db3_1",
+  "text": "[excited][shouting] An ASTRONAUT! Not good enough?",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db3_2",
+  "text": "[excited][shouting] An ASTRONAUT! Not good enough?",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db4_0",
+  "text": "[angry][shouting] Doubt is not a stop sign! It is a passenger! [low, intense] Let it sit in the back seat.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db4_1",
+  "text": "[angry][shouting] Doubt is not a stop sign! It is a passenger! [low, intense] Let it sit in the back seat.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db4_2",
+  "text": "[angry][shouting] Doubt is not a stop sign! It is a passenger! [low, intense] Let it sit in the back seat.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db5_0",
+  "text": "[excited][shouting] In twenty twenty-six, Victor Glover flew around the MOON!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db5_1",
+  "text": "[excited][shouting] In twenty twenty-six, Victor Glover flew around the MOON!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db5_2",
+  "text": "[excited][shouting] In twenty twenty-six, Victor Glover flew around the MOON!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db6_0",
+  "text": "[low, intense] Take your doubt with you. [excited][shouting] And keep DRIVING!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db6_1",
+  "text": "[low, intense] Take your doubt with you. [excited][shouting] And keep DRIVING!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "db6_2",
+  "text": "[low, intense] Take your doubt with you. [excited][shouting] And keep DRIVING!",
+  "opts": {
+   "temperature": 0.95,
    "top_p": 0.9
   }
  }
