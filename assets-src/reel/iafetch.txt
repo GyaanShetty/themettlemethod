@@ -1,6 +1,3 @@
-glover|File:Meet Victor Glover, Crew-1 Pilot.webm
-watkins|File:Meet NASA Astronaut Jessica Watkins, Crew-13 Commander (jsc2026m000149).webm
-chari|File:Meet Raja Chari, Crew-3 Commander.webm
-glover2|File:NHQ 2020 Artemis Astro VICTOR GLOVER YOUTUBE (751947065583).webm
-glenn|1962-02-22_Space_Triumph
-glenn2|TheJohnGlennStory
+billy|1964-10-26_Olympics_End
+marine|File:Marine Speaks at the Invictus Games Symposium.webm
+airman|File:Airman Speaks at Invictus Games Symposium.webm
