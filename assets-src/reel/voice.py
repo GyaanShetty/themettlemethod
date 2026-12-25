@@ -16,6 +16,7 @@ FISH_MODEL = os.environ.get("FISH_MODEL", "s2.1-pro-free")
 
 def fish(x):
     body = {"text": x["text"], "format": "mp3", "latency": "normal"}
+    body.update(x.get("opts", {}))
     if FISH_VOICE:
         body["reference_id"] = FISH_VOICE
     req = urllib.request.Request(

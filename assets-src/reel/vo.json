@@ -1,66 +1,290 @@
 [
  {
-  "id": "i1",
-  "text": "Stop asking how to win."
+  "id": "a1_00",
+  "text": "[intense, low and urgent] You know what you have to do. So why haven't you moved?",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "i2",
-  "text": "Ask how you would lose."
+  "id": "a1_01",
+  "text": "[intense, low and urgent] You know what you have to do. So why haven't you moved?",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "i3",
-  "text": "Suppose you wanted to ruin your life. You would sleep late. Scroll all day. Skip the work. And trust no one."
+  "id": "a1_10",
+  "text": "[angry] You know what you have to do. So why haven't you moved?",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "i4",
-  "text": "Now look at that list. How much of it did you do today?"
+  "id": "a1_11",
+  "text": "[angry] You know what you have to do. So why haven't you moved?",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "i5",
-  "text": "This is inversion. Turn the problem upside down. Find what breaks it. Then refuse to do it."
+  "id": "a1_20",
+  "text": "[confrontational, rising intensity] You know what you have to do. So why haven't you moved?",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "i6",
-  "text": "Avoid the ruin. And the path appears."
+  "id": "a1_21",
+  "text": "[confrontational, rising intensity] You know what you have to do. So why haven't you moved?",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "c1",
-  "text": "You are carrying things that were never yours."
+  "id": "a2_00",
+  "text": "[intense, low and urgent] There is a wall in front of you. And you built it.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "c2",
-  "text": "What they think. What already happened. What may never come."
+  "id": "a2_01",
+  "text": "[intense, low and urgent] There is a wall in front of you. And you built it.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "c3",
-  "text": "Epictetus was born a slave. His handbook opens with one division. Some things are up to us. Some things are not."
+  "id": "a2_10",
+  "text": "[angry] There is a wall in front of you. And you built it.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "c4",
-  "text": "So draw a circle. Inside it, your effort. Your word. Your next move. Outside it, everything else."
+  "id": "a2_11",
+  "text": "[angry] There is a wall in front of you. And you built it.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "c5",
-  "text": "Put down the rest. Hold the circle."
+  "id": "a2_20",
+  "text": "[grim, then accusing] There is a wall in front of you. And you built it.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "m1",
-  "text": "You are going to die."
+  "id": "a2_21",
+  "text": "[grim, then accusing] There is a wall in front of you. And you built it.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "m2",
-  "text": "Seneca wrote that the hours behind us already belong to death."
+  "id": "a3_00",
+  "text": "[intense] Nobody is coming to write your story.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "m3",
-  "text": "Eighty years is about four thousand weeks. That is all of it. Look how small it is."
+  "id": "a3_01",
+  "text": "[intense] Nobody is coming to write your story.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "m4",
-  "text": "So what are you waiting for? Make the call. Start the work. Say the thing."
+  "id": "a3_10",
+  "text": "[angry, raising voice] Nobody is coming to write your story.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
  },
  {
-  "id": "m5",
-  "text": "Memento mori. Remember that you must die. Then act like it."
+  "id": "a3_11",
+  "text": "[angry, raising voice] Nobody is coming to write your story.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a3_20",
+  "text": "[passionate, powerful] Nobody is coming to write your story.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a3_21",
+  "text": "[passionate, powerful] Nobody is coming to write your story.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a4_00",
+  "text": "[hopeful, building] It does not take a leap. It takes one step.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a4_01",
+  "text": "[hopeful, building] It does not take a leap. It takes one step.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a4_10",
+  "text": "[passionate, building intensity] It does not take a leap. It takes one step.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a4_11",
+  "text": "[passionate, building intensity] It does not take a leap. It takes one step.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a4_20",
+  "text": "[excited] It does not take a leap. It takes one step.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a4_21",
+  "text": "[excited] It does not take a leap. It takes one step.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a5_00",
+  "text": "[shouting] So get up! And move!",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a5_01",
+  "text": "[shouting] So get up! And move!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a5_10",
+  "text": "[excited][shouting] So get up! And move!",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a5_11",
+  "text": "[excited][shouting] So get up! And move!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a5_20",
+  "text": "[commanding shout, battle speech] So get up! And move!",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a5_21",
+  "text": "[commanding shout, battle speech] So get up! And move!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a6_00",
+  "text": "[powerful, proud] The Mettle Method. Obey the process.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a6_01",
+  "text": "[powerful, proud] The Mettle Method. Obey the process.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a6_10",
+  "text": "[passionate] The Mettle Method. Obey the process.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a6_11",
+  "text": "[passionate] The Mettle Method. Obey the process.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a6_20",
+  "text": "[confident, triumphant] The Mettle Method. Obey the process.",
+  "opts": {
+   "temperature": 0.75,
+   "top_p": 0.85
+  }
+ },
+ {
+  "id": "a6_21",
+  "text": "[confident, triumphant] The Mettle Method. Obey the process.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.85
+  }
  }
 ]
