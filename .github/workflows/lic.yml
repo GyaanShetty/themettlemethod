@@ -1,0 +1,13 @@
+name: Clip licences
+on:
+  push:
+    branches: [reel-frames]
+    paths: [assets-src/reel/lic.txt, assets-src/reel/lic.py, .github/workflows/lic.yml]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 assets-src/reel/lic.py
+      - uses: actions/upload-artifact@v4
+        with: {name: lic, path: lic.json}
