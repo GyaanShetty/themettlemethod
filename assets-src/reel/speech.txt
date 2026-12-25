@@ -1,0 +1,6 @@
+jfkmoon|Kennedy Rice University moon speech 1962 filetype:video
+jfkmoona|Kennedy "We choose to go to the moon" filetype:audio
+fdrfear|Roosevelt first inaugural 1933 fear itself filetype:audio
+fdrfearv|Franklin Roosevelt inauguration 1933 filetype:video
+jfkask|Kennedy inaugural address 1961 filetype:video
+tr|Theodore Roosevelt speech recording 1912 filetype:audio
