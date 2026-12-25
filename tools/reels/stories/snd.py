@@ -18,6 +18,8 @@ for t,k,g in sorted(I['EV'],key=lambda e:e[0]):
     elif k=='riser':G(t,riser(),g)
     elif k=='glass':G(t,glass(1.2),g);G(t,rip(.6),g*.4)
     elif k=='crackle':G(t,crackle(),g)
+    elif k=='pencil':
+        n=int(.62*SR);u=np.linspace(0,1,n);am=np.abs(np.sin(2*np.pi*6.5*u*.62+R.random()))**.6*(.6+.4*np.repeat(R.random(n//400+1),400)[:n]);G(t,bp(n,1800,7500)*am*np.sin(np.pi*u)**.4,g)
     elif k=='wind':G(t,wind(),g)
     elif k=='rumble':G(t-.1,bp(int(3*SR),40,420)*np.exp(-np.linspace(0,2.6,int(3*SR))),g)
     elif k=='ticks':
