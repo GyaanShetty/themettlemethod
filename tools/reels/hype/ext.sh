@@ -1,0 +1,9 @@
+f(){ mkdir -p v/$1; ffmpeg -v error -y -ss $3 -t $4 -i $2 -vf "fps=30,${7}crop=ih*9/16:ih:(iw-ih*9/16)*$5:0,format=gray,eq=contrast=$6:brightness=${8:--0.02},scale=1080:1920:flags=lanczos,unsharp=5:5:0.5" -q:v 4 v/$1/%03d.jpg; }
+g(){ f $1 mx/$1.mp4 ${2:-1} ${3:-1.4} ${4:-0.5} ${5:-1.35} "" ${6:--0.02}; }
+g sweat_0 1 1.6 .55; g sweat_3 1 1.6 .35; g lion_0 1 1.4 .6; g heartbeat_0 1 1.4 .6; g fist_2 1 1.8 .65; g parkour_0 1 1.5 .2; g parkour_1 1.2 1.6 .55; g wolf_1 1 1.6 .45; g explosion_2 .4 1.4; g explosion_1 .4 1.4; g waves_2 1 1.4 .5
+g door_2 1 1.6 .3; g concrete_2 1 1.4 .5; g demolition_0 1 2 .5; g demolition_2 1 1.4; g concrete_0 1 1.6 .5; g stadium_2 1 1.6 .5; g sprint_1 1 1.8 .5; g fist_1 1 1.4 .5; g fist_0 1 1.8 .55; g eagle_0 1 1.6 .4; g sprint_0 1 2 .35
+g concrete_1 1 1.6 .35; g training_0 1 1.6 .75; g basketball_1 1 1.4 .45; g basketball_2 1 1.4 .75; g motorcycle_1 1 1.4; g motorcycle_2 1 1.4 .5; g mma_1 1 1.4 .4; g swimming_2 1 1.4 .5; g cycling_1 1 1.4 .2; g horse_2 1 1.4 .5; g football_0 1 1.4 .4; g football_3 1 1.4 .5; g weightlifting_0 1 1.8 .5; g race_0 1 1.4; g soldier_0 1 1.4 .6; g surfing_3 1 1.4 .5; g stadium_0 1 1.8 .5; g training_2 1 1.4 .6; g horse_0 1 1.6 .5; g mma_0 1 1.4 .7; g sunrise-mountain_1 1 1.8 .4; g motorcycle_3 1 1.4 .3; g cycling_3 1 1.4 .4
+D="hqdn3d=3:3:6:6,"
+f fdra sp/fdrv.mp4 148 3 .45 1.25 "${D}crop=300:225:10:6," .02; f fdrb sp/fdrv.mp4 198 2.4 .5 1.25 "${D}crop=300:225:10:6," .02
+f rgate sp/reagan.mp4 2029 1.8 .45 1.25 "$D"; f rwall sp/reagan.mp4 2056.5 2.4 .75 1.25 "$D"; f rcrowd sp/reagan.mp4 2041 1.8 .5 1.25 "$D"
+f ap_rocket sp/apollo.mp4 283 1.6 .5 1.2 "$D"; f ap_a sp/apollo.mp4 809 2 .4 1.3 "$D" .02; f ap_b sp/apollo.mp4 959 1.8 .5 1.35 "$D" .02; f ap_c sp/apollo.mp4 1034 1.8 .2 1.3 "$D" .02; f ap_e sp/apollo.mp4 1334 2 .5 1.3 "$D" .03; f ap_d sp/apollo.mp4 734 1.6 .6 1.3 "$D" .02

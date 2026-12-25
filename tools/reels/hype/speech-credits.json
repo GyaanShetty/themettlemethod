@@ -1,0 +1,107 @@
+[
+ {
+  "n": "fdr",
+  "url": "https://archive.org/download/FranklinDelanoRooseveltfdrFearItself/fdr_fear_itself.mp3",
+  "video": "",
+  "title": "Franklin Delano Roosevelt (FDR) Fear Itself ",
+  "lic": "http://creativecommons.org/licenses/publicdomain/",
+  "rights": null,
+  "creator": "Franklin D. Roosevelt Library & Museum",
+  "files": [
+   [
+    "fdr_fear_itself.mp3",
+    "224862",
+    "14.05"
+   ],
+   [
+    "fdr_fear_itself_64kb.mp3",
+    "112976",
+    "00:14"
+   ]
+  ]
+ },
+ {
+  "n": "fdrv",
+  "url": "https://archive.org/download/1933-03-05_Extra_Special_Roosevelt_Inaugurated/1933-03-05_Extra_Special_Roosevelt_Inaugurated_512kb.mp4",
+  "video": "h264,320,240",
+  "title": "Extra! Special! Roosevelt Inaugurated  1933/03/05",
+  "lic": "http://creativecommons.org/licenses/publicdomain/",
+  "rights": null,
+  "creator": null,
+  "files": [
+   [
+    "1933-03-05_Extra_Special_Roosevelt_Inaugurated.mp4",
+    "44980605",
+    "463.84"
+   ],
+   [
+    "1933-03-05_Extra_Special_Roosevelt_Inaugurated.mpeg",
+    "183734276",
+    "463.78"
+   ],
+   [
+    "1933-03-05_Extra_Special_Roosevelt_Inaugurated.ogv",
+    "32430794",
+    "463.8"
+   ],
+   [
+    "1933-03-05_Extra_Special_Roosevelt_Inaugurated_512kb.mp4",
+    "33300705",
+    "463.76"
+   ]
+  ]
+ },
+ {
+  "n": "reagan",
+  "url": "https://archive.org/download/306-9636/306-9636.ia.mp4",
+  "video": "h264,720,480",
+  "title": "President Reagan's Speech at the Brandenburg Gate, Berlin, Germany - June 12, 1987",
+  "lic": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "rights": null,
+  "creator": "U.S. Information Agency",
+  "files": [
+   [
+    "306-9636.ia.mp4",
+    "905172606",
+    "3278.87"
+   ],
+   [
+    "306-9636.mp4",
+    "905172606",
+    "3278.87"
+   ]
+  ]
+ },
+ {
+  "n": "obama",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/The_President%27s_Back_to_School_Speech.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "video": "vp8,640,360",
+  "lic": "Public domain"
+ },
+ {
+  "n": "apollo",
+  "url": "https://archive.org/download/gov.archives.arc.7500/gov.archives.arc.7500_512kb.mp4",
+  "video": "h264,320,240",
+  "title": "Apollo 11: One Giant Leap for Mankind",
+  "lic": "http://creativecommons.org/licenses/publicdomain/",
+  "rights": null,
+  "creator": "National Archives and Records Administration",
+  "files": [
+   [
+    "gov.archives.arc.7500.mpeg",
+    "1344224037",
+    "1652.74"
+   ],
+   [
+    "gov.archives.arc.7500.ogv",
+    "138723828",
+    "1652.77"
+   ],
+   [
+    "gov.archives.arc.7500_512kb.mp4",
+    "120079610",
+    "1652.75"
+   ]
+  ]
+ }
+]
