@@ -29,14 +29,14 @@ for l in open("assets-src/reel/assets.txt"):
                 rep["music"].append(dict(id=i, tag=q, ctx=re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", p[max(0, a - 2500):a + 1500])))[-900:]))
         elif k == "mid": open(f"out/music/{q}.mp3", "wb").write(get(f"https://assets.mixkit.co/music/{q}/{q}.mp3", MZ))
         elif k == "img":
-            time.sleep(12)
+            time.sleep(20)
             u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(dict(format="json", action="query", generator="search", gsrsearch=q + " filetype:bitmap", gsrnamespace=6, gsrlimit=14, prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=1600))
             n = 0
             for p in sorted(json.loads(get(u)).get("query", {}).get("pages", {}).values(), key=lambda x: x["index"]):
                 x = p["imageinfo"][0]; m = x["extmetadata"]; lic = m.get("LicenseShortName", {}).get("value", "")
                 if not re.search(r"public domain|cc0|pd", lic, re.I) or n >= 6: continue
                 f = f"{re.sub('[^a-z0-9]+', '-', q.lower())}_{n}.jpg"
-                time.sleep(5)
+                time.sleep(6)
                 try: open("out/img/" + f, "wb").write(get(x.get("thumburl") or x["url"]))
                 except Exception as e: print(e); continue
                 n += 1; rep["img"].append(dict(file=f, title=p["title"], lic=lic, w=x["width"], h=x["height"], credit=re.sub("<[^>]+>", "", m.get("Artist", {}).get("value", ""))[:80], desc=re.sub("<[^>]+>", "", m.get("ImageDescription", {}).get("value", ""))[:160]))
