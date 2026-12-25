@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /warroom
+
 Sitemap: https://gyaanshetty.github.io/themettlemethod/library/sitemap.xml
