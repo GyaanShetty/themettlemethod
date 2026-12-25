@@ -17,7 +17,7 @@ def tight(x):
 m=WhisperModel('small.en',device='cpu',compute_type='int8');o={}
 def words(f):
     s,_=m.transcribe(load(f,16000),word_timestamps=True);return [[w.word.strip(),round(float(w.start),2),round(float(w.end),2)] for y in s for w in y.words]
-T={x['id']:x['text'] for x in json.load(open('/home/claude/rf/assets-src/reel/vo.json'))}
+T={x['id']:x['text'] for x in json.load(open('../../assets-src/reel/vo.json'))}
 def run(k,x):
     save(f'vo/{k}.wav',x);W=words(f'vo/{k}.wav');o[k]=dict(d=len(x)/SR,w=W);print(k,round(len(x)/SR,2),' '.join(f'{i}{a}@{b}' for i,(a,b,c) in enumerate(W)))
 for k in T: run(k,tight(load(f'vo/{k}.mp3',SR)))

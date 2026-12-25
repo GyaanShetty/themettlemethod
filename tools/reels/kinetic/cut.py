@@ -1,5 +1,5 @@
 import cv2,numpy as np
-A='/home/claude/tmm/web/assets/'
+A='../../web/assets/'
 def cut(src,name,W,crop=None,thr=16,keep=0.01,half=True,add=None):
     im=cv2.imread(A+src,cv2.IMREAD_COLOR)
     g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY)

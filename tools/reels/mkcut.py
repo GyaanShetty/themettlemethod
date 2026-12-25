@@ -43,7 +43,7 @@ def ransom(word,out,size=54):
     for t in tiles:o.alpha_composite(t,(x,(H-t.height)//2+random.randint(-4,4)));x+=t.width-4
     o.save(out)
 if __name__=='__main__':
-    L='/home/claude/tmm/web/assets/art/lessons/'
+    L='../../web/assets/art/lessons/'
     cutout(L+'first-principles.webp',(120,20,1120,1040),'cut/mind.png',(400,410),'news',-6)
     cutout(L+'stillness.webp',(60,560,900,1090),'cut/faith.png',(420,265),'ink',4)
     cutout(L+'listen-to-understand.webp',(300,120,1600,1000),'cut/rel.png',(420,285),'ink',-4)
