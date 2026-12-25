@@ -1,28 +1,4 @@
-img|First flight Wright Flyer 1903 Kitty Hawk
-img|James Caird launching Elephant Island 1916
-img|Abdul Kalam portrait
-img|Apollo 11 moon flag Aldrin
-img|Hawking zero gravity NASA
-img|Michelangelo unfinished slave Atlas
-mid|184
-mid|188
-mid|597
-mid|587
-mid|686
-mid|616
-mid|710
-mid|714
-mid|34
-mid|22
-mid|520
-mid|64
-mid|187
-mid|80
-mid|1068
-mid|173
-mid|33
-mid|52
-mid|54
-mid|474
-mid|440
-mid|440
+img|James Caird Elephant Island
+img|Abdul Kalam
+img|Buzz Aldrin salutes flag
+img|Apollo 11 launch
