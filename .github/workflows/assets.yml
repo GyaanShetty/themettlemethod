@@ -1,0 +1,13 @@
+name: Asset fetch
+on:
+  push:
+    branches: [reel-frames]
+    paths: [assets-src/reel/assets.txt, assets-src/reel/assets.py, .github/workflows/assets.yml]
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 assets-src/reel/assets.py
+      - uses: actions/upload-artifact@v4
+        with: {name: assets, path: out}
