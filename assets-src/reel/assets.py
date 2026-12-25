@@ -28,6 +28,15 @@ for l in open("assets-src/reel/assets.txt"):
                 a = p.find(f"/music/{i}/"); a = a if a > 0 else p.find(i)
                 rep["music"].append(dict(id=i, tag=q, ctx=re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", p[max(0, a - 2500):a + 1500])))[-900:]))
         elif k == "mid": open(f"out/music/{q}.mp3", "wb").write(get(f"https://assets.mixkit.co/music/{q}/{q}.mp3", MZ))
+        elif k == "file":
+            time.sleep(8)
+            for p in json.loads(get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(dict(format="json", action="query", titles=q, prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=1600))))["query"]["pages"].values():
+                x = (p.get("imageinfo") or [None])[0]
+                if not x: print("missing", q); continue
+                lic = x["extmetadata"].get("LicenseShortName", {}).get("value", ""); print(q, lic)
+                if not re.search(r"public domain|cc0|pd", lic, re.I): continue
+                f = re.sub("[^a-z0-9]+", "-", q[5:].rsplit(".", 1)[0].lower()).strip("-") + ".jpg"; time.sleep(5)
+                open("out/img/" + f, "wb").write(get(x.get("thumburl") or x["url"])); rep["img"].append(dict(file=f, title=q, lic=lic, w=x["width"], h=x["height"]))
         elif k == "img":
             time.sleep(20)
             u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(dict(format="json", action="query", generator="search", gsrsearch=q + " filetype:bitmap", gsrnamespace=6, gsrlimit=14, prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=1600))
