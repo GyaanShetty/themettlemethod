@@ -1,10 +1,2 @@
-night|File:(Rare!) Voice of Florence Nightingale (1890).webm
-hawk|File:Stephen Hawking at the White House with President Clinton.webm
-jemison|File:NASA-Mae Jemison-shortvideo.webm
-houdini|File:Harry Houdini's voice.ogg
-shack|EDIS-SRP-0158-01
-kalam|Prpoint-DrAbdulKalamOnUnSungHeroes115
-eleanor|gov.fdr.309
-suni|NASAKennedy-rUks2BROvWg
-wright|WrightBrothersFlight1909
-wright2|H-1185
+keller|File:How Helen Keller Learned To Talk.webm
+lindy|Lindberg1927
