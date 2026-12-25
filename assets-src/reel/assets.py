@@ -29,7 +29,7 @@ for l in open("assets-src/reel/assets.txt"):
                 rep["music"].append(dict(id=i, tag=q, ctx=re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", p[max(0, a - 2500):a + 1500])))[-900:]))
         elif k == "mid": open(f"out/music/{q}.mp3", "wb").write(get(f"https://assets.mixkit.co/music/{q}/{q}.mp3", MZ))
         elif k == "img":
-            time.sleep(25)
+            time.sleep(12)
             u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(dict(format="json", action="query", generator="search", gsrsearch=q + " filetype:bitmap", gsrnamespace=6, gsrlimit=14, prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=1600))
             n = 0
             for p in sorted(json.loads(get(u)).get("query", {}).get("pages", {}).values(), key=lambda x: x["index"]):
