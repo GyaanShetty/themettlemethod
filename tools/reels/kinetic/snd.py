@@ -41,5 +41,6 @@ def rms(x):return np.sqrt((x[np.abs(x)>.02]**2).mean())
 vo*=.16/rms(vo)
 dl=int(.045*SR);ro=vo.copy()
 for d,g in[(.061,.10),(.113,.07),(.19,.045)]:n=int(d*SR);ro[n:]+=g*vo[:-n]
-x=ro+fx*.5+mu*.13;x=np.tanh(x*1.15)*.9
+MUSIC=0  # no music bed: a popular audio is added in Instagram
+x=ro+fx*.5+mu*.13*MUSIC;x=np.tanh(x*1.15)*.9
 a=wave.open('mix.wav','wb');a.setparams((1,2,SR,0,'NONE',''));a.writeframes((x*32767).astype('<i2').tobytes());a.close()
