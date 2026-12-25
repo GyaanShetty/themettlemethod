@@ -49,4 +49,4 @@ l3="[low, intense] He said, I am sixty-seven. [excited][shouting] But I'm not to
 l4="[excited][shouting] So they cleared the ashes! And they built it AGAIN!",
 l5="[angry][shouting] You are not too old! You are not too late! START AGAIN!")
 o=[dict(id=f"{k}_{i}",text=t,opts=dict(temperature=T,top_p=.9)) for k,t in L.items() for i,T in enumerate((.9,1.0,.95))]
-json.dump(o,open('/home/claude/rf/assets-src/reel/vo.json','w'),indent=1);print(len(o))
+json.dump(o,open('../../../assets-src/reel/vo.json','w'),indent=1);print(len(o))
