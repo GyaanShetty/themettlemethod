@@ -1,3 +1,2 @@
-billy|1964-10-26_Olympics_End
-marine|File:Marine Speaks at the Invictus Games Symposium.webm
-airman|File:Airman Speaks at Invictus Games Symposium.webm
+goggins|File:Navy-seal-david-goggins-mental-toughness.ogv
+earhart|CEP_00_030
