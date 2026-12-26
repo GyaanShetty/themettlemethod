@@ -9,7 +9,8 @@ for l in open("assets-src/reel/assets.txt"):
     if "|" not in l: continue
     k, q = l.strip().split("|", 1)
     try:
-        if k == "music":
+        if k == "skip": seen.update(q.split(","))
+        elif k == "music":
             p = get(f"https://mixkit.co/free-stock-music/{q}/", MZ).decode("utf-8", "ignore")
             for b in re.findall(r"<script[^>]*ld\+json[^>]*>(.*?)</script>", p, re.S):
                 def walk(o):
@@ -20,8 +21,9 @@ for l in open("assets-src/reel/assets.txt"):
                         for v in o: walk(v)
                 try: walk(json.loads(b))
                 except Exception as e: print("ld", e)
-            for i in list(dict.fromkeys(re.findall(r"assets\.mixkit\.co/music/(?:preview/)?(?:mixkit-[a-z0-9-]+-)?(\d+)", p)))[:7]:
+            for i in list(dict.fromkeys(re.findall(r"assets\.mixkit\.co/music/(?:preview/)?(?:mixkit-[a-z0-9-]+-)?(\d+)", p)))[:60]:
                 if i in seen: continue
+                if sum(m["tag"] == q for m in rep["music"]) >= 12: break
                 seen.add(i)
                 try: open(f"out/music/{i}.mp3", "wb").write(get(f"https://assets.mixkit.co/music/{i}/{i}.mp3", MZ))
                 except Exception as e: print("dl", i, e); continue
