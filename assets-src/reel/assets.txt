@@ -1,56 +1,46 @@
-music|epic
-music|trailer
-music|dramatic
-music|tension
-music|suspense
-music|documentary
-music|violin
-music|orchestra
-music|drums
-music|phonk
-music|rock
-music|lo-fi
-music|motivation
-music|workout
-music|emotional
-music|hope
-music|dark
-music|action
-music|adventure
-music|sport
-music|energy
-music|inspiring
-music|strings
-music|war
-music|victory
-file|File:Swami Vivekananda-1893-09-signed.jpg
-file|File:Swami Vivekananda 1893 Scanned Image.jpg
-file|File:Swami Vivekananda Jaipur.jpg
-file|File:Swami Vivekananda at Parliament of Religions.jpg
-file|File:Dr. Bhimrao Ambedkar.jpg
-file|File:Young Ambedkar.gif
-file|File:Ambedkar Barrister.jpg
-file|File:Dr. Babasaheb Ambedkar Chairman, Drafting Committee of the Indian Constitution with other members on Aug. 29, 1947.jpg
-file|File:Bessie Coleman, First African American Pilot - GPN-2004-00027.jpg
-file|File:Bessie Coleman and her plane (1922).jpg
-file|File:Bessie Coleman 1923.jpg
-file|File:Braille.jpg
-file|File:Louis Braille 1.jpg
-file|File:Marcus Aurelius Metropolitan Museum.png
-file|File:Marcus Aurelius bust Istanbul Archaeological Museum - inv. 5129 T.jpg
-file|File:Marble bust of the co-emperor Lucius Verus MET DP249410.jpg
-file|File:Seneca.JPG
-file|File:Charles Darwin seated crop.jpg
-file|File:Charles Darwin by Julia Margaret Cameron 2.jpg
-file|File:Beethoven.jpg
-file|File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small.jpg
-img|Bessie Coleman aviator
-img|Swami Vivekananda Chicago 1893
-img|Ambedkar constitution 1949
-img|Louis Braille portrait
-img|Marcus Aurelius bust marble
-img|Seneca bust Herm Berlin
-img|Florence Chadwick
-img|Charles Darwin photograph
-img|Beethoven portrait Stieler
-img|Eleanor Roosevelt Universal Declaration
+music|mood/sad
+music|mood/reflective
+music|mood/tender
+music|mood/mysterious
+music|mood/melancholic
+music|mood/dramatic
+music|mood/emotional
+music|mood/peaceful
+music|mood/hopeful
+music|mood/nostalgic
+music|mood/serene
+music|mood/dark
+music|mood/ambient
+music|mood/romantic
+music|tag/piano
+music|tag/cinematic
+music|tag/documentary
+music|tag/meditation
+music|tag/human-drama
+music|tag/strings
+music|film-score
+music|classical
+music|ambient
+music|piano
+music|cinematic
+img|Savitribai Phule
+img|Gandhi South Africa 1895 lawyer
+img|Pietermaritzburg railway station
+img|Leo Tolstoy 1908 portrait
+img|Zeno of Citium bust
+img|Desmond Doss
+img|Ignaz Semmelweis portrait
+img|Johanna van Gogh-Bonger
+img|Vincent van Gogh self-portrait 1889
+img|Van Gogh Starry Night
+img|Van Gogh Wheatfield with Crows
+img|Beethoven 1823 Waldmuller
+img|Beethoven Stieler portrait
+img|Ashoka lion capital Sarnath
+img|Ashoka rock edict
+img|Hachiko 1934
+img|Hiroo Onoda
+img|Voyager spacecraft model
+img|Voyager Golden Record cover
+img|Plato bust
+img|B-17 battle damage
