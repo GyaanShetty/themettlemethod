@@ -1,41 +1,6 @@
-skip|680,370,32,676,598,31,846,677,546,614,79,76,678,77,168,543,601,318,679,599,710,22,597,64,616,474,1068,53,686,34,52,187,80,322,173,587,54,440,184,188,565,606,349,963,714,520,621,33,588,493,1073,839,283,1000,607,282,1091,369,605,292,957,545,126,552,595,613,148,657,140,612,738,1183,580,130,281,471,443,617,682,162,23,49,973,113,872,288,135,801,51,124,519,1117,47,989,516,691,671,871,706,623,956,709,292,76,440,565,188,712,649,871,588,714,580,691,612,738,148,51,595,135,24,592,599,587,606,32,839,657,684,493,43,22,676,749,710,615,370,1081,184,510,659,542,168,605,139,955,682,23,680,182,601,127,93,543,614,591,533,36,40,39,683,31,506,140,19,138
-img|Savitribai Phule portrait
-img|Mohandas Gandhi South Africa
-img|Gandhi 1893
-img|Leo Tolstoy portrait
-img|Zeno of Citium
-img|Ignaz Semmelweis
-img|Semmelweis Vienna hospital
-img|Van Gogh Starry Night
-img|Ludwig van Beethoven portrait
-img|Beethoven Symphony 9 manuscript
-img|Ashoka pillar Sarnath
-img|Ashoka edict Girnar
+img|Mahatma Gandhi 1931 portrait
 img|Hachiko
-img|Shibuya station 1930
-img|Hiroo Onoda
-img|B-17 Flying Fortress damage
-img|Pietermaritzburg station
-music|tag/slow
-music|tag/calm
-music|tag/atmosphere
-music|tag/drama
-music|tag/film
-music|mood/sentimental
-music|mood/solemn
-music|mood/contemplative
-music|mood/suspenseful
-music|mood/epic
-music|mood/inspirational
-music|mood/intense
-music|film-score
-music|classical
-music|ambient
-music|world
-music|acoustic
-music|cinematic
-music|tag/violin
-music|tag/cello
-music|tag/orchestra
-music|tag/space
-music|tag/soundtrack
+img|Savitribai
+img|Beethoven Stieler
+img|Lion Capital of Ashoka
+img|Gandhi 1906
