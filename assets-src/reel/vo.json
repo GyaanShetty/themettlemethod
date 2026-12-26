@@ -1,23 +1,47 @@
 [
  {
-  "id": "br2n_0",
-  "text": "[whisper] Then a man brings him a secret code. Raised dots. You read it in the dark, with your fingers.",
+  "id": "dy6a_0",
+  "text": "[low, intense] You tried it three times. [excited][shouting] So get up, and TRY it AGAIN! [short pause]",
   "opts": {
    "temperature": 0.9,
    "top_p": 0.9
   }
  },
  {
-  "id": "br2n_1",
-  "text": "[whisper] Then a man brings him a secret code. Raised dots. You read it in the dark, with your fingers.",
+  "id": "dy6a_1",
+  "text": "[low, intense] You tried it three times. [excited][shouting] So get up, and TRY it AGAIN! [short pause]",
   "opts": {
    "temperature": 1.0,
    "top_p": 0.9
   }
  },
  {
-  "id": "br2n_2",
-  "text": "[whisper] Then a man brings him a secret code. Raised dots. You read it in the dark, with your fingers.",
+  "id": "dy6a_2",
+  "text": "[low, intense] You tried it three times. [excited][shouting] So get up, and TRY it AGAIN! [short pause]",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "dy6b_0",
+  "text": "[low, intense] You tried it three times. [excited] Now, go and try again! Right now!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "dy6b_1",
+  "text": "[low, intense] You tried it three times. [excited] Now, go and try again! Right now!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "dy6b_2",
+  "text": "[low, intense] You tried it three times. [excited] Now, go and try again! Right now!",
   "opts": {
    "temperature": 0.95,
    "top_p": 0.9
