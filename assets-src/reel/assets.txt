@@ -1,14 +1,56 @@
-file|File:Srinivasa Ramanujan - OPC - 1.jpg
-file|File:Srinivasa Ramanujan - OPC - 2.jpg
-file|File:Srinivasa Ramanujan - OPC - 2 (cleaned).jpg
-file|File:Ramanujan.jpg
-file|File:Srinivasa Ramanujan.jpg
-file|File:Ramanujanhouse.jpg
-file|File:G. H. Hardy.jpg
-file|File:Ghhardy@72.jpg
-file|File:Helen Keller with Anne Sullivan in July 1888.jpg
-file|File:Helen Keller13.jpg
-file|File:Helen KellerA.jpg
-file|File:Abebe Bikila 1960 Olympics.jpg
-file|File:Abebe Bikila Rome 1960.jpg
-file|File:Abebe Bikila.jpg
+music|epic
+music|trailer
+music|dramatic
+music|tension
+music|suspense
+music|documentary
+music|violin
+music|orchestra
+music|drums
+music|phonk
+music|rock
+music|lo-fi
+music|motivation
+music|workout
+music|emotional
+music|hope
+music|dark
+music|action
+music|adventure
+music|sport
+music|energy
+music|inspiring
+music|strings
+music|war
+music|victory
+file|File:Swami Vivekananda-1893-09-signed.jpg
+file|File:Swami Vivekananda 1893 Scanned Image.jpg
+file|File:Swami Vivekananda Jaipur.jpg
+file|File:Swami Vivekananda at Parliament of Religions.jpg
+file|File:Dr. Bhimrao Ambedkar.jpg
+file|File:Young Ambedkar.gif
+file|File:Ambedkar Barrister.jpg
+file|File:Dr. Babasaheb Ambedkar Chairman, Drafting Committee of the Indian Constitution with other members on Aug. 29, 1947.jpg
+file|File:Bessie Coleman, First African American Pilot - GPN-2004-00027.jpg
+file|File:Bessie Coleman and her plane (1922).jpg
+file|File:Bessie Coleman 1923.jpg
+file|File:Braille.jpg
+file|File:Louis Braille 1.jpg
+file|File:Marcus Aurelius Metropolitan Museum.png
+file|File:Marcus Aurelius bust Istanbul Archaeological Museum - inv. 5129 T.jpg
+file|File:Marble bust of the co-emperor Lucius Verus MET DP249410.jpg
+file|File:Seneca.JPG
+file|File:Charles Darwin seated crop.jpg
+file|File:Charles Darwin by Julia Margaret Cameron 2.jpg
+file|File:Beethoven.jpg
+file|File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small.jpg
+img|Bessie Coleman aviator
+img|Swami Vivekananda Chicago 1893
+img|Ambedkar constitution 1949
+img|Louis Braille portrait
+img|Marcus Aurelius bust marble
+img|Seneca bust Herm Berlin
+img|Florence Chadwick
+img|Charles Darwin photograph
+img|Beethoven portrait Stieler
+img|Eleanor Roosevelt Universal Declaration
