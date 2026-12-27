@@ -1,242 +1,354 @@
 [
  {
-  "id": "ph5_0",
-  "text": "[low, calm] Almost fifty years later, there is plague in the city. She is sixty-six. She finds a sick boy, and she carries him to the clinic. [whisper] The boy lives. [pause] She does not.",
+  "id": "nt1_0",
+  "text": "[urgent, intense] Twenty twenty-seven is almost here. [excited] And your plan is still, a note on your phone?",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 0.9,
+   "top_p": 0.9
   }
  },
  {
-  "id": "ph5_1",
-  "text": "[low, calm] Almost fifty years later, there is plague in the city. She is sixty-six. She finds a sick boy, and she carries him to the clinic. [whisper] The boy lives. [pause] She does not.",
+  "id": "nt1_1",
+  "text": "[urgent, intense] Twenty twenty-seven is almost here. [excited] And your plan is still, a note on your phone?",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 1.0,
+   "top_p": 0.9
   }
  },
  {
-  "id": "ph5_2",
-  "text": "[low, calm] Almost fifty years later, there is plague in the city. She is sixty-six. She finds a sick boy, and she carries him to the clinic. [whisper] The boy lives. [pause] She does not.",
+  "id": "nt1_2",
+  "text": "[urgent, intense] Twenty twenty-seven is almost here. [excited] And your plan is still, a note on your phone?",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 0.8,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo3_0",
-  "text": "[low, calm] Your phone has a million times more memory. Its voice is as weak as the light in your fridge. [soft] And then, this November, it went silent.",
+  "id": "nt1_3",
+  "text": "[urgent, intense] Twenty twenty-seven is almost here. [excited] And your plan is still, a note on your phone?",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 0.95,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo3_1",
-  "text": "[low, calm] Your phone has a million times more memory. Its voice is as weak as the light in your fridge. [soft] And then, this November, it went silent.",
+  "id": "nt2_0",
+  "text": "[confident, building] We built the whole year. [excited, loud] Inside one page!",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 0.9,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo3_2",
-  "text": "[low, calm] Your phone has a million times more memory. Its voice is as weak as the light in your fridge. [soft] And then, this November, it went silent.",
+  "id": "nt2_1",
+  "text": "[confident, building] We built the whole year. [excited, loud] Inside one page!",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 1.0,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo4_0",
-  "text": "[low, calm] No data. Only a thin, empty signal. [whisper] As if to say, I am still here.",
+  "id": "nt2_2",
+  "text": "[confident, building] We built the whole year. [excited, loud] Inside one page!",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 0.8,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo4_1",
-  "text": "[low, calm] No data. Only a thin, empty signal. [whisper] As if to say, I am still here.",
+  "id": "nt2_3",
+  "text": "[confident, building] We built the whole year. [excited, loud] Inside one page!",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 0.95,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo4_2",
-  "text": "[low, calm] No data. Only a thin, empty signal. [whisper] As if to say, I am still here.",
+  "id": "nt3_0",
+  "text": "[energetic, fast] Three hundred sixty-five days, already waiting for you. Open it, and today is right there.",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 0.9,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo5_0",
-  "text": "[low, calm] It is so far away, that every question needs a whole day to get there. And every answer needs a whole day, to come home. [soft] The engineers opened their notes from nineteen eighty-one. And they asked again.",
+  "id": "nt3_1",
+  "text": "[energetic, fast] Three hundred sixty-five days, already waiting for you. Open it, and today is right there.",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 1.0,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo5_1",
-  "text": "[low, calm] It is so far away, that every question needs a whole day to get there. And every answer needs a whole day, to come home. [soft] The engineers opened their notes from nineteen eighty-one. And they asked again.",
+  "id": "nt3_2",
+  "text": "[energetic, fast] Three hundred sixty-five days, already waiting for you. Open it, and today is right there.",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 0.8,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo5_2",
-  "text": "[low, calm] It is so far away, that every question needs a whole day to get there. And every answer needs a whole day, to come home. [soft] The engineers opened their notes from nineteen eighty-one. And they asked again.",
+  "id": "nt3_3",
+  "text": "[energetic, fast] Three hundred sixty-five days, already waiting for you. Open it, and today is right there.",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 0.95,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo6_0",
-  "text": "[low, calm] On the nineteenth of December, it answered. [whisper] After forty-nine years. In the dark. Alone.",
+  "id": "nt4_0",
+  "text": "[energetic, fast] Seven habits. One tap. [excited] The streaks count themselves!",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 0.9,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo6_1",
-  "text": "[low, calm] On the nineteenth of December, it answered. [whisper] After forty-nine years. In the dark. Alone.",
+  "id": "nt4_1",
+  "text": "[energetic, fast] Seven habits. One tap. [excited] The streaks count themselves!",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 1.0,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo6_2",
-  "text": "[low, calm] On the nineteenth of December, it answered. [whisper] After forty-nine years. In the dark. Alone.",
+  "id": "nt4_2",
+  "text": "[energetic, fast] Seven habits. One tap. [excited] The streaks count themselves!",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 0.8,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo7_0",
-  "text": "[low, calm] Some months, you will be only an empty signal too. [whisper] Keep sending.",
+  "id": "nt4_3",
+  "text": "[energetic, fast] Seven habits. One tap. [excited] The streaks count themselves!",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 0.95,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo7_1",
-  "text": "[low, calm] Some months, you will be only an empty signal too. [whisper] Keep sending.",
+  "id": "nt5_0",
+  "text": "[intense] Focus timer. Twenty-five minutes. [shouting] Go!",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 0.9,
+   "top_p": 0.9
   }
  },
  {
-  "id": "vo7_2",
-  "text": "[low, calm] Some months, you will be only an empty signal too. [whisper] Keep sending.",
+  "id": "nt5_1",
+  "text": "[intense] Focus timer. Twenty-five minutes. [shouting] Go!",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 1.0,
+   "top_p": 0.9
   }
  },
  {
-  "id": "be1_0",
-  "text": "[low, calm] Vienna, eighteen twenty-four. The hall is full. [soft] And the man at the front, is almost completely deaf.",
+  "id": "nt5_2",
+  "text": "[intense] Focus timer. Twenty-five minutes. [shouting] Go!",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 0.8,
+   "top_p": 0.9
   }
  },
  {
-  "id": "be1_1",
-  "text": "[low, calm] Vienna, eighteen twenty-four. The hall is full. [soft] And the man at the front, is almost completely deaf.",
+  "id": "nt5_3",
+  "text": "[intense] Focus timer. Twenty-five minutes. [shouting] Go!",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 0.95,
+   "top_p": 0.9
   }
  },
  {
-  "id": "be1_2",
-  "text": "[low, calm] Vienna, eighteen twenty-four. The hall is full. [soft] And the man at the front, is almost completely deaf.",
+  "id": "nt6_0",
+  "text": "[energetic, fast] Your gym. Tick the set, and the rest clock starts on its own.",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 0.9,
+   "top_p": 0.9
   }
  },
  {
-  "id": "be6_0",
-  "text": "[low, calm] Beethoven could not hear his greatest night. [soft] He wrote it for us. [whisper] Make it anyway.",
+  "id": "nt6_1",
+  "text": "[energetic, fast] Your gym. Tick the set, and the rest clock starts on its own.",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 1.0,
+   "top_p": 0.9
   }
  },
  {
-  "id": "be6_1",
-  "text": "[low, calm] Beethoven could not hear his greatest night. [soft] He wrote it for us. [whisper] Make it anyway.",
+  "id": "nt6_2",
+  "text": "[energetic, fast] Your gym. Tick the set, and the rest clock starts on its own.",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 0.8,
+   "top_p": 0.9
   }
  },
  {
-  "id": "be6_2",
-  "text": "[low, calm] Beethoven could not hear his greatest night. [soft] He wrote it for us. [whisper] Make it anyway.",
+  "id": "nt6_3",
+  "text": "[energetic, fast] Your gym. Tick the set, and the rest clock starts on its own.",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 0.95,
+   "top_p": 0.9
   }
  },
  {
-  "id": "py3_0",
-  "text": "[low, calm] So he plants. The next day, again. The next year, again. The others finish, and go home. [whisper] He stays.",
+  "id": "nt7_0",
+  "text": "[intense, fast] The Eisenhower matrix. Do it. Schedule it. Hand it off. [loud] Drop it!",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 0.9,
+   "top_p": 0.9
   }
  },
  {
-  "id": "py3_1",
-  "text": "[low, calm] So he plants. The next day, again. The next year, again. The others finish, and go home. [whisper] He stays.",
+  "id": "nt7_1",
+  "text": "[intense, fast] The Eisenhower matrix. Do it. Schedule it. Hand it off. [loud] Drop it!",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 1.0,
+   "top_p": 0.9
   }
  },
  {
-  "id": "py3_2",
-  "text": "[low, calm] So he plants. The next day, again. The next year, again. The others finish, and go home. [whisper] He stays.",
+  "id": "nt7_2",
+  "text": "[intense, fast] The Eisenhower matrix. Do it. Schedule it. Hand it off. [loud] Drop it!",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 0.8,
+   "top_p": 0.9
   }
  },
  {
-  "id": "as1_0",
-  "text": "[low, calm] More than two thousand years ago, a king wins a war. [soft] Then he learns, what it cost.",
+  "id": "nt7_3",
+  "text": "[intense, fast] The Eisenhower matrix. Do it. Schedule it. Hand it off. [loud] Drop it!",
   "opts": {
-   "temperature": 0.75,
-   "top_p": 0.85
+   "temperature": 0.95,
+   "top_p": 0.9
   }
  },
  {
-  "id": "as1_1",
-  "text": "[low, calm] More than two thousand years ago, a king wins a war. [soft] Then he learns, what it cost.",
+  "id": "nt8_0",
+  "text": "[energetic, fast] Your mood, in pixels. Your sleep. Your money. [excited] Your whole life, on one wheel!",
   "opts": {
-   "temperature": 0.85,
-   "top_p": 0.85
+   "temperature": 0.9,
+   "top_p": 0.9
   }
  },
  {
-  "id": "as1_2",
-  "text": "[low, calm] More than two thousand years ago, a king wins a war. [soft] Then he learns, what it cost.",
+  "id": "nt8_1",
+  "text": "[energetic, fast] Your mood, in pixels. Your sleep. Your money. [excited] Your whole life, on one wheel!",
   "opts": {
-   "temperature": 0.65,
-   "top_p": 0.85
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "nt8_2",
+  "text": "[energetic, fast] Your mood, in pixels. Your sleep. Your money. [excited] Your whole life, on one wheel!",
+  "opts": {
+   "temperature": 0.8,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "nt8_3",
+  "text": "[energetic, fast] Your mood, in pixels. Your sleep. Your money. [excited] Your whole life, on one wheel!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "nt9_0",
+  "text": "[excited, building] And twenty-seven things to do, before the year runs out.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "nt9_1",
+  "text": "[excited, building] And twenty-seven things to do, before the year runs out.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "nt9_2",
+  "text": "[excited, building] And twenty-seven things to do, before the year runs out.",
+  "opts": {
+   "temperature": 0.8,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "nt9_3",
+  "text": "[excited, building] And twenty-seven things to do, before the year runs out.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "na1_0",
+  "text": "[low, serious] The price? [long pause] [confident, slow] Nothing. [excited] It's free!",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "na1_1",
+  "text": "[low, serious] The price? [long pause] [confident, slow] Nothing. [excited] It's free!",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "na1_2",
+  "text": "[low, serious] The price? [long pause] [confident, slow] Nothing. [excited] It's free!",
+  "opts": {
+   "temperature": 0.8,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "na1_3",
+  "text": "[low, serious] The price? [long pause] [confident, slow] Nothing. [excited] It's free!",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "na2_0",
+  "text": "[urgent, excited] Follow us. Comment, Obey. [confident] And we send you the whole thing.",
+  "opts": {
+   "temperature": 0.9,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "na2_1",
+  "text": "[urgent, excited] Follow us. Comment, Obey. [confident] And we send you the whole thing.",
+  "opts": {
+   "temperature": 1.0,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "na2_2",
+  "text": "[urgent, excited] Follow us. Comment, Obey. [confident] And we send you the whole thing.",
+  "opts": {
+   "temperature": 0.8,
+   "top_p": 0.9
+  }
+ },
+ {
+  "id": "na2_3",
+  "text": "[urgent, excited] Follow us. Comment, Obey. [confident] And we send you the whole thing.",
+  "opts": {
+   "temperature": 0.95,
+   "top_p": 0.9
   }
  }
 ]

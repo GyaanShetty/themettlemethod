@@ -1,6 +1,4 @@
-img|Mahatma Gandhi 1931 portrait
-img|Hachiko
-img|Savitribai
-img|Beethoven Stieler
-img|Lion Capital of Ashoka
-img|Gandhi 1906
+music|hip-hop
+music|trap
+music|action
+music|sport
