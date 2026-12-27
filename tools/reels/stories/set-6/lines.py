@@ -13,3 +13,4 @@ na1="[low, serious] The price? [long pause] [confident, slow] Nothing. [excited]
 na2="[urgent, excited] Follow us. Comment, Obey. [confident] And we send you the whole thing.")
 K=sys.argv[1:] or L
 o=[dict(id=f"{k}_{i}",text=L[k],opts=dict(temperature=T,top_p=.9)) for k in K for i,T in enumerate((.9,1.0,.8,.95))]
+json.dump(o,open('assets-src/reel/vo.json','w'),indent=1);print(len(o))
