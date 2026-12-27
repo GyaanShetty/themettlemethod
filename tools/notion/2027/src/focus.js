@@ -1,0 +1,21 @@
+const PR=[[25,5],[50,10],[90,20]],TG=['Work','Study','Make','Life'];
+let S=load('mm27f',{p:0,g:6,snd:1,tag:'Work',log:[]});let mode='work',left=PR[S.p][0]*60,run=0,end=0,cyc=0;
+const total=()=>(mode=='work'?PR[S.p][0]:cyc%4==0&&cyc?PR[S.p][1]*3:PR[S.p][1])*60;
+function dial(){const f=1-left/total();let h='';for(let i=0;i<120;i++){const a=i*Math.PI/60,on=i<f*120,l=i%10==0?24:14,[x,y]=pol(210,210,176,a),[X,Y]=pol(210,210,176+l,a);h+=`<line x1="${x}" y1="${y}" x2="${X}" y2="${Y}" stroke="var(--${on?(mode=='work'?'r':'i'):'l'})" stroke-width="${on?3.4:1.6}"/>`}
+const a=f*2*Math.PI,[x,y]=pol(210,210,166,a);h+=`<circle cx="210" cy="210" r="158" fill="none" stroke="var(--i)"/><circle cx="${x}" cy="${y}" r="5" fill="var(--r)"/>`;
+const s=Math.max(0,Math.ceil(left));h+=`<text x="210" y="138" text-anchor="middle" class="sc" font-size="18" fill="var(--g)">${mode=='work'?'Focus':'Rest'}</text><text x="210" y="238" text-anchor="middle" class="m num" font-size="92" fill="var(--i)">${P2(Math.floor(s/60))}:${P2(s%60)}</text>`;
+for(let i=0;i<4;i++)h+=`<circle cx="${174+i*24}" cy="280" r="6.5" fill="${i<(cyc%4||(cyc&&mode!='work'?4:0))?'var(--r)':'none'}" stroke="var(--i)"/>`;$('#d').innerHTML=h}
+function ui(){$('#pre').innerHTML=PR.map((p,i)=>`<button class="b ${i==S.p?'on':'q'}" data-i="${i}">${p[0]} / ${p[1]}</button>`).join('');$$('#pre button').forEach(b=>b.onclick=()=>{if(run)return;S.p=+b.dataset.i;mode='work';left=total();sv()});
+$('#tags').innerHTML=TG.map(t=>`<button class="b ${t==S.tag?'on':'q'}">${t}</button>`).join('');$$('#tags button').forEach(b=>b.onclick=()=>{S.tag=b.textContent;sv()});
+$('#go').textContent=run?'Pause':left<total()?'Resume':'Start';$('#snd').textContent=S.snd?'Bell on':'Bell off';stats();dial()}
+function stats(){const T=key(now()),by={};S.log.forEach(l=>by[l.d]=(by[l.d]||0)+1);const n=by[T]||0;$('#td').textContent=n;$('#gl').textContent=S.g;let h='';for(let i=0;i<S.g;i++){const x=16+i*Math.min(36,368/S.g);h+=`<circle cx="${x}" cy="20" r="12" fill="${i<n?'var(--r)':'none'}" stroke="var(--${i<n?'r':'g'})" stroke-width="1.4"/>`+(i<n?`<path d="M${x-5} 20l4 5 7-9" fill="none" stroke="#FAFAF7" stroke-width="2"/>`:'')}$('#co').innerHTML=h;
+let v=[],c='';for(let i=13;i>=0;i--){const d=add(now(),-i);v.push([d,by[key(d)]||0])}const mx=Math.max(S.g,...v.map(q=>q[1]));v.forEach(([d,q],i)=>{const x=4+i*28.4,H=q/mx*104;c+=`<rect x="${x}" y="${118-H}" width="20" height="${Math.max(H,1.5)}" fill="var(--${q?(i==13?'r':'i'):'l'})"/><text x="${x+10}" y="138" font-size="12" class="sc" text-anchor="middle" fill="var(--g)">${'SMTWTFS'[d.getDay()]}</text>`+(q?`<text x="${x+10}" y="${112-H}" font-size="12" text-anchor="middle" fill="var(--g)">${q}</text>`:'')});const gy=118-S.g/mx*104;c+=`<line x1="0" x2="400" y1="${gy}" y2="${gy}" stroke="var(--r)" stroke-dasharray="3 5"/>`;$('#ch').innerHTML=c;
+let m={};S.log.forEach(l=>m[l.t]=(m[l.t]||0)+l.m);const M=Math.max(1,...Object.values(m));$('#sp').innerHTML=TG.map((t,i)=>{const q=(m[t]||0)/60,w=(m[t]||0)/M*270;return`<text x="0" y="${14+i*22}" font-size="14" fill="var(--i)">${t}</text><rect x="56" y="${3+i*22}" width="${Math.max(w,1.5)}" height="14" fill="var(--${w?'i':'l'})"/><text x="${64+w}" y="${15+i*22}" font-size="13" fill="var(--g)">${q?q.toFixed(1)+' h':''}</text>`}).join('');
+$('#tot').textContent=S.log.length?S.log.length+' blocks, '+(S.log.reduce((a,l)=>a+l.m,0)/60).toFixed(1)+' hours in all':'No blocks yet. Start one.'}
+const sv=()=>{save('mm27f',S);ui()};
+function done(){run=0;if(mode=='work'){S.log.push({d:key(now()),m:PR[S.p][0],t:S.tag,n:$('#t').value.trim()});cyc++;mode='rest'}else mode='work';left=total();if(S.snd)strike(mode=='rest'?147:220,.5,mode=='rest'?3:1);sv();if(mode=='rest')start()}
+function start(){run=1;end=Date.now()+left*1000;ui()}
+$('#go').onclick=()=>{audio();if(run){run=0;ui()}else start()};$('#sk').onclick=()=>{run=0;mode=mode=='work'?'rest':'work';left=total();ui()};$('#rs').onclick=()=>{run=0;mode='work';left=total();ui()};
+$('#gm').onclick=()=>{S.g=Math.max(1,S.g-1);sv()};$('#gp').onclick=()=>{S.g=Math.min(12,S.g+1);sv()};$('#snd').onclick=()=>{audio();S.snd=S.snd?0:1;if(S.snd)strike();sv()};
+function frame(){if(run){left=(end-Date.now())/1000;if(left<=0)done();else dial()}}
+setInterval(frame,250);document.addEventListener('visibilitychange',frame);ui();
