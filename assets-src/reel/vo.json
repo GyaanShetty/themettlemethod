@@ -1,7 +1,7 @@
 [
  {
   "id": "nt1_0",
-  "text": "[urgent, intense] Twenty twenty-seven is almost here. [excited] And your plan is still, a note on your phone?",
+  "text": "[urgent, fast] Twenty twenty-seven is days away. [mocking, loud] And your plan, is a note on your phone?",
   "opts": {
    "temperature": 0.9,
    "top_p": 0.9
@@ -9,7 +9,7 @@
  },
  {
   "id": "nt1_1",
-  "text": "[urgent, intense] Twenty twenty-seven is almost here. [excited] And your plan is still, a note on your phone?",
+  "text": "[urgent, fast] Twenty twenty-seven is days away. [mocking, loud] And your plan, is a note on your phone?",
   "opts": {
    "temperature": 1.0,
    "top_p": 0.9
@@ -17,7 +17,7 @@
  },
  {
   "id": "nt1_2",
-  "text": "[urgent, intense] Twenty twenty-seven is almost here. [excited] And your plan is still, a note on your phone?",
+  "text": "[urgent, fast] Twenty twenty-seven is days away. [mocking, loud] And your plan, is a note on your phone?",
   "opts": {
    "temperature": 0.8,
    "top_p": 0.9
@@ -25,39 +25,7 @@
  },
  {
   "id": "nt1_3",
-  "text": "[urgent, intense] Twenty twenty-seven is almost here. [excited] And your plan is still, a note on your phone?",
-  "opts": {
-   "temperature": 0.95,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt2_0",
-  "text": "[confident, building] We built the whole year. [excited, loud] Inside one page!",
-  "opts": {
-   "temperature": 0.9,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt2_1",
-  "text": "[confident, building] We built the whole year. [excited, loud] Inside one page!",
-  "opts": {
-   "temperature": 1.0,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt2_2",
-  "text": "[confident, building] We built the whole year. [excited, loud] Inside one page!",
-  "opts": {
-   "temperature": 0.8,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt2_3",
-  "text": "[confident, building] We built the whole year. [excited, loud] Inside one page!",
+  "text": "[urgent, fast] Twenty twenty-seven is days away. [mocking, loud] And your plan, is a note on your phone?",
   "opts": {
    "temperature": 0.95,
    "top_p": 0.9
@@ -65,7 +33,7 @@
  },
  {
   "id": "nt3_0",
-  "text": "[energetic, fast] Three hundred sixty-five days, already waiting for you. Open it, and today is right there.",
+  "text": "[energetic, fast] Every single day is already inside. Open it. [excited] Today is waiting.",
   "opts": {
    "temperature": 0.9,
    "top_p": 0.9
@@ -73,7 +41,7 @@
  },
  {
   "id": "nt3_1",
-  "text": "[energetic, fast] Three hundred sixty-five days, already waiting for you. Open it, and today is right there.",
+  "text": "[energetic, fast] Every single day is already inside. Open it. [excited] Today is waiting.",
   "opts": {
    "temperature": 1.0,
    "top_p": 0.9
@@ -81,7 +49,7 @@
  },
  {
   "id": "nt3_2",
-  "text": "[energetic, fast] Three hundred sixty-five days, already waiting for you. Open it, and today is right there.",
+  "text": "[energetic, fast] Every single day is already inside. Open it. [excited] Today is waiting.",
   "opts": {
    "temperature": 0.8,
    "top_p": 0.9
@@ -89,71 +57,7 @@
  },
  {
   "id": "nt3_3",
-  "text": "[energetic, fast] Three hundred sixty-five days, already waiting for you. Open it, and today is right there.",
-  "opts": {
-   "temperature": 0.95,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt4_0",
-  "text": "[energetic, fast] Seven habits. One tap. [excited] The streaks count themselves!",
-  "opts": {
-   "temperature": 0.9,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt4_1",
-  "text": "[energetic, fast] Seven habits. One tap. [excited] The streaks count themselves!",
-  "opts": {
-   "temperature": 1.0,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt4_2",
-  "text": "[energetic, fast] Seven habits. One tap. [excited] The streaks count themselves!",
-  "opts": {
-   "temperature": 0.8,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt4_3",
-  "text": "[energetic, fast] Seven habits. One tap. [excited] The streaks count themselves!",
-  "opts": {
-   "temperature": 0.95,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt5_0",
-  "text": "[intense] Focus timer. Twenty-five minutes. [shouting] Go!",
-  "opts": {
-   "temperature": 0.9,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt5_1",
-  "text": "[intense] Focus timer. Twenty-five minutes. [shouting] Go!",
-  "opts": {
-   "temperature": 1.0,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt5_2",
-  "text": "[intense] Focus timer. Twenty-five minutes. [shouting] Go!",
-  "opts": {
-   "temperature": 0.8,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt5_3",
-  "text": "[intense] Focus timer. Twenty-five minutes. [shouting] Go!",
+  "text": "[energetic, fast] Every single day is already inside. Open it. [excited] Today is waiting.",
   "opts": {
    "temperature": 0.95,
    "top_p": 0.9
@@ -161,7 +65,7 @@
  },
  {
   "id": "nt6_0",
-  "text": "[energetic, fast] Your gym. Tick the set, and the rest clock starts on its own.",
+  "text": "[energetic, fast] Your gym. Tick a set. [excited] The rest clock starts itself!",
   "opts": {
    "temperature": 0.9,
    "top_p": 0.9
@@ -169,7 +73,7 @@
  },
  {
   "id": "nt6_1",
-  "text": "[energetic, fast] Your gym. Tick the set, and the rest clock starts on its own.",
+  "text": "[energetic, fast] Your gym. Tick a set. [excited] The rest clock starts itself!",
   "opts": {
    "temperature": 1.0,
    "top_p": 0.9
@@ -177,7 +81,7 @@
  },
  {
   "id": "nt6_2",
-  "text": "[energetic, fast] Your gym. Tick the set, and the rest clock starts on its own.",
+  "text": "[energetic, fast] Your gym. Tick a set. [excited] The rest clock starts itself!",
   "opts": {
    "temperature": 0.8,
    "top_p": 0.9
@@ -185,39 +89,7 @@
  },
  {
   "id": "nt6_3",
-  "text": "[energetic, fast] Your gym. Tick the set, and the rest clock starts on its own.",
-  "opts": {
-   "temperature": 0.95,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt7_0",
-  "text": "[intense, fast] The Eisenhower matrix. Do it. Schedule it. Hand it off. [loud] Drop it!",
-  "opts": {
-   "temperature": 0.9,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt7_1",
-  "text": "[intense, fast] The Eisenhower matrix. Do it. Schedule it. Hand it off. [loud] Drop it!",
-  "opts": {
-   "temperature": 1.0,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt7_2",
-  "text": "[intense, fast] The Eisenhower matrix. Do it. Schedule it. Hand it off. [loud] Drop it!",
-  "opts": {
-   "temperature": 0.8,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt7_3",
-  "text": "[intense, fast] The Eisenhower matrix. Do it. Schedule it. Hand it off. [loud] Drop it!",
+  "text": "[energetic, fast] Your gym. Tick a set. [excited] The rest clock starts itself!",
   "opts": {
    "temperature": 0.95,
    "top_p": 0.9
@@ -225,7 +97,7 @@
  },
  {
   "id": "nt8_0",
-  "text": "[energetic, fast] Your mood, in pixels. Your sleep. Your money. [excited] Your whole life, on one wheel!",
+  "text": "[fast, excited] Your mood, in pixels. Your money. [loud] Your whole life, on one wheel!",
   "opts": {
    "temperature": 0.9,
    "top_p": 0.9
@@ -233,7 +105,7 @@
  },
  {
   "id": "nt8_1",
-  "text": "[energetic, fast] Your mood, in pixels. Your sleep. Your money. [excited] Your whole life, on one wheel!",
+  "text": "[fast, excited] Your mood, in pixels. Your money. [loud] Your whole life, on one wheel!",
   "opts": {
    "temperature": 1.0,
    "top_p": 0.9
@@ -241,7 +113,7 @@
  },
  {
   "id": "nt8_2",
-  "text": "[energetic, fast] Your mood, in pixels. Your sleep. Your money. [excited] Your whole life, on one wheel!",
+  "text": "[fast, excited] Your mood, in pixels. Your money. [loud] Your whole life, on one wheel!",
   "opts": {
    "temperature": 0.8,
    "top_p": 0.9
@@ -249,103 +121,7 @@
  },
  {
   "id": "nt8_3",
-  "text": "[energetic, fast] Your mood, in pixels. Your sleep. Your money. [excited] Your whole life, on one wheel!",
-  "opts": {
-   "temperature": 0.95,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt9_0",
-  "text": "[excited, building] And twenty-seven things to do, before the year runs out.",
-  "opts": {
-   "temperature": 0.9,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt9_1",
-  "text": "[excited, building] And twenty-seven things to do, before the year runs out.",
-  "opts": {
-   "temperature": 1.0,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt9_2",
-  "text": "[excited, building] And twenty-seven things to do, before the year runs out.",
-  "opts": {
-   "temperature": 0.8,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "nt9_3",
-  "text": "[excited, building] And twenty-seven things to do, before the year runs out.",
-  "opts": {
-   "temperature": 0.95,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "na1_0",
-  "text": "[low, serious] The price? [long pause] [confident, slow] Nothing. [excited] It's free!",
-  "opts": {
-   "temperature": 0.9,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "na1_1",
-  "text": "[low, serious] The price? [long pause] [confident, slow] Nothing. [excited] It's free!",
-  "opts": {
-   "temperature": 1.0,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "na1_2",
-  "text": "[low, serious] The price? [long pause] [confident, slow] Nothing. [excited] It's free!",
-  "opts": {
-   "temperature": 0.8,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "na1_3",
-  "text": "[low, serious] The price? [long pause] [confident, slow] Nothing. [excited] It's free!",
-  "opts": {
-   "temperature": 0.95,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "na2_0",
-  "text": "[urgent, excited] Follow us. Comment, Obey. [confident] And we send you the whole thing.",
-  "opts": {
-   "temperature": 0.9,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "na2_1",
-  "text": "[urgent, excited] Follow us. Comment, Obey. [confident] And we send you the whole thing.",
-  "opts": {
-   "temperature": 1.0,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "na2_2",
-  "text": "[urgent, excited] Follow us. Comment, Obey. [confident] And we send you the whole thing.",
-  "opts": {
-   "temperature": 0.8,
-   "top_p": 0.9
-  }
- },
- {
-  "id": "na2_3",
-  "text": "[urgent, excited] Follow us. Comment, Obey. [confident] And we send you the whole thing.",
+  "text": "[fast, excited] Your mood, in pixels. Your money. [loud] Your whole life, on one wheel!",
   "opts": {
    "temperature": 0.95,
    "top_p": 0.9
