@@ -10,12 +10,13 @@ h+=`<path d="M${hx} ${hy}L${lx} ${ly}L${rx} ${ry}Z" fill="var(--r)"/><circle cx=
 const w=(S.w||'').trim();h+=`<text x="260" y="${w?238:272}" text-anchor="middle" class="m" font-size="${w?40:58}" fill="var(--i)">2027</text>`;
 if(w)h+=`<text x="260" y="${284}" text-anchor="middle" class="sc" font-size="${Math.min(40,300/Math.max(6,w.length))}" fill="var(--r)">${esc(w)}</text>`;
 $('#d').innerHTML=h;let r='';const p=pre?0:Math.min(1,(t-Y0)/(Y1-Y0));for(let i=0;i<=100;i++){const x=2+i*3.96,on=i<=p*100&&!pre;r+=`<line x1="${x}" x2="${x}" y1="${i%10?14:4}" y2="28" stroke="var(--${on?'i':'l'})" stroke-width="${on?1.8:1.2}"/>`;if(i%25==0)r+=`<text x="${x}" y="44" font-size="12" class="sc" fill="var(--g)" text-anchor="${i==0?'start':i==100?'end':'middle'}">${i}%</text>`}
-r+=`<path d="M${2+p*396} 30l-5 9h10z" fill="var(--r)"/>`;$('#rul').innerHTML=r;
-$('#k').textContent=pre?'Until it begins':di<0||t>=Y1?'The year is closed':'Day '+(di+1)+' of 365';
-$('#n').textContent=pre?Math.ceil((Y0-t)/864e5)+' days':(p*100).toFixed(1)+'%';$('#u').textContent=pre?'to 1 January 2027. Set your word now.':(364-di)+' days left to spend';
+r+=`<path d="M${2+p*396} 3l-5 -9h10z" fill="var(--r)"/>`;$('#rul').innerHTML=r;
+$('#k').textContent=pre?'2027 begins in':di<0||t>=Y1?'The year is closed':'Day '+(di+1)+' of 365';
+$('#n').style.display=pre?'none':'';$('#n').textContent=(p*100).toFixed(1)+'%';$('#u').textContent=pre?'Set your word now. The dial starts on 1 January.':(364-di)+' days left to spend';
 $('#law').textContent=LAW[(t.getDate()+t.getMonth()*7)%31]}
-function tick(){const t=now(),e=t<Y0?Y0:Y1;let s=Math.max(0,Math.floor((e-t)/1e3));const v=[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60];$('#ck').innerHTML=['days','hours','minutes','seconds'].map((l,i)=>`<div><div class="m" style="font-size:28px;line-height:1">${i?P2(v[i]):v[i]}</div><div class="lab">${l}</div></div>`).join('')}
+function tick(){const t=now(),e=t<Y0?Y0:Y1;let s=Math.max(0,Math.floor((e-t)/1e3));const v=[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60];$('#ck').innerHTML=['days','hours','minutes','seconds'].map((l,i)=>`<div><div class="m" style="font-size:${t<Y0?46:26}px;line-height:1.05">${i?P2(v[i]):v[i]}</div><div class="lab">${l}</div></div>`).join('')}
 function cds(){const t=now(),t0=new Date(t.getFullYear(),t.getMonth(),t.getDate());$('#cd').innerHTML=S.c.map((c,i)=>{const n=Math.round((new Date(c.d+'T00:00')-t0)/864e5);return`<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--l);padding:4px 0"><span>${esc(c.n)}</span><span><b class="m rd num" style="font-size:20px;font-weight:400">${n<0?'done':n}</b>${n<0?'':' days'} <button class="x" data-i="${i}" aria-label="Remove ${esc(c.n)}">×</button></span></div>`}).join('')||'<div class="g" style="padding:6px 0">Add the dates that matter.</div>';$$('#cd .x').forEach(b=>b.onclick=()=>{S.c.splice(+b.dataset.i,1);save('mm27y',S);cds()})}
 $('#w').value=S.w;$('#w').oninput=e=>{S.w=e.target.value;save('mm27y',S);dial()};
 $('#ca').onclick=()=>{const n=$('#cn').value.trim(),d=$('#ct').value;if(!n||!d)return;S.c.push({n,d});S.c.sort((a,b)=>a.d<b.d?-1:1);S.c=S.c.slice(0,5);save('mm27y',S);$('#cn').value='';cds()};
 dial();cds();tick();setInterval(tick,1000);setInterval(()=>{dial();cds()},6e4);
+document.fonts.ready.then(()=>{dial();tick()});
